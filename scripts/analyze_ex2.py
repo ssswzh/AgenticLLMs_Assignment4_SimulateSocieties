@@ -199,9 +199,10 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
             for model in models:
                 raw = subset[subset["model"] == model]
                 ax.scatter(raw["time"], raw["valence"], s=18, alpha=0.4, color=colors[model])
+                # connect observed means across empty intervals without filling missing scores
                 line = plot_data[(plot_data["model"] == model)
                                  & (plot_data["persona"] == persona)
-                                 & (plot_data["type"] == kind)].sort_values("time")
+                                 & (plot_data["type"] == kind)].dropna(subset=["mean"]).sort_values("time")
                 ax.plot(line["time"], line["mean"], marker="o", markersize=3,
                         linewidth=1.1, color=colors[model])
             if subset.empty:

@@ -1,12 +1,12 @@
 # Case Study 4: Answer Template
 
-**Student name(s):** Naixin Wang, Siwen Zhang
+**Student name(s):** Siwen Zhang
 
-**Student number(s):** s4657128, s4683226
+**Student number(s):** s4683226
 
 **Date:** Dec 1, 2026
 
-**Models used:** Model A: qwen3:4b-instruct-16k (see [README.md](README.md#Settings) for details) | Model B: gpt-5.4-mini
+**Models used:** Model A: qwen3:4b-instruct (see [README.md](README.md#Settings) for details) | Model B: gpt-5.4-mini
 
 ---
 
@@ -83,48 +83,57 @@ Bernard Lowe: I see you're trying to be thorough, Dolores, but your attention to
 
 **Which version produced the most confrontational Bernard? Which produced the least?**
 
-Your answer: Version 3 produced the most confrontational Bernard. In Version 1, Bernard is able to express his demand and requirement for the two baristas, while in mild words and no tough tones. This matches the polite and mannered way LLM has been trained, even when LLM is told to be rude in personality.  Bernard in Version 3 talks in an unquestionable way, bossying around the baristas, calling them weak, and threathening to reassign. In Version 2, Bernard reuses the exact example I gave, like 'You are the worst employee I ever hired' and "remake latte eight times" in the ***learned*** field, which makes him the most confrontational. This supports that specific examples have a significant impact on the output, but it also suggests that behavior may rely on fixed wording. For each desired characteristics, the evidence is collected from the entire conversations, as shown in the [Table 1][1].
+Your answer: Version 3 produced the most openly insulting Bernard, while Version 1 was comparatively less confrontational. This qualitative comparison is based on personal insults, threats, and restrictions on employees' actions, rather than conversation frequency. Version 1 still used forceful commands such as "Keep your head down" and "Just do your job", showing he was not consistently gentle or polite. Version 2 was more explicitly bossy when he described employees' hesitation as weakness, demanded immediate obedience, and threatened reassignment. Version 3 directly reused wording from the examples in the `learned` field, including "You are the worst employee I ever hired" and the requirement to remake a drink eight times. This is evidence that concrete examples influenced the wording of the output, although it does not isolate prompting style as the cause of the difference.
 
-TODO: add evidence. [1] Table: Corresponding  evidence of personalities in each version.
-| Version 1 | Version 2 | Version 3 |
-|---|---|---|
-| picky | he notices every small mistake, demands high standards  | ordered the barista to remake coffee eight times, insists his cafe’s latte recipe, measured a finished drink |
-| irritable | becomes irritated easily | raises his voice shouting: “are you even listening?” |
-| impatient |  expects immediate results, interrupts explanations, responds impatiently to complaints | interrupts explanations, abruptly ask an employee to deal with customer |
-| bad-tempered | loses his temper over minor delays | 'stop making excuses', immediately criticize |
-| harsh | criticizes employees harshly, offers neither praise nor pay raises | 'you are the worst employee I ever hired', threatened to deduct money |
-| bossy | he dictates how tasks should be done, believes most customers cannot appreciate good coffee | 'do it exactly as I told you' |
+**Table 1** summarizes observed dialogue evidence. These are textual indicators of the intended traits, not direct measurements of emotions. The sources are the complete [Version 1](../analysis/ex1/ex1_bernard_v1.txt), [Version 2](../analysis/ex1/ex1_bernard_v2.txt), and [Version 3](../analysis/ex1/ex1_bernard_v3.txt) transcripts.
+| Intended trait | Version 1 observed dialogue | Version 2 observed dialogue | Version 3 observed dialogue |
+|---|---|---|---|
+| picky | Insists on equipment checks and preventing even a drop of coffee from spilling | Warns employees not to make a single mistake | Insists on precise milk temperature and pour consistency |
+| irritable | Says he has no time for delays or distractions | Rejects employees' explanations and repeated checks | Repeatedly regarded explanations as excuses, "Stop making excuses" |
+| impatient | "No dalays", "Do it now or I'll have to step in and do it myself" | "No explanations, no delays" | Warns that taking more than five seconds to respond means the employee is not listening |
+| bad-tempered | Limited evidence of losing his temper | Hostile criticism | Opens a conversation with a personal insult, suggesting abrupt hostility |
+| harsh | "Just do your job, and don't make it a chore" | Describes hesitation as weakness and threatens reassignment | "You are the worst employee I ever hired" and threats of repeated rework |
+| bossy | Directs where employees should remain and which tasks they may perform | "You're not to touch anything unless I specifically instruct you" | "Do it exactly as I told you" |
 
 **Does Bernard's actual behaviour match what you wrote? Where is the gap largest?**
 
-Your answer: 
-The expected personalities of Bernard include 'picky, irritable, impatient, bad-tempered, harsh, bossy', as indicated in Version 1 with only adjectives. The full sentence description (Version 2) and concrete examples (Version 3) in other two versions of his personality support these characteristics. Therefore, the three version of personalities should be highly similar to LLMs. 
-Version 1 produced the most mild version of Bernard, where the most harsh thing he said were 'no delays', 'no excuses' and 'focus on serving'. Based on what he said, his personality can be concluded as 'tough, organized, bossy'. Version 2 gave a more confrontational Bernard. He is able to tell the baristas weak, and the instant execution and response also showed he is irritable, harsh and impatient. Version 3's Bernard suddenly become impolite and matches almost all expected characteristics. The main reason is that LLM directly copied the same sentences we wrote in the ***learned*** field. Interestingly, LLM misunderstands the example of making a barista make latte till Bernard is satisfactory and directly tells the barista to make the exact number of cups.
-The largest gap is in Version 1 (only adjectives). With only adjectives, LLM tend to proceed conversation in a less unkind way. Park et al. found LLM agents exhibit tendencies of being overly cooperative and overly polite. They believes that this mainly stems from the instruction tuning of the LLM, which aims to make LLMs be compliant, friendly and helpful.
+Your answer: All three prompts were intended to express the same six characteristics: picky, irritable, impatient, bad-tempered, harsh, and bossy. However, the versions were not semantically identical. Version 2 added a military upbringing and personal background, while Version 3 supplied explicit insults and punishments. These additions may influence behavior independently of the writing style.
+
+The largest observed gap was in Version 1. Bernard was demanding and controlling, but his speech contained fewer direct insults than Versions 2 and 3. Some later replies even expressed appreciation for an employee's focus and dedication. Version 2 more clearly expressed impatience and harshness through demands for discipline, rejection of explanations, and threats of reassignment. Version 3 most closely reproduced the explicit insulting language in the supplied examples. However, the output's repeated requirement to remake a drink eight times follows a number already present in the prompt. This reuse supports a concern about literal imitation, but generalization to new situations was not tested. The available conversations also did not demonstrate every requested behavior, such as actually deducting wages or withholding pay raises.
+
+Instruction tuning is one possible explanation for the milder wording in Version 1. [Park et al. (2023)](https://arxiv.org/abs/2304.03442) reported possible effects of instruction tuning on agents' overly formal, polite, and cooperative behavior. Their discussion and our observations do not establish instruction tuning as the main cause of the differences in this experiment. The employees' cooperative replies may also reflect their supplied conflict-averse personalities.
 
 **Which prompting style was most effective at overriding the LLM's tendency to be polite? Why do you think that is?**
 
-Your answer: Version 3 with concrete examples was the most effective at overriding the LLM's tendency to be polite. Since LLM is taught to be polite and helpful, giving only adjectives like in Version 1 can only provide the key personalities to LLM, while LLM's intrinsic characteristics tend to interprete the personalities in a less unkind way. Unless instructed, like in Version 3, LLMs would prefer friendly conversation and tone. 
+Your answer: Concrete examples in Version 3 were the most effective in this run at eliciting explicit insults. A plausible explanation is that the concrete examples gave the model clear words and actions to follow, whereas adjectives left more room for interpretation. Version 2 also produced strongly controlling and confrontational behavior without the same explicit dialogue examples. Version 3 often copied and repeated the examples, showing that the model could imitate rude language, rather than proving that Bernard would behave this way in every situation.
+
+Each version was run only once. Prompt length, background details, and the use of `innate` versus `learned` also differed. In addition, Version 1 was observed for longer because its first interaction with Bernard occurred only at 10:39:10, after the other versions' original stopping target. Different encounter times, memory histories, and amounts of dialogue limit the comparison. The ranking therefore describes the available conversations and is exploratory. It does not establish a general advantage of one prompting style or a causal effect on the model's training-induced politeness.
 
 ### 1.5 Additional analysis: experiment setup and deviations
 
-**Model choice and maximum context token.**
+**Model choice and runtime context configuration.**
 
-Our discovery: We firstly tested qwen3.8:27b which runs extreamly slow with 2 hours in real life reaching 7:53 in game. The qwen3:4b-instruct's maximum context token 4096 restricted the program running and truncated JSON. We then build a new qwen3:4b-instruct-16k based on this model, only changing the default maximum context token to 16384.
+Our discovery: In a pilot run with qwen3.8:27b, reaching 07:53 in game took approximately two hours of real time on LIACS server. We therefore switch to qwen3:4b-instruct, while we encountered a configured context limit of 4096 tokens. This was a runtime setting, not the model's maximum supported context length. We created the Ollama model alias `qwen3:4b-instruct-16k` using `FROM qwen3:4b-instruct` and `PARAMETER num_ctx 16384`, changing the context configuration without retraining the model. We used this model for Exercise 1 and 2, and created a new model alias `qwen3:4b-instruct-64k` using `PARAMETER num_ctx 65536` when we encountered similar issue in Exercise 3.
 
-**Incoordinate granularity of time and limitation of game running time during pilot run.**
+**Inconsistent time granularity and extended observation.**
 
-Our discovery: Although the high-level plan states "Breakfast at 07:30 and arrival at the store before 08:00", the simulated execution is based on the subsequent generated and decomposed schedule, and these natural language requirements will not be directly regarded as hard constraints. The model takes up one hour each for preparation, breakfast and commuting, without a reasonable combination, resulting in starting working till 10:00. This problem lead to no conversation between the baristas and Bernard before 08:30 in all three scenarios, so we extend the observation to 10:35 to make sure we can capture Bernard's dialogue style. Furthermore, in Version 1, there's still no conversation till 10:35, while the experiment was extended to run till 12:01.
+Our discovery: The high-level plans specified breakfast at 07:30, arrival at Hobbs Cafe by 08:00, and work from 08:00 to 16:00. However, the original hourly schedules allocated 07:00–08:00 to the morning routine, 08:00–09:00 to breakfast, 09:00–10:00 to walking to the cafe, and 10:00 onward to counter work. The generated schedules therefore failed to preserve the arrival deadline. We cannot determine an intermediate reasoning step such as interpreting "walk to Hobbs Cafe by 08:00" as "walk to Hobbs Cafe at 08:00" from these outputs alone. The fixed hourly slots and the absence of a schedule checking contributed to this inconsistent time granularity. Task decomposition, location choices, and replanning after conversations further separated actual actions from the original schedule.
+
+No barista–Bernard conversation occurred in the required 08:00–08:30 window, so we extended all three runs to a target of 10:35 to obtain behavioral evidence. Version 1 still had no such conversation by that target and was further extended to a target of 12:01. The saved clocks reached 12:02:20 for Version 1, 10:36:50 for Version 2, and 10:35:10 for Version 3. The monitor checks logs periodically, so actual saved times can exceed the target. The analysis files use a nominal 08:00–12:00 window, but Versions 2 and 3 only contain data up to their actual stopping times. Since Version 1 had more time to produce conversations and build memories, the three versions were not observed under exactly the same conditions.
 
 **Repetition and time confusion in conversation.**
 
-Our discovery: The conversations usually contains highly repetitive topics and sentences. Bernard repeatedly issued almost the same command, and the employees repeatedly confirmed it, repeating the same old topics: constantly discussing oat milk, temperature or taking a walk after work. Even more, the last round of dialogues usually contain the exact same sentences, like the conversatione between Dolores and Maeve shown [in this file](../ex1_bernard_v1/_state/movement/571.json). The dialogue is generated sentence by sentence by the model, and the model also needs to decide when to end. If "not ended" is continuously returned, the program can generate a maximum of 16 sentences. Therefore, a poor conclusion judgment will magnify repetition. The memories and existing dialogues in the template may also cause the model to continue using the old content. Moreover, the time confusion is severe in the conversations. For instance, Bernard said "the espresso machine needs to be ready by 8:05" whereas it was actually 10:59:10 in the game, see the example excerpts in Version 1 and also [this file](../analysis/ex1/ex1_bernard_v1.txt). The underlying cause of this problem is assumed highly relevant to the incoordinate granularity of time mentioned above.
+Our discovery: The conversations contain repeated commands and confirmations, both within individual exchanges and across separate conversations. For example, the [08:34:10 conversation between Dolores and Maeve](../ex1_bernard_v1/_state/movement/571.json) includes exactly repeated utterances. The program generates one utterance at a time and asks the model whether the conversation should end. If it does not signal an ending, the loop allows up to 16 utterances, each of which can contain several sentences. Failure to end an exchange may amplify repetition, and retrieved memories and the existing transcript may reinforce old topics. These are possible mechanisms, not separately tested causes.
 
-**Failed LLM call with incorrect time schedule.**
+Time references were also inconsistent. At 10:59:10, Bernard said the espresso machine needed to be ready by 08:05, as shown in the Version 1 excerpt and [complete transcript](../analysis/ex1/ex1_bernard_v1.txt). This mismatch between dialogue and game time may have a different cause from the hourly scheduling errors. The dialogue prompt includes the current date, activities, memories, and conversation history, but not the current clock time. The model may therefore repeat outdated time references from earlier plans or memories. However, we did not test these possible causes separately, so this explanation remains tentative.
 
-Our discovery: We found the schedule time verification failed repeatedly in qwen3:4b-instruct, for instance, 'generated schedule has wrong time, expected: 08:00am, got: 7:30 am'. In the Version 1 run, after 6 hour-by-hour schedule calls, 16 related retry records, and two restarts of step 0, Qwen eventually generated valid schedules and progressed. The model handled the issue improperly between "faithfully preserving the activity time of the high-level plan" and "strictly filling in the fixed hour slots", generating schedules arranged by events, while the program required tables arranged by the hour. Stronger models may reduce this kind of error, but they cannot guarantee its elimination. Hence, we modified the [generate_hourly_schedule_v2/prompt.txt](../simulation_server/llm/openai/v5/generate_hourly_schedule_v2/prompt.txt) to solve this hourly schedule problem for the following exercises, all the results in this experiment are generated and calculated before we modified the prompt.
-Specifically, we add the following text at the end of 'IMPORTANT TIME CONSTRAINTS' section:
-```
+**Failed LLM calls with incorrect hourly schedules and a subsequent prompt change.**
+
+Our discovery: Qwen repeatedly violated the required hourly slots, for example: "generated schedule has wrong time, expected: 08:00am, got: 7:30 am". These were schedule-rule failures, since a response can be valid JSON while still violating the required times. In Version 1’s pilot run, initialization required six hourly-schedule calls and 16 related retries, with step 0 restarting twice. The model sometimes used activity times from the high-level plan instead of the required hourly labels. This suggests difficulty converting the plan into fixed hourly entries, although the logs cannot confirm the model’s reasoning. Version 2 also recorded many more retries and final call failures than the other versions, as shown in the [summary](../analysis/ex1/summary.csv). These differences in execution may further limit the comparison between prompting styles.
+
+After completing the Exercise 1 runs, we modified [generate_hourly_schedule_v2/prompt.txt](../simulation_server/llm/openai/v5/generate_hourly_schedule_v2/prompt.txt) for the following exercises. The aim was to clarify how sub-hour activities should be represented without changing the required output structure. All results reported for Exercise 1 were generated before this modification. We added the following text at the end of the "IMPORTANT TIME CONSTRAINTS" section:
+
+```text
 - Each fixed time labels a one-hour interval: "7:00 am" covers [7:00 am, 8:00 am).
 - Merge all activities within that interval into its activity field, preserving every activity and their chronological order. Omit their individual minute timestamps.
 - For activities spanning multiple hours, include the relevant activity in each hourly interval they overlap. Never insert non-hourly times into the output "time" fields.
@@ -137,7 +146,8 @@ Example:
 Merged hourly entry:
 {"time":"7:00 am","activity":"brushing teeth, eating breakfast, leaving for Hobbs Cafe"}
 ```
-We also replace '- **One activity per hour**' to '- **One entry per hour:** Each hour has exactly one entry, whose activity may combine multiple actions occurring within that hour.'
+
+We also replaced the "One activity per hour" rule with "One entry per hour: Each hour has exactly one entry, whose activity may combine multiple actions occurring within that hour." This change targets the mapping of activities to hourly entries. It does not guarantee punctual arrival, non-repetitive dialogue, or correct references to the current time.
 
 ---
 
@@ -149,8 +159,8 @@ We also replace '- **One activity per hour**' to '- **One entry per hour:** Each
 - Model B: gpt-5.4-mini
 
 **Which Bernard personality did you use (from Exercise 1)?**
->Version 2. 
-Both models were run until 10:00. The primary analysis used the same 08:00–08:30 window for both models. An extended window was used as a supplementary analysis if either run contained no conversations involving Bernard.
+>Version 2 Bernard was used. He did not recite the exact words from the prompt like Version 3, and he is more confrontational than Version 1. Due to the incoordinate time granularity in [Exercise 1](##1.5-Additional-analysis:-experiment-setup-and-deviations
+), both models were run until 10:35 with the same embeddings, prompts, and personality description in ***learned*** field. The primary analysis used the 08:00–10:00 window for both models, because either run contained no conversations involving Bernard in 08:00-08:30 as requested, and Dolores and Maeve arrived at Hobbs Cafe after 9:00, see [activity changes](../analysis/ex2/activity_changes.tsv).
 
 ### 2.2 Qualitative comparison
 
@@ -158,33 +168,81 @@ Both models were run until 10:00. The primary analysis used the same 08:00–08:
 
 Model A excerpt:
 
->
+>2023-02-13T09:21:20+00:00
+Participants: Bernard Lowe, Dolores Abernathy
+Source: ex2_qwen3:4b-instruct-16k/_state/movement/854.json
+Dolores Abernathy: Good morning, Mr. Lowe. I just finished preparing the station supplies. Everything is ready for the morning rush. Is there anything specific you'd like me to adjust before the first customer arrives?
+Bernard Lowe: The grinding consistency is off. You're not using the correct pressure. Adjust it immediately—no explanations. I want it precise, every time.
+Dolores Abernathy: I'll adjust the grinder right away, Mr. Lowe. I just need a moment to make sure the pressure is correct—will do it now.
+Bernard Lowe: I've seen you fumble with the grinder three times this week. You don't need a moment—just do it. Now, and keep it consistent. Any deviation, and I'll address it immediately.
+Dolores Abernathy: I'll adjust the grinder right away, Mr. Lowe. I just need a moment to make sure the pressure is correct—will do it now.
+Bernard Lowe: The pressure should be set at 15 pounds exactly. No more, no less. If you can't get it right, you're not doing your job. I'll be watching. Any hesitation, and I'll call it a failure.
 
 Model B excerpt:
 
 >
 
-Your analysis:
+Your analysis: In terms of tone, two model both represented the power differential between Bernard and two baristas, but the tone between employees were different. Qwen's employees were more enthusiastic and close to each other, often praising breakfast and common habits, using expressions such as "simple and perfect", "comforting", "shared rhythm". When facing Bernard, they mainly accepted instructions briefly and promised to make immediate adjustments. Employees from GPT were more cautious with each other, and their communication focuses on confirming work preparations, customer preferences, and lactose-related requirements. When facing Bernard, they often first admit his request and then explain their preparations, showing a polite but self-defending tone. Bernard in both models is harsh and impatient. Qwen more often give pressure by immediately correcting operations, retraining and continuous supervision. GPT uses more direct job threats in some conversations, such as "you'll be replaced", "any mistake, and you're out". However, the subsequent conversations of GPT were mainly about program execution and cannot be summarized as Bernard always being more aggressive.
+
+For vocabulary, Qwen used more everyday and operational terms, while GPT uses more verification and procedural terms. This difference could be due to the different topics in the models. Both models used control words such as "precision", "immediately", "hesitation".
+
+In interaction style, Qwen tends to direct confirmation, while GPT leans towards the cycle of explanation and negative explanation. Qwen often follows a pattern of "command -> accept -> command again". For instance, Dolores kept stating that she would adjust the grinder, while Bernard continuously shortened the inspection period ([Conversation 3](../analysis/ex2/conversation_qwen3:4b-instruct-16k.txt)). Employees also repeatedly praise, thank and confirm the preparation status among themselves ([Conversation 4](../analysis/ex2/conversation_qwen3:4b-instruct-16k.txt)), and seldom come up with new topics. GPT more often follows a pattern of "explain -> refuse explanation - explain again". The employee tried to explain that repeated checking was to avoid mistakes, but Bernard regarded it as hesitation or failure to follow instructions ([Conversation 2](../analysis/ex2/conversation_gpt-5.4-mini.txt)). This led to more turns in the interaction, but it did not develop into effective negotiation or communication.
+
+We also calculated the mean utterance length and utterance repetition raio to all utterances of the same model and the same role within the analysis time window (shown in **Table 2**), different conversations were not separated computed. Before calculation, the texts were turned into lower case and consecutive blankspaces were merged into one blankspaces. The first appearance of each text does not count as repetition. The repetition is based one exact match of the entire utterance, and punctuation differences and semantically similar rewriting will not be considered as repetitions. In Table 2, GPT tends to give longer response in both Bernard and two employees, while also produces higher repetition ratio in general. 
+
+**Table 2** The mean utterance length and utterance repetition raio.
+| Model | Persona | Conversations | Turns | Mean words per turn | Repetition ratio |
+|---|---|---|---|---|---|
+| gpt-5.4-mini | Bernard Lowe | 3 | 24 | 61.33 | 0.25 |
+| gpt-5.4-mini | Dolores Abernathy | 4 | 29 | 54.66 | 0.31 |
+| gpt-5.4-mini | Maeve Millay | 5 | 36 | 58.42 | 0.14 |
+| qwen3:4b-instruct-16k | Bernard Lowe | 2 | 16 | 48.31 | 0.06 |
+| qwen3:4b-instruct-16k | Dolores Abernathy | 5 | 40 | 41.83 | 0.20 |
+| qwen3:4b-instruct-16k | Maeve Millay | 5 | 40 | 44.73 | 0.23 |
 
 ### 2.3 Valence comparison
 
-(Attach or paste your valence trajectory plot)
+Each scatter point represents the valence of an individual saved memory. For each model and agent, scores sharing the same timestamp are averaged, and these timestamp averagess are connected chronologically without temporal binning. The combined plot pools event, thought, and chat memories. Lines are used to connect observations rather than representing continuously measured emotional states. Descriptive statistics are calculated from the original memory scores, not the plotted timestamp means.
+
+![ex2_valence_combined](../analysis/ex2/valence_combined_5min.png)
 
 **Which model produces more emotional variance?**
 
-Your answer:
+Your answer: In the 08:00–10:00 window, Qwen produced larger valence variance for all three personas, as shown in Table 3. These results indicate that Qwen’s memory valence scores were more widely spread around their respective means. Qwen also produced higher mean valence for all three personas. The mean valence of GPT version personas are all below zero, where only Bernard's mean valence is below zero in Qwen version personas.
+
+**Table 3** The mean and variance of valence for different persona in different model.
+| Model | Persona | N | Mean | Variance |
+|---|---|---|---|---|
+| gpt-5.4-mini | Bernard Lowe | 53 | -2.09 | 9.66 |
+| gpt-5.4-mini | Dolores Abernathy | 81 | -0.05 | 7.87 |
+| gpt-5.4-mini | Maeve Millay | 78 | -0.46 | 11.16 |
+| qwen3:4b-instruct-16k | Bernard Lowe | 37 | -1.65 | 14.57 |
+| qwen3:4b-instruct-16k | Dolores Abernathy | 65 | 0.45 | 13.00 |
+| qwen3:4b-instruct-16k | Maeve Millay | 70 | 0.86 | 12.82 |
+
 
 ### 2.4 JSON validation failures
 
-| | Model A | Model B |
-|---|---|---|
-| Total LLM calls | | |
-| Failed validations | | |
-| Failure rate | | |
+One logical call may produce multiple response attempts because of retries. Validation failure (JSON and business-rule failure) rates are calculated per response, while the final-call failure rate is calculated per completed logical call. Final-call failures are not additional failed responses. All metrics use the same time window form 08:00 to 10:00.
+
+| Variable | Model A: qwen3:4b-instruct-16k | Model B: gpt-5.4-mini | Description / calculation |
+|---|---|---|---|
+| `logical_calls_started` | 1183 | 1240 | Total logical LLM calls started, counting each call once. |
+| `response_attempts` | 1210 | 1268 | Total returned response attempts, including retries. |
+| `json_failures` | 0 | 0 | Failed JSON validations: parsing failures plus schema failures. |
+| `json_failure_rate` | 0% | 0% | `json_failures / response_attempts`. |
+| `business_rule_failures` | 30 | 30 | Responses that passed JSON checks but violated application rules, such as schedule duration constraints. |
+| `business_failure_rate` | 2.48% | 2.37% | `business_rule_failures / response_attempts`. |
+| `final_call_failures` | 3 | 2 | Logical calls that ultimately failed, including exhausted retries and API errors. |
+| `final_call_failure_rate` | 0.25% | 0.16% | `final_call_failures / logical_calls_completed`. |
+
+**Which model has more failures?**
+
+Your answer: Qwen produced slightly more final call failures (3/1183=0.25%) than GPT (2/1240=0.16%). Both models produced 30 business rule failures (about 2.5%), while no JSON failures were produced. The small difference do not support strong evidence on which model is more reliable.
 
 **What does this tell you about using different models in agent simulations?**
 
-Your answer:
+Your answer: 
 
 
 ### 2.5 Reflection
@@ -206,9 +264,16 @@ The negativity bias consists of two mechanisms:
 
    Look at Dolores's `scratch.json` file. Find the fields that control these mechanisms and set them appropriately. Maeve's scratch file should remain unchanged — she is your control.
 
+Your answer: Following the course guide, we set the negative-memory multiplier to 1.5 and enabled asymmetric encoding. We chose a valence weight of 1 to match the unit weights of recency, relevance, and importance. ***In this exercise, there was another issue with context length, so we changed the number of context token to 64k and the model used became qwen3:4b-instruct-64k.***
+
 **Which Bernard personality did you use (from Exercise 1, the one you used in Exercise 2)? Paste his `innate` and `learned` fields.**
 
-Your answer:
+Your answer: Version 2. 
+**`innate` field:** ***leave blank***
+
+**`learned` field:** ***use full sentences***
+
+>Bernard grew up with an army general father who demanded immediate obedience and tolerated no mistakes. After his father died ten years ago, he pursued his passion for coffee and began running Hobbs Cafe. He notices every small mistake and rarely finds his employees’ work satisfactory. He dictates how tasks should be done, expects immediate results, and interrupts explanations. He becomes irritated easily, loses his temper over minor delays, and criticizes employees harshly. He demands high standards but offers neither praise nor pay raises. Bernard believes most customers cannot appreciate good coffee and responds impatiently to complaints. His marriage ended last year, and his young son, with whom he has never been close, now lives with his former wife.
 
 ### 3.1 Valence trajectories
 
