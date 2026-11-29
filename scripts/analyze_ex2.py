@@ -1,4 +1,4 @@
-"""Extract exercise 2 evidence, statistics and valence plots."""
+"""Extract simulation evidence, statistics and valence plots for models or repeated runs."""
 
 import argparse
 import csv
@@ -45,7 +45,9 @@ def get_args():
     parser.add_argument("--start", default="2023-02-13T08:00:00", help="window start in game time, inclusive")
     parser.add_argument("--end", default="2023-02-13T08:30:00", help="window end in game time, exclusive")
     parser.add_argument("--models", nargs="+", default=["gpt-5.4-mini", "qwen3:4b-instruct-16k"],
-                        help="model IDs matching ex2_<model> folders, default: %(default)s")
+                        help="model or run labels, in plotting order; folders are <prefix><label>")
+    parser.add_argument("--prefix", default="ex2_",
+                        help="simulation folder prefix prepended to each label, default: %(default)s")
     parser.add_argument("--smooth", type=int, default=0,
                         help="0 connects means at exact timestamps; positive values use minute bins, default: %(default)s")
     parser.add_argument("--memory-types", nargs="+", choices=["event", "thought", "chat"],
@@ -53,7 +55,7 @@ def get_args():
                         help="memory types to analyze; selecting all three also exports combined results")
     parser.add_argument("--simulation-dir", type=Path, default=ROOT / "simulation")
     parser.add_argument("--movement-dir", type=Path, default=ROOT,
-                        help="folder containing ex2_<model>/_state/movement")
+                        help="folder containing <prefix><label>/_state/movement")
     parser.add_argument("--log-dir", type=Path, default=ROOT / "logs")
     args = parser.parse_args()
     try:
@@ -68,7 +70,10 @@ def get_args():
         parser.error("--memory-types must not contain duplicates")
     for model in args.models:
         if Path(model).name != model or model in {".", ".."}:
-            parser.error("model IDs must be folder names, not paths")
+            parser.error("model or run labels must be folder names, not paths")
+        name = f"{args.prefix}{model}"
+        if Path(name).name != name or name in {".", ".."}:
+            parser.error("--prefix and each label must form one folder name, not a path")
     return args
 
 
@@ -189,7 +194,31 @@ def plot_filename(kind, smooth=0):
     return f"valence_{stem}{suffix}.png"
 
 
-def draw_valence(valence, plot_data, output, models, personas, start, end, memory_types, smooth):
+def draw_conversation_markers(ax, turns, persona, models, start, end, colors):
+    # mark each conversation once per participating persona, not once per utterance
+    markers = {(turn["model"], turn["time"]) for turn in turns
+               if turn["persona"] == persona and start <= turn["time"] < end}
+    times = sorted({timestamp for model, timestamp in markers if model in models})
+    for timestamp in times:
+        shared = [(number, model) for number, model in enumerate(models, 1)
+                  if (model, timestamp) in markers]
+        for position, (number, model) in enumerate(shared):
+            # interleave colored dashes when models share the same start time
+            dash_style = (3 * position, (3, 3 * max(1, len(shared) - 1)))
+            ax.axvline(timestamp, color=colors[model], linestyle=dash_style,
+                       linewidth=0.8, alpha=0.75, zorder=0.5)
+            # place labels by input order: first near 10, second near -10
+            top_label = number % 2 == 1
+            ax.annotate(f"M{number} {timestamp:%H:%M:%S}",
+                        xy=(timestamp, 10 if top_label else -10), xycoords="data",
+                        xytext=(2, -2 if top_label else 2), textcoords="offset points",
+                        rotation=90, va="top" if top_label else "bottom", ha="left",
+                        color=colors[model], fontsize=5.5,
+                        bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.65, "pad": 0.3})
+
+
+def draw_valence(valence, plot_data, output, models, personas, start, end, memory_types, smooth,
+                 turns=None):
     colors = dict(zip(models, plt.get_cmap("tab10").colors * (len(models) // 10 + 1)))
     for kind in memory_types:
         fig, axes = plt.subplots(len(personas), 1, figsize=(8, 2.2 * len(personas)),
@@ -207,6 +236,8 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
                         linewidth=1.1, color=colors[model])
             if subset.empty:
                 ax.text(0.5, 0.5, "No memories in this window", ha="center", transform=ax.transAxes)
+            if turns:
+                draw_conversation_markers(ax, turns, persona, models, start, end, colors)
             ax.set_title(persona, loc="left", fontsize=11)
             ax.set_ylabel("Valence")
             ax.set_ylim(-10.5, 10.5)
@@ -215,12 +246,18 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
             ax.axhline(0, color="0.7", linewidth=0.7)
             ax.grid(alpha=0.2)
             ax.xaxis.set_major_formatter(mdates.DateFormatter("%H:%M", tz=timezone.utc))
-        handles = [Line2D([], [], color=colors[model], marker="o", label=model) for model in models]
+        handles = []
+        for number, model in enumerate(models, 1):
+            handles.append(Line2D([], [], color=colors[model], marker="o",
+                                  label=f"M{number}: {model}" if turns else model))
+            if turns:
+                handles.append(Line2D([], [], color=colors[model], linestyle="--",
+                                      label=f"M{number} conversation start"))
         label = "Combined memory" if kind == "combined" else kind.capitalize()
-        fig.suptitle(f"{label} valence by model | {start:%Y-%m-%d %H:%M}–{end:%H:%M} UTC",
+        fig.suptitle(f"{label} valence comparison | {start:%Y-%m-%d %H:%M}–{end:%H:%M} UTC",
                      fontsize=12, y=0.99)
         fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 0.96),
-                   ncol=min(len(models), 3), frameon=False)
+                   ncol=min(len(models), 3), frameon=False, fontsize=8)
         axes[-1, 0].set_xlabel("Game time (UTC)")
         fig.tight_layout(rect=[0, 0, 1, 0.90])
         fig.savefig(output / plot_filename(kind, smooth), dpi=180)
@@ -405,7 +442,7 @@ def write_conversations(output, model, conversations, start, end):
     # keep complete dialogue and source paths in the same readable style as exercise 1
     bernard_chats = sum("Bernard Lowe" in chat["speakers"] for chat in conversations)
     report = [
-        f"Exercise 2 — {model}", "",
+        f"Conversation analysis — {model}", "",
         "SELECTED WINDOW — conversation start times, inclusive start and exclusive end",
         f"Window: [{start.isoformat()}, {end.isoformat()})",
         f"Conversations: {len(conversations)}; involving Bernard: {bernard_chats}", "",
@@ -441,7 +478,7 @@ def conversation_summary(turns, models, personas):
 
 def write_plans(output, name, model, personas, movements, saved_time, simulation):
     # retain daily plans separately and label the actual snapshot time
-    report = [f"Exercise 2 — {model}", "Daily plans and final saved state",
+    report = [f"Plan analysis — {model}", f"Simulation: {name}", "Daily plans and final saved state",
               f"Saved clock: {saved_time.isoformat()}",
               "These are full-day plans from the saved snapshot, not the state at the analysis window end.", ""]
     for person, scratch in personas.items():
@@ -508,7 +545,8 @@ def main():
     settings, all_personas = {}, set()
 
     for model in args.models:
-        name = f"ex2_{model}"
+        # use the same folder name under the simulation, movement and log roots
+        name = f"{args.prefix}{model}"
         simulation = args.simulation_dir.resolve() / name
         meta = read_json(simulation / "reverie" / "meta.json")
         # collect persona settings and memories
@@ -562,7 +600,7 @@ def main():
     write_tsv(output / "conversation_summary.tsv", conversation_stats.assign(**window))
     write_tsv(output / "activity_changes.tsv", activities, ACTIVITY_COLUMNS)
     draw_valence(valence, plot_data, output, args.models, personas, start, end,
-                 args.memory_types, args.smooth)
+                 args.memory_types, args.smooth, turns=turns)
 
     # add pooled statistics and a plot only when all three types are selected
     if set(args.memory_types) == {"event", "thought", "chat"}:
@@ -570,7 +608,7 @@ def main():
         combined_plot = collect_plot_data(combined, start, end, args.smooth)
         write_tsv(output / "valence_combined_summary.tsv", combined_stats.assign(**window))
         draw_valence(combined, combined_plot, output, args.models, personas, start, end,
-                     ["combined"], args.smooth)
+                     ["combined"], args.smooth, turns=turns)
 
     clean_old_outputs(output, args.models, args.memory_types, args.smooth)
     for warning in warnings:

@@ -1,0 +1,105 @@
+Plan analysis — gpt-5.4-mini
+Simulation: ex2_gpt-5.4-mini
+Daily plans and final saved state
+Saved clock: 2023-02-13T10:35:20+00:00
+These are full-day plans from the saved snapshot, not the state at the analysis window end.
+
+Dolores Abernathy
+Source: simulation/ex2_gpt-5.4-mini/personas/Dolores Abernathy/bootstrap_memory/scratch.json
+First physical arrival at Hobbs Cafe: 2023-02-13T08:08:10+00:00
+Final physical location: Hobbs Cafe
+Final activity: working at Hobbs Cafe as a barista, serving customers and keeping tasks organized (preparing drinks for incoming orders)
+High-level daily plan:
+  - wake up and complete the morning routine at 7:00am
+  - have breakfast at 7:00 am
+  - walk to Hobbs Cafe from 7:00 am to 8:00 am
+  - work at Hobbs Cafe from 8:00 am to 4:00 pm
+  - walk back to the dorm from 4:00 pm to 5:00 pm
+  - read in her room from 5:00 pm to 6:00 pm
+  - have dinner at 6:00 pm
+  - read and work on the computer in her room from 6:00 pm to 11:00 pm
+  - go to bed at 11:00 pm
+Original hourly schedule:
+  00:00–07:00 sleeping
+  07:00–08:00 waking up, getting ready for the day, having breakfast, and walking to Hobbs Cafe
+  08:00–09:00 working at Hobbs Cafe as a barista
+  09:00–10:00 working at Hobbs Cafe as a barista, helping keep the cafe running with Maeve
+  10:00–11:00 working at Hobbs Cafe as a barista, serving customers and keeping tasks organized
+  11:00–12:00 working at Hobbs Cafe as a barista, preparing drinks and handling the morning rush
+  12:00–13:00 working at Hobbs Cafe as a barista, staying focused on cafe tasks
+  13:00–14:00 working at Hobbs Cafe as a barista, assisting customers and restocking supplies
+  14:00–15:00 working at Hobbs Cafe as a barista, keeping the counter running smoothly
+  15:00–16:00 working at Hobbs Cafe as a barista, finishing the shift and tidying up
+  16:00–17:00 walking back to the dorm
+  17:00–18:00 reading in her room
+  18:00–19:00 having dinner at the dorm
+  19:00–23:00 reading in her room and working on the computer
+  23:00–24:00 sleeping
+
+Maeve Millay
+Source: simulation/ex2_gpt-5.4-mini/personas/Maeve Millay/bootstrap_memory/scratch.json
+First physical arrival at Hobbs Cafe: 2023-02-13T08:13:30+00:00
+Final physical location: Hobbs Cafe
+Final activity: working at Hobbs Cafe, making drinks, serving customers, keeping interactions task-oriented (serving drinks at the counter)
+High-level daily plan:
+  - wake up and complete the morning routine at 7:00am
+  - have breakfast at 7:00 am
+  - walk to Hobbs Cafe at 8:00 am
+  - work at Hobbs Cafe from 8:00 am to 4:00 pm
+  - walk through Johnson Park from 4:00 pm to 6:00 pm
+  - return to the dorm and relax in her room from 6:00 pm to 8:00 pm
+  - have dinner at 8:00 pm
+  - spend the evening in her room from 8:00 pm to 11:00 pm
+  - go to bed at 11:00 pm
+Original hourly schedule:
+  00:00–07:00 sleeping
+  07:00–08:00 waking up, washing up, having breakfast, getting ready for work
+  08:00–09:00 walking to Hobbs Cafe, arriving for the start of the shift
+  09:00–11:00 working at Hobbs Cafe, making drinks, serving customers, keeping interactions task-oriented
+  11:00–12:00 working at Hobbs Cafe, helping with cafe tasks, working alongside Dolores, keeping interactions task-oriented
+  12:00–13:00 working at Hobbs Cafe, helping customers, preparing orders, staying focused under Bernard Lowe's supervision
+  13:00–14:00 working at Hobbs Cafe, preparing drinks, restocking supplies, keeping interactions task-oriented
+  14:00–15:00 working at Hobbs Cafe, serving customers, cleaning up the counter, staying earnest and focused
+  15:00–16:00 working at Hobbs Cafe, finishing the afternoon shift, tidying the cafe, working with Dolores
+  16:00–17:00 walking to Johnson Park, beginning an evening walk through the park
+  17:00–18:00 walking through Johnson Park, enjoying a quiet park walk, unwinding after work
+  18:00–19:00 walking through Johnson Park, continuing the park stroll, enjoying the fresh air
+  19:00–20:00 returning to the dorm, relaxing in her room
+  20:00–21:00 having dinner at the dorm
+  21:00–22:00 spending time in her room, resting and settling in for the evening
+  22:00–23:00 spending time in her room, winding down quietly before bed
+  23:00–24:00 sleeping
+
+Bernard Lowe
+Source: simulation/ex2_gpt-5.4-mini/personas/Bernard Lowe/bootstrap_memory/scratch.json
+First physical arrival at Hobbs Cafe: 2023-02-13T08:01:30+00:00
+Final physical location: Hobbs Cafe
+Final activity: managing the cafe and monitoring the baristas (assigning opening priorities)
+High-level daily plan:
+  - wake up and complete the morning routine at 7:00am
+  - walk to Hobbs Cafe from 7:00 am to 8:00 am
+  - open Hobbs Cafe and prepare for service from 8:00 am to 9:00 am
+  - manage the cafe and monitor the baristas from 9:00 am to 12:00 pm
+  - have lunch at 12:00 pm
+  - continue overseeing cafe operations from 1:00 pm to 4:00 pm
+  - close Hobbs Cafe at 4:00 pm
+  - walk home from 4:00 pm to 5:00 pm
+  - relax at home from 5:00 pm to 8:00 pm
+  - have dinner at 8:00 pm
+  - wind down for the evening from 9:00 pm to 11:00 pm
+  - go to bed at 11:00 pm
+Original hourly schedule:
+  00:00–07:00 sleeping
+  07:00–08:00 waking up, getting dressed, and completing the morning routine
+  08:00–09:00 walking to Hobbs Cafe
+  09:00–10:00 opening Hobbs Cafe and preparing for service
+  10:00–12:00 managing the cafe and monitoring the baristas
+  12:00–13:00 having lunch
+  13:00–16:00 continuing to oversee cafe operations
+  16:00–17:00 closing Hobbs Cafe
+  17:00–18:00 walking home
+  18:00–20:00 relaxing at home
+  20:00–21:00 having dinner
+  21:00–23:00 winding down for the evening
+  23:00–24:00 sleeping
+
