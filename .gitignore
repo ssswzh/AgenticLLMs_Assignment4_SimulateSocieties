@@ -112,3 +112,4 @@ frontend_server/storage/base_cafe_spiral_*
 simulation/*
 !simulation/base_cafe_spiral/
 __debug_bin*
+/logs/ollama-screen.log
