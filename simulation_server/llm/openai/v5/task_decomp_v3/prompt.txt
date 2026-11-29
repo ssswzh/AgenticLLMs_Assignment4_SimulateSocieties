@@ -56,6 +56,18 @@ Break down the current activity for **{{ .Persona.Name }}** into sub-tasks.
     - Do NOT include the persona name.
     - Do NOT include the word "is".
     - Do NOT include a subject or full sentence.
+7. **Work breaks:** For long work activities, include brief, realistic rest breaks. 
+    - Do not exceed the total duration of surrounding schedule because of breaks.
+8. **Explicit meal break:** You must include a meal break.
+    - When a work activity covers lunchtime and the surrounding schedule contains no lunch break, allocate a realistic meal period within that activity. 
+    - Treat having meal as a distinct task with its own duration. 
+    - Serving customers during the lunch rush does not count as eating lunch.
+9. **Specific activities:** Replace vague descriptions with concrete, coherent sub-tasks. 
+    - Appropriate short break should be included between sub-tasks. 
+    - Specify relevant locations within the task phrases without adding new JSON fields.
+10. **Reasonable chronological activities:** Sub-tasks should have explicit durations. 
+    - Arrange dependent sub-tasks after prerequisite sub-tasks have been finished. 
+    - Keep all sub-tasks within the supplied activity window, preserve its exact total duration, and end with minutes_left equal to zero.
 
 ### OUTPUT FORMAT
 Return exactly one JSON object.
