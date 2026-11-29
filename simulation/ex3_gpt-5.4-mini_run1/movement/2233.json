@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to clear the counter, stock the pastry case, and heat the espresso machine immediately @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Counter first. I want the pastry case stocked, the espresso machine up, and the front spotless—now, not after you finish whatever else you’re doing. Tell me it’s done when it’s done, not before."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on the counter first, then the pastry case and the espresso machine. I’ll let you know when the front is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t narrate it to me—do it. I want the pastry case filled, the machine hot, and the front cleared before the first customer walks in. If anything is missing, you fix it immediately. Understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I don’t want another word until the counter is clear and the pastry case is stocked. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. I want the counter cleared, the pastry case stocked, and the espresso machine hot before I have to ask again."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move faster. I want progress, not promises. Counter cleared first, pastry case stocked next, and I’ll check the machine myself. Don’t make me come back and repeat it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want that counter clear, pastry case stocked, and the machine hot before I come back through here. If I find one thing out of place, you’ll be fixing it instead of standing there explaining yourself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing, not by telling me you’re on it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️👥",
+      "description": "working at Hobbs Cafe as a barista, helping with the lunch crowd, and keeping interactions task-oriented (checking the lunch rush setup) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧑‍💼🧹",
+      "description": "staying busy behind the counter, helping customers, keeping tasks organized (checking the counter area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:11:10"
+  }
+}

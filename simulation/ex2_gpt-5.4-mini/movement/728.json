@@ -2,29 +2,29 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        76,
-        19
+        79,
+        25
       ],
-      "pronunciato": "☕",
-      "description": "managing operations, monitoring baristas, serving customers at the counter (checking the morning shift reports) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (approaching the cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        98,
-        41
+        80,
+        19
       ],
-      "pronunciato": "🚶‍♂️📍",
-      "description": "walking to Hobbs Cafe (setting navigation on phone) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "☕️🧋",
+      "description": "working at Hobbs Cafe as a barista (restocking cups and ingredients) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     },
     "Maeve Millay": {
       "movement": [
-        76,
-        35
+        80,
+        19
       ],
-      "pronunciato": "🚶‍♂️",
-      "description": "walking to Hobbs Cafe (walking to the cafe entrance) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe, arriving for the start of the shift (approaching the cafe entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     }
   },

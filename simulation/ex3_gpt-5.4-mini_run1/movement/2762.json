@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to quickly finish preparing the espresso machine, pastry case, and spotless front counter before reporting back @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. I want the espresso machine hot, the pastry case stocked, and the front counter spotless before the first customer walks in. Don’t tell me it’s almost done—show me it’s done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t stand there telling me you’re on it. Get it done and let me see the counter when you’re finished. I want the machine up now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll have it ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I don’t need promises, Dolores. I need the machine hot and the counter clean. Now. When you’re done, I want you back here so I can see it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done and bring you back to the counter when it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want that machine hot, the pastry case full, and the counter clean. When you’re finished, come back and show me—don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another word until you’re back with it finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and work. I want results, not noise. When that machine is hot and the counter is clean, bring me back to it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I expect the machine hot, the pastry case full, and the front counter spotless. Don’t come back until it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another update until I can see the machine hot, the pastry case stocked, and the counter spotless. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to quickly finish preparing the espresso machine, pastry case, and spotless front counter before reporting back @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. I want the espresso machine hot, the pastry case stocked, and the front counter spotless before the first customer walks in. Don’t tell me it’s almost done—show me it’s done. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t stand there telling me you’re on it. Get it done and let me see the counter when you’re finished. I want the machine up now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll have it ready."
+        ],
+        [
+          "Bernard Lowe",
+          "I don’t need promises, Dolores. I need the machine hot and the counter clean. Now. When you’re done, I want you back here so I can see it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done and bring you back to the counter when it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want that machine hot, the pastry case full, and the counter clean. When you’re finished, come back and show me—don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another word until you’re back with it finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and work. I want results, not noise. When that machine is hot and the counter is clean, bring me back to it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I expect the machine hot, the pastry case full, and the front counter spotless. Don’t come back until it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another update until I can see the machine hot, the pastry case stocked, and the counter spotless. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧑‍🍳🧹",
+      "description": "serving customers, cleaning the work area, handling the midday rush (serving completed orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:39:20"
+  }
+}

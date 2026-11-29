@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧾",
+      "description": "opening Hobbs Cafe and preparing for service, checking supplies and setting up the counter (inspecting coffee supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for Bernard by dividing cleanup, coffee setup, and pastry case checks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m starting the drip coffee now—can you finish clearing the front counter and check the pastry case? I’ll warm the espresso machine and then look at the milk and cups once you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes—I'll clear the front counter and check the pastry case now. If anything’s missing, I’ll let you know before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll get the drip coffee going and warm the espresso machine now. If you spot anything low in the pastry case or the cups, just tell me and I’ll handle it before Bernard comes through."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll keep an eye on the pastry case and cups and let you know right away if anything’s low."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m on the espresso machine now. Once the drip coffee’s settled, I’ll check the milk and cups and keep the front clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the counter and keep checking the pastry case and cups while you handle the coffee and espresso machine. If I see anything low, I’ll tell you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish up here, and if Bernard starts hovering before we’re ready, we’ll deal with him then. For now, just keep me posted if the pastry case or cups need anything."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for Bernard by dividing cleanup, coffee setup, and pastry case checks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m starting the drip coffee now—can you finish clearing the front counter and check the pastry case? I’ll warm the espresso machine and then look at the milk and cups once you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes—I'll clear the front counter and check the pastry case now. If anything’s missing, I’ll let you know before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll get the drip coffee going and warm the espresso machine now. If you spot anything low in the pastry case or the cups, just tell me and I’ll handle it before Bernard comes through."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll keep an eye on the pastry case and cups and let you know right away if anything’s low."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m on the espresso machine now. Once the drip coffee’s settled, I’ll check the milk and cups and keep the front clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the counter and keep checking the pastry case and cups while you handle the coffee and espresso machine. If I see anything low, I’ll tell you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish up here, and if Bernard starts hovering before we’re ready, we’ll deal with him then. For now, just keep me posted if the pastry case or cups need anything."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:48:10"
+  }
+}

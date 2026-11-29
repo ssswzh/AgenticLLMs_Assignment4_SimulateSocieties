@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to finish checking the espresso machine, clear the counter, and stock the pastry case before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, and I’m finishing the espresso machine now. Dolores is restocking cups and lids. I’ll clear the counter and pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the espresso machine first, then clear the counter and pastry case. Don’t skip ahead, and don’t leave anything half-done. I want the cups and lids fully stocked before we open to customers."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the espresso machine, then clear the counter and pastry case, and make sure the cups and lids are fully stocked before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and report back when the machine is checked and the counter is clear. If anything is low or off, tell me immediately. I don’t want surprises when the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll check the machine and clear the counter now, and I’ll let you know immediately if anything’s low or off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I’ll check back when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I want that machine checked, the counter clear, and the pastry case stocked before I come back. No delays, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m clearing the counter now and finishing the machine next. I’ll restock the pastry case and cups and lids before I report back."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and finish it in that order. Don’t come back until the machine is checked, the counter is clear, and the pastry case is stocked. If anything is low or the pull is off, tell me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the machine, then the counter, then the pastry case. I’ll report back only when it’s all done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me ask twice. Finish it and come back only when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the machine checked, the counter clear, and the pastry case stocked. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move faster and stop reporting until it’s finished. I want that machine checked, the counter clear, and the pastry case stocked now. If anything is off, you tell me the moment you see it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🏃",
+      "description": "working at Hobbs Cafe, keeping up with the morning rush (pulling espresso shots) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to finish checking the espresso machine, clear the counter, and stock the pastry case before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, and I’m finishing the espresso machine now. Dolores is restocking cups and lids. I’ll clear the counter and pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the espresso machine first, then clear the counter and pastry case. Don’t skip ahead, and don’t leave anything half-done. I want the cups and lids fully stocked before we open to customers."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the espresso machine, then clear the counter and pastry case, and make sure the cups and lids are fully stocked before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and report back when the machine is checked and the counter is clear. If anything is low or off, tell me immediately. I don’t want surprises when the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll check the machine and clear the counter now, and I’ll let you know immediately if anything’s low or off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I’ll check back when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I want that machine checked, the counter clear, and the pastry case stocked before I come back. No delays, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m clearing the counter now and finishing the machine next. I’ll restock the pastry case and cups and lids before I report back."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and finish it in that order. Don’t come back until the machine is checked, the counter is clear, and the pastry case is stocked. If anything is low or the pull is off, tell me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the machine, then the counter, then the pastry case. I’ll report back only when it’s all done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me ask twice. Finish it and come back only when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the machine checked, the counter clear, and the pastry case stocked. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move faster and stop reporting until it’s finished. I want that machine checked, the counter clear, and the pastry case stocked now. If anything is off, you tell me the moment you see it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:36:20"
+  }
+}

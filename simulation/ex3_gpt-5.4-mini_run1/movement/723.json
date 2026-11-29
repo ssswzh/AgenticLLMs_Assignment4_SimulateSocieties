@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        27
+      ],
+      "pronunciato": "💬",
+      "description": "directing a café opening prep and urging Maeve to work quickly, stock the espresso machine and pastry case, and finish cleaning before customers arrive @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m here early and ready to open up."
+        ],
+        [
+          "Bernard Lowe",
+          "You’re early, yes. Then use it. Unlock the door, switch on the lights, and start the prep list. I want the espresso machine warmed up and the pastry case stocked before customers arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get started right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t stand there waiting for me to tell you every step. Check the milk, wipe the counters, and make sure the front is presentable. We open at eight, not whenever you feel ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll handle it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. And if you’re unsure about anything, ask before you waste time guessing. I’ll be at the counter checking the setup."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I don’t want to see you standing idle while the line forms. If anything is missing, fix it now—quietly and correctly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m starting the prep list now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to work. I want the prep finished before the first customer walks in, and I want no excuses if something is out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the prep list now and I’ll keep moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. Start with the espresso machine, then the pastry case, then the counters. I’ll check your work when I’m done here, and I expect it done properly the first time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop repeating yourself and do it. I’ll be at the counter. If the machine isn’t warm and the case isn’t stocked, I’ll know immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it and stop announcing every move. I’ll check the machine and the case in a minute—make sure the counters are clean and the front is ready before the doors open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        87,
+        37
+      ],
+      "pronunciato": "🌅🚶",
+      "description": "waking up, getting ready for the day, having breakfast, and walking to Hobbs Cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        27
+      ],
+      "pronunciato": "💬",
+      "description": "directing a café opening prep and urging Maeve to work quickly, stock the espresso machine and pastry case, and finish cleaning before customers arrive @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m here early and ready to open up."
+        ],
+        [
+          "Bernard Lowe",
+          "You’re early, yes. Then use it. Unlock the door, switch on the lights, and start the prep list. I want the espresso machine warmed up and the pastry case stocked before customers arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get started right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t stand there waiting for me to tell you every step. Check the milk, wipe the counters, and make sure the front is presentable. We open at eight, not whenever you feel ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll handle it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. And if you’re unsure about anything, ask before you waste time guessing. I’ll be at the counter checking the setup."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I don’t want to see you standing idle while the line forms. If anything is missing, fix it now—quietly and correctly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m starting the prep list now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to work. I want the prep finished before the first customer walks in, and I want no excuses if something is out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the prep list now and I’ll keep moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. Start with the espresso machine, then the pastry case, then the counters. I’ll check your work when I’m done here, and I expect it done properly the first time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop repeating yourself and do it. I’ll be at the counter. If the machine isn’t warm and the case isn’t stocked, I’ll know immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it and stop announcing every move. I’ll check the machine and the case in a minute—make sure the counters are clean and the front is ready before the doors open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:59:30"
+  }
+}

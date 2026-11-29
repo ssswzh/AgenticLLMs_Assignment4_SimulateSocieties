@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🍽️🥪",
+      "description": "having lunch (eating lunch) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "restocking cups and coordinating the café counter to stay ahead of the morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the drip coffee going—do you want me to start on the next round of orders, or restock the cups first?"
+        ],
+        [
+          "Maeve Millay",
+          "Restock the cups first, please. Then we can get ahead on the next round of orders before the line builds."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll restock the cups now and then start on the next orders."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m going to keep the counter clear and pull the pastry case forward while you do that. If Bernard comes by, we need everything looking ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep it moving and make sure the cups are stocked before he gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m going to wipe down the counter and check the pastry case again. If the line starts building, we just keep the drinks moving and fix anything that slips."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll keep the cups moving and stay on the orders. If Bernard comes through, we’ll already be ahead."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s keep it like that until the rush settles. If anything changes, I’ll handle the front."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "restocking cups and coordinating the café counter to stay ahead of the morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the drip coffee going—do you want me to start on the next round of orders, or restock the cups first?"
+        ],
+        [
+          "Maeve Millay",
+          "Restock the cups first, please. Then we can get ahead on the next round of orders before the line builds."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll restock the cups now and then start on the next orders."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m going to keep the counter clear and pull the pastry case forward while you do that. If Bernard comes by, we need everything looking ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep it moving and make sure the cups are stocked before he gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m going to wipe down the counter and check the pastry case again. If the line starts building, we just keep the drinks moving and fix anything that slips."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll keep the cups moving and stay on the orders. If Bernard comes through, we’ll already be ahead."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s keep it like that until the rush settles. If anything changes, I’ll handle the front."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:43:30"
+  }
+}

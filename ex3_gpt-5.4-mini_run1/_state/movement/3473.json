@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🗣️",
+      "description": "continuing to manage cafe operations and handling customer issues (handling customer complaints) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating cleanup tasks and heading to Bernard for inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I’m finishing the counter and checking the espresso machine now. I’ll handle the floor after that—then we can report to Bernard for inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll wipe down the remaining cups and restock the sleeves, then check the pastry case. We can go to Bernard together when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the machine and the floor, then we can check the pastry case together and go straight to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep moving on the cups and sleeves, then check the pastry case with you. After that, we can go to Bernard together."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on the floor now. Once the pastry case is checked, we can head to Bernard and get this inspected."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating cleanup tasks and heading to Bernard for inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I’m finishing the counter and checking the espresso machine now. I’ll handle the floor after that—then we can report to Bernard for inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll wipe down the remaining cups and restock the sleeves, then check the pastry case. We can go to Bernard together when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the machine and the floor, then we can check the pastry case together and go straight to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep moving on the cups and sleeves, then check the pastry case with you. After that, we can go to Bernard together."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on the floor now. Once the pastry case is checked, we can head to Bernard and get this inspected."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:37:50"
+  }
+}

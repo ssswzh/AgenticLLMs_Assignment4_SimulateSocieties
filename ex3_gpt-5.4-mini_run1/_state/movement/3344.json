@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕️🧐",
+      "description": "continuing to manage cafe operations and handling customer issues (checking preparation quality) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing closing duties at the café and restocking before lockup @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’m going to finish wiping down the counter and check the espresso machine before we close. Do you want me to restock the pastry case too?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, please. I can restock the pastry case while you finish the counter and espresso machine. I’ll keep it moving so we can close on time."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll get the counter and espresso machine done now, and then I’ll check back on the pastry case before we lock up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll take care of the pastry case now, and then I’ll wipe down my side of the counter. If Bernard asks for anything else, I’ll handle it."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish my side now, and then we can check the floor together before we lock up."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing closing duties at the café and restocking before lockup @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’m going to finish wiping down the counter and check the espresso machine before we close. Do you want me to restock the pastry case too?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, please. I can restock the pastry case while you finish the counter and espresso machine. I’ll keep it moving so we can close on time."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll get the counter and espresso machine done now, and then I’ll check back on the pastry case before we lock up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll take care of the pastry case now, and then I’ll wipe down my side of the counter. If Bernard asks for anything else, I’ll handle it."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish my side now, and then we can check the floor together before we lock up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:16:20"
+  }
+}

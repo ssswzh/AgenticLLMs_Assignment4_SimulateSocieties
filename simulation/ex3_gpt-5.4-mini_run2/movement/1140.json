@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🧁",
+      "description": "opening Hobbs Cafe and preparing for service, checking supplies and setting up the counter (setting out pastry displays) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning café prep and restocking before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the drip coffee going and I’m checking the pastry case now. If anything’s low, I’ll let you know right away."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m warming the espresso machine now and I’ll wipe down the front counter next. Let me know if the cups or milk need restocking before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll check the cups and milk next, then clear the front counter and finish the pastry case. If anything’s running low, I’ll tell you before Bernard comes in."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll keep the espresso machine warming and stay on the counter until you’re done with the cups and milk. If you spot anything else Bernard will care about, tell me before he walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the cups and milk, clear the front, and check the pastry case once more. If Bernard wants anything else, I’ll let you know."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning café prep and restocking before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the drip coffee going and I’m checking the pastry case now. If anything’s low, I’ll let you know right away."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m warming the espresso machine now and I’ll wipe down the front counter next. Let me know if the cups or milk need restocking before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll check the cups and milk next, then clear the front counter and finish the pastry case. If anything’s running low, I’ll tell you before Bernard comes in."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll keep the espresso machine warming and stay on the counter until you’re done with the cups and milk. If you spot anything else Bernard will care about, tell me before he walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the cups and milk, clear the front, and check the pastry case once more. If Bernard wants anything else, I’ll let you know."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:09:00"
+  }
+}

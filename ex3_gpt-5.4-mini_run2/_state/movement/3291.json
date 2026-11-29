@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👥",
+      "description": "continuing to manage cafe operations and handle customers, checking quality and directing staff @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening duties by dividing counter, cups, lids, espresso machine, pastry case, and front restocking @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores—I'm going to finish wiping down the counter and then check the pastry case. If you’ve got the cups sorted, I can take the espresso machine next."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—I've got the cups sorted. I’ll keep working on the lids and restock the front, and then I can help with whatever’s left."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll do the espresso machine now, then I’ll check the pastry case after the counter’s finished. If you finish the lids and front restock before I’m done, just let me know and we’ll split the last bit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll let you know as soon as the lids and front are done."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’m on the machine now, and then I’ll finish the pastry case. If you run into anything else, just tell me what’s left."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the lids and front restock, and I’ll let you know if anything else comes up."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll finish the machine and pastry case, and then we should be set for opening. If you’re done before I am, just leave the front restocked and I’ll check everything over when I’m finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the front restock and let you know if anything else needs doing."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening duties by dividing counter, cups, lids, espresso machine, pastry case, and front restocking @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores—I'm going to finish wiping down the counter and then check the pastry case. If you’ve got the cups sorted, I can take the espresso machine next."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—I've got the cups sorted. I’ll keep working on the lids and restock the front, and then I can help with whatever’s left."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll do the espresso machine now, then I’ll check the pastry case after the counter’s finished. If you finish the lids and front restock before I’m done, just let me know and we’ll split the last bit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll let you know as soon as the lids and front are done."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’m on the machine now, and then I’ll finish the pastry case. If you run into anything else, just tell me what’s left."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the lids and front restock, and I’ll let you know if anything else comes up."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll finish the machine and pastry case, and then we should be set for opening. If you’re done before I am, just leave the front restocked and I’ll check everything over when I’m finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the front restock and let you know if anything else needs doing."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:07:30"
+  }
+}

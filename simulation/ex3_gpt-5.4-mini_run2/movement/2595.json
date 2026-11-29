@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated orders to finish the pastry case, check stock, and fill cups before the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, the espresso machine is heating, and I’m wiping down the counter now. I’ll finish the pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate it to me—finish it. Pastry case first, then check the stock and the cups. I want the counter clear and the front ready before the rush. Move efficiently, and don’t leave anything half-done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the pastry case now, then stock and cups, and I’ll clear the counter before the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it exactly that way. No wandering off to another task until the pastry case is finished, and when you’re done, report back before you start the stock. I want this place ready, not merely in progress."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the pastry case, then report back before I touch the stock or cups."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I’ll be checking the case myself when you’re finished, and if anything is out of place, you’ll fix it before moving on. Do it right the first time."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and work. I want that pastry case finished, the stock checked, and the cups filled before I have to ask again. If I find anything missing or out of order, you’ll correct it immediately. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and do it. I want the pastry case finished now, stock checked immediately after, and the cups filled without delay. When you’re done, come back and report—briefly. If anything is missing or out of place, you fix it before you move on to the next task."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the pastry case now, then I’ll check stock and fill the cups, and I’ll report back when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do exactly that and don’t stop to explain it to me. I’ll be checking the case, the stock, and the cups myself. If anything is short, misplaced, or unfinished, you fix it immediately. Then come back and report in one sentence—nothing more."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish it and report back in one sentence."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I expect the pastry case finished, stock checked, and cups filled now. Report back when it’s done—one sentence."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🛒",
+      "description": "working at Hobbs Cafe, helping customers and restocking supplies @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated orders to finish the pastry case, check stock, and fill cups before the rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, the espresso machine is heating, and I’m wiping down the counter now. I’ll finish the pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate it to me—finish it. Pastry case first, then check the stock and the cups. I want the counter clear and the front ready before the rush. Move efficiently, and don’t leave anything half-done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the pastry case now, then stock and cups, and I’ll clear the counter before the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it exactly that way. No wandering off to another task until the pastry case is finished, and when you’re done, report back before you start the stock. I want this place ready, not merely in progress."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the pastry case, then report back before I touch the stock or cups."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I’ll be checking the case myself when you’re finished, and if anything is out of place, you’ll fix it before moving on. Do it right the first time."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and work. I want that pastry case finished, the stock checked, and the cups filled before I have to ask again. If I find anything missing or out of order, you’ll correct it immediately. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and do it. I want the pastry case finished now, stock checked immediately after, and the cups filled without delay. When you’re done, come back and report—briefly. If anything is missing or out of place, you fix it before you move on to the next task."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the pastry case now, then I’ll check stock and fill the cups, and I’ll report back when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do exactly that and don’t stop to explain it to me. I’ll be checking the case, the stock, and the cups myself. If anything is short, misplaced, or unfinished, you fix it immediately. Then come back and report in one sentence—nothing more."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish it and report back in one sentence."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I expect the pastry case finished, stock checked, and cups filled now. Report back when it’s done—one sentence."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:11:30"
+  }
+}

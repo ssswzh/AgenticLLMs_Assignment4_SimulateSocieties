@@ -1,0 +1,148 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧑‍🍳",
+      "description": "continuing to manage cafe operations and handle customers, resolving complaints and overseeing the floor (overseeing drink preparation and service timing) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café prep by restocking pastries, clearing cups and lids, and checking the espresso machine before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the afternoon orders here—do you want me to check the next round of cups and lids, or should I restock the pastry case first?"
+        ],
+        [
+          "Maeve Millay",
+          "Pastry case first, please. I’ll handle the cups and lids after I finish the drink orders. Then we can check the espresso machine together before Bernard comes through."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll restock the pastry case now, and then we can check the espresso machine together before Bernard comes through."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m almost done with the drink orders, then I’ll clear the cups and lids. After that we can check the espresso machine and make sure everything’s ready before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll get the pastry case stocked and then meet you at the espresso machine when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish these drink orders and clear the cups and lids now. If the pastry case is done by then, we can go straight to the espresso machine and check it off before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the pastry case now and then meet you at the espresso machine."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’m finishing the last of these orders now, then I’ll clear the cups and lids. After that, we can check the espresso machine together and make sure it’s ready before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the pastry case and head to the espresso machine as soon as you’re done with the cups and lids."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the last of the cups and lids now. Once I’m done, we’ll check the espresso machine together and then we can move on to whatever’s left before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll finish the pastry case and wait by the espresso machine so we can check it together."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll finish these last cups and lids, then meet you at the espresso machine. After that, we can check the counter and pastry case one more time before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll wait by the espresso machine and check the counter and pastry case with you once you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the last of the cups and lids now, then I’ll meet you at the espresso machine so we can do the final check on the counter and pastry case. If everything’s set, we should be ready before Bernard gets here."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café prep by restocking pastries, clearing cups and lids, and checking the espresso machine before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the afternoon orders here—do you want me to check the next round of cups and lids, or should I restock the pastry case first?"
+        ],
+        [
+          "Maeve Millay",
+          "Pastry case first, please. I’ll handle the cups and lids after I finish the drink orders. Then we can check the espresso machine together before Bernard comes through."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll restock the pastry case now, and then we can check the espresso machine together before Bernard comes through."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m almost done with the drink orders, then I’ll clear the cups and lids. After that we can check the espresso machine and make sure everything’s ready before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll get the pastry case stocked and then meet you at the espresso machine when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish these drink orders and clear the cups and lids now. If the pastry case is done by then, we can go straight to the espresso machine and check it off before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the pastry case now and then meet you at the espresso machine."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’m finishing the last of these orders now, then I’ll clear the cups and lids. After that, we can check the espresso machine together and make sure it’s ready before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the pastry case and head to the espresso machine as soon as you’re done with the cups and lids."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the last of the cups and lids now. Once I’m done, we’ll check the espresso machine together and then we can move on to whatever’s left before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll finish the pastry case and wait by the espresso machine so we can check it together."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll finish these last cups and lids, then meet you at the espresso machine. After that, we can check the counter and pastry case one more time before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll wait by the espresso machine and check the counter and pastry case with you once you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the last of the cups and lids now, then I’ll meet you at the espresso machine so we can do the final check on the counter and pastry case. If everything’s set, we should be ready before Bernard gets here."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:26:10"
+  }
+}

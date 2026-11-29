@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to clear the counter, check the espresso machine, and stock the pastry case @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the counter needs to be spotless, the espresso machine checked, and the pastry case stocked. Don’t tell me you’re on it—do it. I want this done now, and I want it done right."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and start doing it. I want the counter cleared first, then the espresso machine checked, and the pastry case filled. No wandering off, no excuses. Show me it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear the counter first, then check the machine and stock the pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get moving. I want the counter cleared first—right now. When that’s done, come straight to me and show me the espresso machine is ready. Don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting on the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it to me—move. Clear every cup, wipe the surface, and make sure nothing is left behind. Then you come back and show me the machine is ready. I’m not interested in almost done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need a running commentary—I need results. Clear that counter completely, wipe it down, and when you’re finished, bring me to the espresso machine so I can see it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and clear it. I want every cup gone, every crumb wiped, and the surface dry. When you’re finished, come straight back and show me the machine. Don’t make me wait."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and do it. I want that counter cleared now—every cup, every crumb, every trace of mess gone. When you’re finished, come straight back and report to me."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t come back until the counter is finished. I want it spotless, the machine checked, and the pastry case stocked. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to clear the counter, check the espresso machine, and stock the pastry case @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the counter needs to be spotless, the espresso machine checked, and the pastry case stocked. Don’t tell me you’re on it—do it. I want this done now, and I want it done right."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and start doing it. I want the counter cleared first, then the espresso machine checked, and the pastry case filled. No wandering off, no excuses. Show me it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear the counter first, then check the machine and stock the pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get moving. I want the counter cleared first—right now. When that’s done, come straight to me and show me the espresso machine is ready. Don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting on the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it to me—move. Clear every cup, wipe the surface, and make sure nothing is left behind. Then you come back and show me the machine is ready. I’m not interested in almost done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need a running commentary—I need results. Clear that counter completely, wipe it down, and when you’re finished, bring me to the espresso machine so I can see it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and clear it. I want every cup gone, every crumb wiped, and the surface dry. When you’re finished, come straight back and show me the machine. Don’t make me wait."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and do it. I want that counter cleared now—every cup, every crumb, every trace of mess gone. When you’re finished, come straight back and report to me."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t come back until the counter is finished. I want it spotless, the machine checked, and the pastry case stocked. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "finishing afternoon shifts, tidying the cafe, working with Bernard Lowe's direction (reviewing the remaining shift priorities) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:10:30"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to finish the pastry case, wipe down the counter, and check the espresso machine immediately @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve got the pastry case and counter to finish up. What would you like me to handle first?"
+        ],
+        [
+          "Bernard Lowe",
+          "The pastry case first. Then the counter. I shouldn’t have to spell out the order—just get it done. And when you’re finished, check the espresso machine. I want it hot and ready, not \"almost.\""
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do the pastry case first, then the counter, and I’ll check the espresso machine after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I don’t want another update—I want the pastry case finished, the counter spotless, and the espresso machine checked before the first customer walks in. If anything’s off, fix it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "\"I’m on it\" is not a result, Dolores. I want the pastry case done, the counter spotless, and that espresso machine checked now. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. Pastry case first—fully stocked. Counter next—wipe it down until it shines. Then check the espresso machine and make sure it’s hot. I want results, not commentary."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until it’s finished. Pastry case, counter, espresso machine—done, not discussed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get to work. I want that pastry case finished first, the counter spotless next, and the espresso machine checked after that. No excuses, no delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get moving. I don’t need to hear you say it again—just finish the pastry case, wipe down the counter, and check that machine. I’ll be looking."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to finish the pastry case, wipe down the counter, and check the espresso machine immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve got the pastry case and counter to finish up. What would you like me to handle first?"
+        ],
+        [
+          "Bernard Lowe",
+          "The pastry case first. Then the counter. I shouldn’t have to spell out the order—just get it done. And when you’re finished, check the espresso machine. I want it hot and ready, not \"almost.\""
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do the pastry case first, then the counter, and I’ll check the espresso machine after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I don’t want another update—I want the pastry case finished, the counter spotless, and the espresso machine checked before the first customer walks in. If anything’s off, fix it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "\"I’m on it\" is not a result, Dolores. I want the pastry case done, the counter spotless, and that espresso machine checked now. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. Pastry case first—fully stocked. Counter next—wipe it down until it shines. Then check the espresso machine and make sure it’s hot. I want results, not commentary."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until it’s finished. Pastry case, counter, espresso machine—done, not discussed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get to work. I want that pastry case finished first, the counter spotless next, and the espresso machine checked after that. No excuses, no delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get moving. I don’t need to hear you say it again—just finish the pastry case, wipe down the counter, and check that machine. I’ll be looking."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "🧹🍽️",
+      "description": "serving customers, cleaning the work area, handling the midday rush (wiping down the work area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:03:30"
+  }
+}

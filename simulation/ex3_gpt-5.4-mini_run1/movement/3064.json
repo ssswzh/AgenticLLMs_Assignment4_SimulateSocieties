@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Maeve to clear the counter, finish the pastry case, and get the espresso machine ready before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The espresso machine needs to be up and ready now, and I want the pastry case finished before the doors open. Stop restocking for a moment and check the counter—everything should look clean and exact. Do it properly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll clear the counter and finish the pastry case now, then I’ll check the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more talking—clear the counter, finish the pastry case, and get the espresso machine ready. I want it done now, not when you feel like it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the pastry case stocked, the counter spotless, and the espresso machine hot before the first customer walks in. No delays, no excuses—just get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop saying it and do it. I’ll be checking the counter and the pastry case myself in a minute. Don’t make me come back and find anything unfinished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the counter cleared, the pastry case full, and the machine ready when I come back. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. I don’t want another word—just the counter cleared, the pastry case finished, and the machine hot. I’ll be back to check it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t stop until it’s finished. I’ll be back to check the counter, the pastry case, and the espresso machine myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and finish it. I’ll check the counter, the pastry case, and the machine myself in a minute. Don’t let me find anything unfinished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "working at Hobbs Cafe as a barista, cleaning the counter, and assisting customers (preparing espresso and drip stations) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Maeve to clear the counter, finish the pastry case, and get the espresso machine ready before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The espresso machine needs to be up and ready now, and I want the pastry case finished before the doors open. Stop restocking for a moment and check the counter—everything should look clean and exact. Do it properly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll clear the counter and finish the pastry case now, then I’ll check the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more talking—clear the counter, finish the pastry case, and get the espresso machine ready. I want it done now, not when you feel like it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the pastry case stocked, the counter spotless, and the espresso machine hot before the first customer walks in. No delays, no excuses—just get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop saying it and do it. I’ll be checking the counter and the pastry case myself in a minute. Don’t make me come back and find anything unfinished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the counter cleared, the pastry case full, and the machine ready when I come back. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. I don’t want another word—just the counter cleared, the pastry case finished, and the machine hot. I’ll be back to check it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t stop until it’s finished. I’ll be back to check the counter, the pastry case, and the espresso machine myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and finish it. I’ll check the counter, the pastry case, and the machine myself in a minute. Don’t let me find anything unfinished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:29:40"
+  }
+}

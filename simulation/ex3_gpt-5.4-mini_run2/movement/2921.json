@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Dolores to clean and organize the pastry case, wipe the counter, and report back with a full, exact account of any changes or problems @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The espresso machine is warming up, and I’m restocking the cups now. Would you like me to check the pastry case next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Check the pastry case now, and do it properly—front row first, labels straight, nothing stale left out. Then wipe the counter and report back to me before you move on to anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll check the front row first, straighten the labels, remove anything stale, wipe the counter, and then report back to you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it—just do it. And if you find anything out of place, fix it immediately. I want that counter clear and the pastry case in order before the first rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll take care of it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I want the pastry case finished and the counter wiped before you touch anything else. When you’re done, come straight back and tell me exactly what you found."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "And Dolores—no shortcuts. I want the case aligned, the labels legible, and the counter spotless. If you’re missing anything, tell me immediately instead of improvising. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll keep it exact and let you know immediately if anything is missing."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I want a full report when you’re finished: what was stale, what was moved, and whether the case is ready for the first customers. No omissions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll do it now and bring you the full report when I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And Dolores—if you find a problem, don’t wait for permission to fix it. Correct it, then report it. I want the case ready before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I understand—I’ll correct anything I find, report it right away, and make sure the case is ready before the doors open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I don’t want excuses, and I don’t want to hear from you again until the pastry case is finished, the counter is spotless, and you can tell me exactly what you changed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish the pastry case, wipe the counter, and come back with the exact changes I made."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it without dragging your feet. I expect the report the moment you’re finished—clear, exact, and complete. If anything is wrong, you fix it before you come back to me."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Dolores to clean and organize the pastry case, wipe the counter, and report back with a full, exact account of any changes or problems @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. The espresso machine is warming up, and I’m restocking the cups now. Would you like me to check the pastry case next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Check the pastry case now, and do it properly—front row first, labels straight, nothing stale left out. Then wipe the counter and report back to me before you move on to anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll check the front row first, straighten the labels, remove anything stale, wipe the counter, and then report back to you."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it—just do it. And if you find anything out of place, fix it immediately. I want that counter clear and the pastry case in order before the first rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll take care of it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I want the pastry case finished and the counter wiped before you touch anything else. When you’re done, come straight back and tell me exactly what you found."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "And Dolores—no shortcuts. I want the case aligned, the labels legible, and the counter spotless. If you’re missing anything, tell me immediately instead of improvising. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll keep it exact and let you know immediately if anything is missing."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I want a full report when you’re finished: what was stale, what was moved, and whether the case is ready for the first customers. No omissions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll do it now and bring you the full report when I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And Dolores—if you find a problem, don’t wait for permission to fix it. Correct it, then report it. I want the case ready before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I understand—I’ll correct anything I find, report it right away, and make sure the case is ready before the doors open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I don’t want excuses, and I don’t want to hear from you again until the pastry case is finished, the counter is spotless, and you can tell me exactly what you changed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish the pastry case, wipe the counter, and come back with the exact changes I made."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it without dragging your feet. I expect the report the moment you’re finished—clear, exact, and complete. If anything is wrong, you fix it before you come back to me."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "preparing beverages, cleaning the workspace, and assisting Bernard's cafe operations @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:05:50"
+  }
+}

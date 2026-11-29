@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing stern instructions to keep the front counter, pastry case, and espresso machine ready while Maeve works @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The pastry case is stocked, the counter’s wiped down, and the machine’s warming up. I’m on the drinks and taking orders now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the drinks moving and don’t let the line back up. I want the espresso machine hot and the counter clear—no excuses, no delays. If anything starts slipping, tell me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the drinks moving and let you know right away if the line starts to build or the machine slips."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep it that way. I’ll be checking the front in a minute—make sure nothing is left undone."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and keep working. I’ll check the front now—if the counter, pastry case, or machine isn’t exactly right, I’ll know it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and keep moving. I’m checking the front now—if anything is off, I’ll want it fixed immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep working."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep it moving and stop waiting for me to ask again."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t make me repeat myself. I’ll be back to check the front again—pastry case full, counter clean, espresso machine hot. If it’s not, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll keep the pastry case full, the counter clean, and the machine hot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another word—just keep the front ready and the drinks moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️🏃",
+      "description": "working at Hobbs Cafe as a barista, preparing drinks, and handling the morning rush (assembling customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing stern instructions to keep the front counter, pastry case, and espresso machine ready while Maeve works @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The pastry case is stocked, the counter’s wiped down, and the machine’s warming up. I’m on the drinks and taking orders now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the drinks moving and don’t let the line back up. I want the espresso machine hot and the counter clear—no excuses, no delays. If anything starts slipping, tell me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the drinks moving and let you know right away if the line starts to build or the machine slips."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep it that way. I’ll be checking the front in a minute—make sure nothing is left undone."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and keep working. I’ll check the front now—if the counter, pastry case, or machine isn’t exactly right, I’ll know it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and keep moving. I’m checking the front now—if anything is off, I’ll want it fixed immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep working."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep it moving and stop waiting for me to ask again."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t make me repeat myself. I’ll be back to check the front again—pastry case full, counter clean, espresso machine hot. If it’s not, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll keep the pastry case full, the counter clean, and the machine hot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another word—just keep the front ready and the drinks moving."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:55:30"
+  }
+}

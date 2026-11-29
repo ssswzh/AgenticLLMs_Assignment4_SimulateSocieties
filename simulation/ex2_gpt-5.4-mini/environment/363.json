@@ -2,16 +2,16 @@
   "Bernard Lowe": {
     "maze": "the_spiral",
     "x": 73,
-    "y": 19
+    "y": 14
   },
   "Dolores Abernathy": {
     "maze": "the_spiral",
-    "x": 121,
-    "y": 45
+    "x": 108,
+    "y": 47
   },
   "Maeve Millay": {
     "maze": "the_spiral",
-    "x": 121,
-    "y": 45
+    "x": 131,
+    "y": 53
   }
 }

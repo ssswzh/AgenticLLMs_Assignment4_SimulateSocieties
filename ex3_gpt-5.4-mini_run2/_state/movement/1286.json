@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👨‍💼",
+      "description": "managing the cafe and overseeing the baristas, correcting mistakes and monitoring orders @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "checking the pastry case and cups while preparing coffee and restocking before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the espresso machine warming up and I’m starting the drip coffee now. Can you check the pastry case and the cups, and let me know if anything needs restocking before Bernard gets here?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll check the pastry case and the cups right now, and I’ll tell you if anything’s missing before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep on the coffee and the machine here. If you spot anything low, tell me right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will. I’m checking the pastry case and cups now, and if anything is low I’ll let you know right away."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish up here and keep an eye on the coffee and front counter. If anything’s low, just flag me and I’ll handle it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "checking the pastry case and cups while preparing coffee and restocking before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the espresso machine warming up and I’m starting the drip coffee now. Can you check the pastry case and the cups, and let me know if anything needs restocking before Bernard gets here?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll check the pastry case and the cups right now, and I’ll tell you if anything’s missing before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep on the coffee and the machine here. If you spot anything low, tell me right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will. I’m checking the pastry case and cups now, and if anything is low I’ll let you know right away."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish up here and keep an eye on the coffee and front counter. If anything’s low, just flag me and I’ll handle it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:33:20"
+  }
+}

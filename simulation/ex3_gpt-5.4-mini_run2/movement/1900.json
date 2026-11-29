@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly ordered to clean the counter first and report back after each task @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. The counter needs to be spotless, and I want the espresso machine checked now. Then stock the pastry case and make sure the coffee is fresh. In that order. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the espresso machine first, then stock the pastry case and clear the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "No. You said it backward. Counter first, then the machine, then the pastry case. Fresh coffee last. Do it properly and report back when each step is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Counter first, then the machine, then the pastry case. I’ll report back after each step."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Start with the counter. I want it clean enough to reflect the light. Then check the machine—don’t just look at it, check it. If anything is off, fix it before you move on. And do not disappear between steps. Report to me after each one."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll start with the counter, then check the machine, and I’ll report back after each step."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. And do it quickly. I don’t want to see you standing there waiting for permission between tasks. Finish the counter, report to me, and then move straight to the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the counter now, and I’ll report back as soon as it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t talk—work. I want that counter finished now, and when you’re done, come straight back and tell me before you touch anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m working on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and finish it. I want no streaks, no crumbs, and no excuses. When the counter is done, report to me immediately—then you move to the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing the counter now, and I’ll report back the moment it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it. No delays, no wandering off. When you’re done, come straight to me and report before you touch the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it. I said report back when it is done, not when you feel like it. Keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly ordered to clean the counter first and report back after each task @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. The counter needs to be spotless, and I want the espresso machine checked now. Then stock the pastry case and make sure the coffee is fresh. In that order. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the espresso machine first, then stock the pastry case and clear the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "No. You said it backward. Counter first, then the machine, then the pastry case. Fresh coffee last. Do it properly and report back when each step is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Counter first, then the machine, then the pastry case. I’ll report back after each step."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Start with the counter. I want it clean enough to reflect the light. Then check the machine—don’t just look at it, check it. If anything is off, fix it before you move on. And do not disappear between steps. Report to me after each one."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll start with the counter, then check the machine, and I’ll report back after each step."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. And do it quickly. I don’t want to see you standing there waiting for permission between tasks. Finish the counter, report to me, and then move straight to the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the counter now, and I’ll report back as soon as it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t talk—work. I want that counter finished now, and when you’re done, come straight back and tell me before you touch anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m working on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and finish it. I want no streaks, no crumbs, and no excuses. When the counter is done, report to me immediately—then you move to the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing the counter now, and I’ll report back the moment it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it. No delays, no wandering off. When you’re done, come straight to me and report before you touch the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it. I said report back when it is done, not when you feel like it. Keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🧑‍🍳",
+      "description": "helping with cafe service, restocking supplies, and working alongside Dolores (helping with customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:15:40"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to finish cleaning the café floor, front, and espresso machine before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The pastry case is stocked, the counter’s clean, and the espresso machine is heating up. I’m checking the floor now for anything else before the rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t just check it—finish it. Wipe the floor, clear anything out of place, and make sure the machine is ready now. I don’t want to hear about what you’re checking; I want it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. Don’t stand there confirming it to me—move. Wipe the floor, straighten the front, and check the machine again when you’re done. I want this place ready before the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want the floor clean, the front straight, and the machine ready. When you’re finished, come back and tell me it’s done—not before."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and do it right. I want that floor spotless, the front straight, and the machine hot. When you’re done, report back once—briefly. Not a word before then."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need another answer until it’s finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want that floor done, the front straight, and the machine ready. Don’t come back until it’s finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t tell me you’re on it—be on it. I want that floor finished, the front straight, and the machine ready now. When it’s done, report back once. Not before."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👩‍🍳",
+      "description": "working at Hobbs Cafe as a barista, making coffee drinks, and staying focused on duties @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to finish cleaning the café floor, front, and espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The pastry case is stocked, the counter’s clean, and the espresso machine is heating up. I’m checking the floor now for anything else before the rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t just check it—finish it. Wipe the floor, clear anything out of place, and make sure the machine is ready now. I don’t want to hear about what you’re checking; I want it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. Don’t stand there confirming it to me—move. Wipe the floor, straighten the front, and check the machine again when you’re done. I want this place ready before the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want the floor clean, the front straight, and the machine ready. When you’re finished, come back and tell me it’s done—not before."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and do it right. I want that floor spotless, the front straight, and the machine hot. When you’re done, report back once—briefly. Not a word before then."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need another answer until it’s finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want that floor done, the front straight, and the machine ready. Don’t come back until it’s finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t tell me you’re on it—be on it. I want that floor finished, the front straight, and the machine ready now. When it’s done, report back once. Not before."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:12:50"
+  }
+}

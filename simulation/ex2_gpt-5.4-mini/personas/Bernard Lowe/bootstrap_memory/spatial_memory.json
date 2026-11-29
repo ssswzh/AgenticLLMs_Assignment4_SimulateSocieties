@@ -2,23 +2,23 @@
   "the Ville": {
     "Bernard Lowe's apartment": {
       "bathroom": [
-        "shower",
         "bathroom sink",
-        "toilet"
+        "toilet",
+        "shower"
       ],
       "main room": [
+        "refrigerator",
         "closet",
         "shelf",
         "bed",
-        "desk",
-        "refrigerator"
+        "desk"
       ]
     },
     "Dorm for Oak Hill College": {
       "common room": [
+        "common room sofa",
         "pool table",
-        "common room table",
-        "common room sofa"
+        "common room table"
       ],
       "garden": [
         "dorm garden"
@@ -26,33 +26,33 @@
     },
     "Giorgio Rossi's apartment": {
       "bathroom": [
-        "shower",
-        "bathroom sink"
+        "bathroom sink",
+        "shower"
       ],
       "main room": [
-        "bed",
-        "blackboard",
         "desk",
+        "blackboard",
         "cooking area",
         "kitchen sink",
-        "closet"
+        "closet",
+        "bed"
       ]
     },
     "Harvey Oak Supply Store": {
       "supply store": [
-        "behind the supply store counter",
         "supply store counter",
-        "supply store product shelf"
+        "supply store product shelf",
+        "behind the supply store counter"
       ]
     },
     "Hobbs Cafe": {
       "cafe": [
-        "behind the cafe counter",
-        "piano",
-        "refrigerator",
         "cafe customer seating",
         "cooking area",
-        "kitchen sink"
+        "kitchen sink",
+        "behind the cafe counter",
+        "piano",
+        "refrigerator"
       ]
     },
     "Johnson Park": {
@@ -62,17 +62,17 @@
     },
     "Ryan Park's apartment": {
       "bathroom": [
-        "shower",
         "bathroom sink",
-        "toilet"
+        "toilet",
+        "shower"
       ],
       "main room": [
-        "bed",
-        "cooking area",
-        "kitchen sink",
         "refrigerator",
         "closet",
-        "computer desk"
+        "computer desk",
+        "bed",
+        "cooking area",
+        "kitchen sink"
       ]
     },
     "The Rose and Crown Pub": {
@@ -88,12 +88,12 @@
     },
     "The Willows Market and Pharmacy": {
       "store": [
-        "behind the pharmacy counter",
-        "pharmacy store shelf",
-        "pharmacy store counter",
         "grocery store shelf",
         "behind the grocery counter",
-        "grocery store counter"
+        "grocery store counter",
+        "behind the pharmacy counter",
+        "pharmacy store shelf",
+        "pharmacy store counter"
       ]
     }
   }

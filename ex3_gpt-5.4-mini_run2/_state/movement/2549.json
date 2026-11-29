@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving Dolores a strict pre-opening checklist and demanding exact inventory counts before the café opens @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You're late enough already—don't stand there. Get the espresso machine warmed up, restock the cups, and check the counter. I want a full count on lids and supplies before we open. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get the machine warmed up, restock the cups, and count the lids and supplies right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And do it in that order. I want the lids counted before you touch the pastry case, and I want the espresso machine checked last. When you're done, report back to me immediately with the exact cup count and whether the lids are fully stocked. No guessing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Lids first, then the pastry case, and the espresso machine last. I’ll count everything exactly and report back as soon as I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. And do not stop to chat or wander off for anything else. I want that count on my desk the moment you're finished, and I expect the machine ready before the first customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it now and bring you the exact count as soon as I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to it. I want that count exact, and if anything is short, you tell me immediately—before I have to ask."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. I want the count exact, the lids full, and the machine ready. If anything is missing, you come straight back and tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving Dolores a strict pre-opening checklist and demanding exact inventory counts before the café opens @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You're late enough already—don't stand there. Get the espresso machine warmed up, restock the cups, and check the counter. I want a full count on lids and supplies before we open. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get the machine warmed up, restock the cups, and count the lids and supplies right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And do it in that order. I want the lids counted before you touch the pastry case, and I want the espresso machine checked last. When you're done, report back to me immediately with the exact cup count and whether the lids are fully stocked. No guessing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Lids first, then the pastry case, and the espresso machine last. I’ll count everything exactly and report back as soon as I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. And do not stop to chat or wander off for anything else. I want that count on my desk the moment you're finished, and I expect the machine ready before the first customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it now and bring you the exact count as soon as I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to it. I want that count exact, and if anything is short, you tell me immediately—before I have to ask."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. I want the count exact, the lids full, and the machine ready. If anything is missing, you come straight back and tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "serving customers, wiping tables, and managing the busy afternoon at the cafe (preparing beverages) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:03:50"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "🌅🍳",
+      "description": "waking up and completing his morning routine (eating breakfast) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "dividing morning opening tasks by starting the drip coffee and warming the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I’m just finishing breakfast and getting ready for work. Have you started the drip coffee yet, or should I?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning. I haven’t started it yet, so if you want to take the drip coffee, that’d be great. I’ll warm up the espresso machine after that and check the cups and milk."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ll start the drip coffee now. Thanks for taking the espresso machine and checking supplies."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’ll get the espresso machine warming up now and then I’ll check the cups and milk. Let me know if you need anything else before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’m heading to the drip coffee now, then I’ll be ready to open."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "dividing morning opening tasks by starting the drip coffee and warming the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I’m just finishing breakfast and getting ready for work. Have you started the drip coffee yet, or should I?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning. I haven’t started it yet, so if you want to take the drip coffee, that’d be great. I’ll warm up the espresso machine after that and check the cups and milk."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ll start the drip coffee now. Thanks for taking the espresso machine and checking supplies."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’ll get the espresso machine warming up now and then I’ll check the cups and milk. Let me know if you need anything else before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’m heading to the drip coffee now, then I’ll be ready to open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:44:30"
+  }
+}

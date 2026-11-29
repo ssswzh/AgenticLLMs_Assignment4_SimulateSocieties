@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding that the bar be finished immediately, with the espresso hot, pastry case stocked, counters spotless, and the floor clear @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m on the bar now—espresso machine is heating, cups are being restocked, and I’m wiping down the pastry case next. I’ll let you know when each part’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate every move—just finish it. I want the espresso hot, the pastry case stocked, and the counters spotless. If anything is missing, you fix it immediately. Then report back when the bar is actually ready."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the bar and report back when it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another update until the bar is ready and the floor is clear."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the bar finished, the floor clear, and no excuses when I check it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to work and don’t waste my time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I’ll be checking the bar and the floor. If it isn’t ready, you’ll hear about it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I’m not interested in promises—I’m interested in a ready bar. No delays, no mistakes. I’ll be checking the espresso, the counters, and the pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and finish the work. I want the espresso machine hot, the pastry case stocked, and the counters clean when I come through. If anything is out of place, fix it before I have to point it out."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📝",
+      "description": "working at Hobbs Cafe, keeping up with the morning rush (taking customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding that the bar be finished immediately, with the espresso hot, pastry case stocked, counters spotless, and the floor clear @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m on the bar now—espresso machine is heating, cups are being restocked, and I’m wiping down the pastry case next. I’ll let you know when each part’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate every move—just finish it. I want the espresso hot, the pastry case stocked, and the counters spotless. If anything is missing, you fix it immediately. Then report back when the bar is actually ready."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the bar and report back when it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another update until the bar is ready and the floor is clear."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the bar finished, the floor clear, and no excuses when I check it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to work and don’t waste my time."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I’ll be checking the bar and the floor. If it isn’t ready, you’ll hear about it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I’m not interested in promises—I’m interested in a ready bar. No delays, no mistakes. I’ll be checking the espresso, the counters, and the pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and finish the work. I want the espresso machine hot, the pastry case stocked, and the counters clean when I come through. If anything is out of place, fix it before I have to point it out."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:13:00"
+  }
+}

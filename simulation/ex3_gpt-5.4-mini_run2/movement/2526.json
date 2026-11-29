@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👥",
+      "description": "continuing to manage cafe operations and handle customers, supervising the baristas closely (answering customer questions) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks at the café, with Dolores handling the espresso machine while Maeve clears the counter, finishes tables, and prepares for a final cup and lid count @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi, Maeve. I’ve restocked the cups and lids, and I’m checking the pastry case now. Do you want me to handle the espresso machine next?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes—please do the espresso machine next. I’ll keep the counter clear and finish the tables, then I can check the pastry case after you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll take the espresso machine now, and I’ll let you know when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the counter moving and clean up these tables while you do that. Let me know if you need anything else after the machine’s set."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll finish the machine and check back with you when it’s ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once it’s set, I’ll finish the pastry case and then we can do a quick count on cups and lids before opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll let you know as soon as the espresso machine is set, and then we can do the cup and lid count together."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll keep the tables and counter moving, and I’ll be ready for the count when you’re done. Just let me know if anything’s running low."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the machine and then we can do the count together before opening."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks at the café, with Dolores handling the espresso machine while Maeve clears the counter, finishes tables, and prepares for a final cup and lid count @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi, Maeve. I’ve restocked the cups and lids, and I’m checking the pastry case now. Do you want me to handle the espresso machine next?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes—please do the espresso machine next. I’ll keep the counter clear and finish the tables, then I can check the pastry case after you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll take the espresso machine now, and I’ll let you know when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the counter moving and clean up these tables while you do that. Let me know if you need anything else after the machine’s set."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll finish the machine and check back with you when it’s ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once it’s set, I’ll finish the pastry case and then we can do a quick count on cups and lids before opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll let you know as soon as the espresso machine is set, and then we can do the cup and lid count together."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll keep the tables and counter moving, and I’ll be ready for the count when you’re done. Just let me know if anything’s running low."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the machine and then we can do the count together before opening."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:00:00"
+  }
+}

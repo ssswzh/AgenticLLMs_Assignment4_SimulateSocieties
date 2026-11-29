@@ -2,29 +2,29 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        73,
-        19
+        74,
+        14
       ],
-      "pronunciato": "☀️",
-      "description": "waking up, completing morning routine, walking to Hobbs Cafe (checking the weather) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "pronunciato": "🛏️⏰",
+      "description": "waking up, getting dressed, and completing the morning routine (getting out of bed) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        121,
-        46
+        123,
+        57
       ],
-      "pronunciato": "🍳",
-      "description": "waking up, completing morning routine, having breakfast (checking the phone for messages) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "pronunciato": "🌅🍳",
+      "description": "waking up, getting ready for the day, having breakfast, and walking to Hobbs Cafe (getting out of bed and making the bed) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
       "chat": null
     },
     "Maeve Millay": {
       "movement": [
-        123,
-        45
+        127,
+        46
       ],
-      "pronunciato": "🌅",
-      "description": "waking up, completing morning routine, having breakfast (waking up) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+      "pronunciato": "🌅🪥",
+      "description": "waking up, washing up, having breakfast, getting ready for work (washing up) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
       "chat": null
     }
   },

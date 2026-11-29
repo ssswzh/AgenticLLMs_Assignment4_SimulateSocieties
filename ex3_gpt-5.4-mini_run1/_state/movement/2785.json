@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being sharply instructed to finish cleaning and straightening the pastry case, front glass, and espresso station before the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’ve finished the counter and the machines are clean. I’m restocking the cups now—do you want me to check the pastry case next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Check the pastry case now. I want it full, straight, and presentable before the rush gets worse. Then wipe the front glass and make sure the espresso station is set. Don’t ask me again—just do it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get the pastry case, wipe the front glass, and reset the espresso station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And move quickly. I want the pastry case finished and the front glass clear before the line builds. If anything is out of place, fix it immediately and then come back to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want status updates, I want the pastry case done and the front glass clear. If you finish that, move straight to the espresso station and make sure everything is aligned. I’ll be checking."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I’ll be at the front—if the pastry case isn’t finished, don’t come back to me until it is. And when you’re done, stand the espresso station up properly. I want it exact."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the pastry case, clear the front glass, and set the espresso station exactly as you want it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I’ll check the pastry case, the glass, and the espresso station myself when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it properly. I don’t want excuses, I don’t want delays, and I don’t want to see you standing around until the pastry case, glass, and espresso station are all exact."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I’ll be at the front—when the pastry case, glass, and espresso station are done, I’ll check them myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it now. I want the pastry case full, the front glass clear, and the espresso station exact before the line gets any worse. When you’re done, come back and tell me once—not before."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👩‍🍳",
+      "description": "working at Hobbs Cafe as a barista, making coffee drinks, and staying focused on duties @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being sharply instructed to finish cleaning and straightening the pastry case, front glass, and espresso station before the rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’ve finished the counter and the machines are clean. I’m restocking the cups now—do you want me to check the pastry case next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Check the pastry case now. I want it full, straight, and presentable before the rush gets worse. Then wipe the front glass and make sure the espresso station is set. Don’t ask me again—just do it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get the pastry case, wipe the front glass, and reset the espresso station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And move quickly. I want the pastry case finished and the front glass clear before the line builds. If anything is out of place, fix it immediately and then come back to me."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want status updates, I want the pastry case done and the front glass clear. If you finish that, move straight to the espresso station and make sure everything is aligned. I’ll be checking."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I’ll be at the front—if the pastry case isn’t finished, don’t come back to me until it is. And when you’re done, stand the espresso station up properly. I want it exact."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the pastry case, clear the front glass, and set the espresso station exactly as you want it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I’ll check the pastry case, the glass, and the espresso station myself when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it properly. I don’t want excuses, I don’t want delays, and I don’t want to see you standing around until the pastry case, glass, and espresso station are all exact."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I’ll be at the front—when the pastry case, glass, and espresso station are done, I’ll check them myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it now. I want the pastry case full, the front glass clear, and the espresso station exact before the line gets any worse. When you’re done, come back and tell me once—not before."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:43:10"
+  }
+}

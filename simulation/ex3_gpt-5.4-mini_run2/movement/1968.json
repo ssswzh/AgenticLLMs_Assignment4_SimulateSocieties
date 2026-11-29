@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a barista through a strict step-by-step opening routine, demanding the counter be cleared, the espresso station checked, and the pastry case stocked before the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’ve started the bar—espresso machine is on, and I’m restocking the cups now. I’ll move to the pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop at the pastry case—finish the cups and lids first, then wipe the counter, then check the espresso station again. I want everything in order before the rush builds. No skipping steps."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. Cups and lids first, then the counter, then I’ll recheck the espresso station. I’ll let you know when each step’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t wait to be asked—move through it and report back when it’s done. I want the counter clear and the espresso station checked before the line forms."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now—I’ll finish the cups and lids, wipe the counter, and check the espresso station again, then report back."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now, and do it properly. I don’t want to hear about it again until it’s finished. If anything is out of place, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the counter and espresso station now, and I’ll report back when it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the counter clear, the station checked, and the pastry case next. No delays, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing. I want the counter cleared, the espresso station checked, and the pastry case stocked—now. Don’t come back to me until it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the counter, checking the espresso station, and stocking the pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. When the pastry case is stocked, come back and tell me exactly what’s done—no wandering, no commentary. I’ll check it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the pastry case and come back with exactly what’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do that, and do it without dragging your feet. When you’re finished, report back in one sentence: what’s done, what’s left, and whether the station is ready for the rush. Nothing else."
+        ],
+        [
+          "Maeve Millay",
+          "Pastry case stocked; counter clear; espresso station checked; nothing left but a final wipe, and the station is ready for the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the final wipe, then stay on the floor and keep the station ready. If anything slips, fix it immediately. I’ll be checking."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🧼",
+      "description": "working at Hobbs Cafe, preparing drinks and cleaning the counter (washing hands) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a barista through a strict step-by-step opening routine, demanding the counter be cleared, the espresso station checked, and the pastry case stocked before the rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’ve started the bar—espresso machine is on, and I’m restocking the cups now. I’ll move to the pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop at the pastry case—finish the cups and lids first, then wipe the counter, then check the espresso station again. I want everything in order before the rush builds. No skipping steps."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. Cups and lids first, then the counter, then I’ll recheck the espresso station. I’ll let you know when each step’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t wait to be asked—move through it and report back when it’s done. I want the counter clear and the espresso station checked before the line forms."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now—I’ll finish the cups and lids, wipe the counter, and check the espresso station again, then report back."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now, and do it properly. I don’t want to hear about it again until it’s finished. If anything is out of place, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the counter and espresso station now, and I’ll report back when it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the counter clear, the station checked, and the pastry case next. No delays, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing. I want the counter cleared, the espresso station checked, and the pastry case stocked—now. Don’t come back to me until it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the counter, checking the espresso station, and stocking the pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. When the pastry case is stocked, come back and tell me exactly what’s done—no wandering, no commentary. I’ll check it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the pastry case and come back with exactly what’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do that, and do it without dragging your feet. When you’re finished, report back in one sentence: what’s done, what’s left, and whether the station is ready for the rush. Nothing else."
+        ],
+        [
+          "Maeve Millay",
+          "Pastry case stocked; counter clear; espresso station checked; nothing left but a final wipe, and the station is ready for the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the final wipe, then stay on the floor and keep the station ready. If anything slips, fix it immediately. I’ll be checking."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:27:00"
+  }
+}

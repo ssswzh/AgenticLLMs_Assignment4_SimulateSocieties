@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to clear the counter, restock milk and syrups, and ready the espresso machine before the lunch rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. The milk and syrups need to be restocked now, and I want the counter cleared before the lunch rush gets any worse. Don’t stand there—finish it and make sure the espresso machine is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and do it now. I don’t want to hear about it again until the counter is clear and the machine is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear the counter and restock the milk and syrups now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want that counter clear, the milk and syrups stocked, and the espresso machine ready before I have to look at it again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I’ll check the counter myself when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’m not waiting all day."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and get it done. I want that counter clear, the milk and syrups restocked, and the espresso machine ready when I come back to check it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stop until it’s done. I’ll be back to check the counter, the milk, the syrups, and the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it. I want no excuses and no delays—just get the counter clear, the milk and syrups restocked, and the espresso machine ready before I come back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to clear the counter, restock milk and syrups, and ready the espresso machine before the lunch rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. The milk and syrups need to be restocked now, and I want the counter cleared before the lunch rush gets any worse. Don’t stand there—finish it and make sure the espresso machine is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and do it now. I don’t want to hear about it again until the counter is clear and the machine is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear the counter and restock the milk and syrups now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want that counter clear, the milk and syrups stocked, and the espresso machine ready before I have to look at it again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I’ll check the counter myself when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’m not waiting all day."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and get it done. I want that counter clear, the milk and syrups restocked, and the espresso machine ready when I come back to check it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stop until it’s done. I’ll be back to check the counter, the milk, the syrups, and the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it. I want no excuses and no delays—just get the counter clear, the milk and syrups restocked, and the espresso machine ready before I come back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🧑‍💼🗂️",
+      "description": "staying busy behind the counter, helping customers, keeping tasks organized (organizing supplies behind the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:26:10"
+  }
+}

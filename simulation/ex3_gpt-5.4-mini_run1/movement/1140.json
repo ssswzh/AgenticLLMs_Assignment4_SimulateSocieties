@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "barking orders to get the cafe ready before opening, demanding the espresso machine be hot, the pastry case stocked, and the counters cleaned @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the cafe opens at eight. I want the espresso machine hot, the pastry case stocked, and the counters wiped down now. No talking—just finish the setup."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another update until the machine is hot and the front is clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get to it. I want that machine hot, the pastries filled, and the counters clean before I have to ask again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. I’ll be at the front—don’t come back until the espresso machine is hot and the counter is clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the front ready and the pastry case full before the doors open. Don’t make me come back and check your work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m moving, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t waste time talking—get the machine hot, stock the pastry case, and wipe the front counter. I’ll check it myself in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the machine hot, the pastry case full, and the front counter spotless before eight. I’ll check it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it and stop reporting to me. I’ll inspect the front in a minute—if the machine isn’t hot and the counter isn’t clean, you’ll do it again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "barking orders to get the cafe ready before opening, demanding the espresso machine be hot, the pastry case stocked, and the counters cleaned @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the cafe opens at eight. I want the espresso machine hot, the pastry case stocked, and the counters wiped down now. No talking—just finish the setup."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another update until the machine is hot and the front is clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get to it. I want that machine hot, the pastries filled, and the counters clean before I have to ask again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. I’ll be at the front—don’t come back until the espresso machine is hot and the counter is clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the front ready and the pastry case full before the doors open. Don’t make me come back and check your work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m moving, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t waste time talking—get the machine hot, stock the pastry case, and wipe the front counter. I’ll check it myself in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the machine hot, the pastry case full, and the front counter spotless before eight. I’ll check it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it and stop reporting to me. I’ll inspect the front in a minute—if the machine isn’t hot and the counter isn’t clean, you’ll do it again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe, starting work at Hobbs Cafe, preparing the cafe for the morning rush @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:09:00"
+  }
+}

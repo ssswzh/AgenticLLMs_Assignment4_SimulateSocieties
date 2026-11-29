@@ -3,28 +3,158 @@
     "Bernard Lowe": {
       "movement": [
         76,
-        19
+        25
       ],
-      "pronunciato": "☕",
-      "description": "opening Hobbs Cafe, managing operations, monitoring baristas (checking the oven temperature) @ the Ville:Hobbs Cafe:cafe:cooking area",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "giving Dolores strict cleaning instructions and demanding confirmation @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Lights on, equipment checked, and I want the counters spotless before the first customer walks in. No delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ve got it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t stand there waiting for me to inspect every step."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. I’ll be at the counter when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And make sure you actually wipe the espresso machine this time. I don’t want to see a speck of residue when I come back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe it down and finish the counters now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t rush through it just to say it’s done. I want it done right the first time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it right."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll be at the counter—if I find anything missed, you’ll redo it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "And Dolores—when you’re done, report back to me. I want confirmation, not assumptions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish and report back when everything is done."
+        ]
+      ]
     },
     "Dolores Abernathy": {
       "movement": [
-        122,
-        45
+        76,
+        24
       ],
-      "pronunciato": "🍳",
-      "description": "waking up, completing morning routine, having breakfast (eating breakfast) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "giving Dolores strict cleaning instructions and demanding confirmation @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Lights on, equipment checked, and I want the counters spotless before the first customer walks in. No delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ve got it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t stand there waiting for me to inspect every step."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. I’ll be at the counter when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And make sure you actually wipe the espresso machine this time. I don’t want to see a speck of residue when I come back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe it down and finish the counters now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t rush through it just to say it’s done. I want it done right the first time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it right."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll be at the counter—if I find anything missed, you’ll redo it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "And Dolores—when you’re done, report back to me. I want confirmation, not assumptions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish and report back when everything is done."
+        ]
+      ]
     },
     "Maeve Millay": {
       "movement": [
-        122,
-        45
+        93,
+        37
       ],
-      "pronunciato": "🌅🍳",
-      "description": "waking up, completing morning routine, having breakfast (preparing breakfast items) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe, arriving for the start of the shift (leaving the dorm) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     }
   },

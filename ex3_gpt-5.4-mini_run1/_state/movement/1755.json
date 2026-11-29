@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent instructions to finish the pastry case, clean the counter, and warm the espresso machine before checking the front @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. The front counter’s wiped down, and I’m starting on the pastry case now. Do you want me to warm the espresso machine next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Warm it now. I want the pastry case finished first, then the espresso machine hot and ready. Don’t stop to ask—just do it, and report back once the front is fully ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the pastry case, then warm the espresso machine and report back when the front is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I don’t want to hear about it again until the pastry case is full, the counter is clean, and the espresso machine is hot. Then report back once—once."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking—get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and work. I’ll check the front in a minute. Make sure the pastry case is full, the counter is clean, and the espresso machine is hot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m working on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I’m checking the front in a minute, and I expect it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and stop confirming it. I’ll check the front in a minute."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent instructions to finish the pastry case, clean the counter, and warm the espresso machine before checking the front @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. The front counter’s wiped down, and I’m starting on the pastry case now. Do you want me to warm the espresso machine next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Warm it now. I want the pastry case finished first, then the espresso machine hot and ready. Don’t stop to ask—just do it, and report back once the front is fully ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the pastry case, then warm the espresso machine and report back when the front is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I don’t want to hear about it again until the pastry case is full, the counter is clean, and the espresso machine is hot. Then report back once—once."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking—get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and work. I’ll check the front in a minute. Make sure the pastry case is full, the counter is clean, and the espresso machine is hot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m working on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I’m checking the front in a minute, and I expect it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and stop confirming it. I’ll check the front in a minute."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧑‍🍳",
+      "description": "serving customers at the counter, making coffee drinks, restocking supplies (making coffee drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:51:30"
+  }
+}

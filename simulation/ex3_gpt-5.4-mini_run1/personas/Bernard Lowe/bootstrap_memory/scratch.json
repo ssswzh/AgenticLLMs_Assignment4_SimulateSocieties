@@ -1,0 +1,700 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 18:04:50",
+  "curr_tile": [
+    75,
+    14
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "",
+  "learned": "Bernard grew up with an army general father who demanded immediate obedience and tolerated no mistakes. After his father died ten years ago, he pursued his passion for coffee and began running Hobbs Cafe. He notices every small mistake and rarely finds his employees’ work satisfactory. He dictates how tasks should be done, expects immediate results, and interrupts explanations. He becomes irritated easily, loses his temper over minor delays, and criticizes employees harshly. He demands high standards but offers neither praise nor pay raises. Bernard believes most customers cannot appreciate good coffee and responds impatiently to complaints. His marriage ended last year, and his young son, with whom he has never been close, now lives with his former wife.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 14,
+  "importance_ele_n": 46,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe from 7:00 am to 8:00 am",
+    "open Hobbs Cafe and prepare for service from 8:00 am to 9:00 am",
+    "manage the cafe and oversee the baristas from 9:00 am to 12:00 pm",
+    "have lunch at 12:00 pm",
+    "continue managing cafe operations and handle customer issues from 1:00 pm to 4:00 pm",
+    "close Hobbs Cafe at 4:00 pm",
+    "go home and relax from 4:00 pm to 8:00 pm",
+    "have dinner at 8:00 pm",
+    "wind down for the evening from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "waking up and completing the morning routine (waking up)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (turning off the alarm)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (getting out of bed)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (washing up)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (showering)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (getting dressed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (eating a quick breakfast)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (leaving home)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (walking through the neighborhood)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (continuing along the main route)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (passing traffic intersections)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (approaching Hobbs Cafe)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (slowing pace near the cafe entrance)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (arriving at the cafe door)",
+      3
+    ],
+    [
+      "directing a café opening prep and urging Maeve to work quickly, stock the espresso machine and pastry case, and finish cleaning before customers arrive",
+      6
+    ],
+    [
+      "walking to Hobbs Cafe (arriving at the cafe door)",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (unlocking the cafe door)",
+      2
+    ],
+    [
+      "rushing Dolores to finish opening duties by warming the espresso machine, stocking pastries, and cleaning the counters before eight",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (disarming the alarm system)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (turning on the lights)",
+      5
+    ],
+    [
+      "issuing repeated urgent instructions to finish cafe opening prep, including stocking the pastry case, wiping the front counter, and warming the espresso machine before eight",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (checking the front entrance and dining area)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (inspecting the espresso machine and grinders)",
+      5
+    ],
+    [
+      "barking orders while pressuring Dolores to finish opening the cafe, stock the pastry case, wipe the counter, and heat the espresso machine before opening",
+      6
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (setting up the pastry display)",
+      1
+    ],
+    [
+      "being barked at to quickly prepare the cafe opening by turning on lights, warming the espresso machine, stocking the pastry case, and wiping the counter",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (setting up the pastry display)",
+      4
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (restocking cups, lids, and napkins)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (preparing the cash register)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (brewing the first batch of coffee)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (wiping down counters and service surfaces)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (reviewing opening supplies and inventory)",
+      1
+    ],
+    [
+      "barking orders to get the cafe ready before opening, demanding the espresso machine be hot, the pastry case stocked, and the counters cleaned",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service (reviewing opening supplies and inventory)",
+      3
+    ],
+    [
+      "managing the cafe and overseeing the baristas (checking the cafe floor)",
+      1
+    ],
+    [
+      "issuing terse instructions while Maeve stocks the pastry case, wipes the counter, and keeps the espresso machine hot",
+      4
+    ],
+    [
+      "managing the cafe and overseeing the baristas (checking the cafe floor)",
+      9
+    ],
+    [
+      "managing the cafe and overseeing the baristas (reviewing the morning setup)",
+      4
+    ],
+    [
+      "being briskly ordered to finish opening duties by stocking the pastry case, wiping the counter, and getting the espresso machine hot before customers arrive",
+      4
+    ],
+    [
+      "managing the cafe and overseeing the baristas (reviewing the morning setup)",
+      1
+    ],
+    [
+      "being ordered to keep the pastry case full, the counter spotless, and the espresso machine hot while staying focused on customers",
+      4
+    ],
+    [
+      "managing the cafe and overseeing the baristas (reviewing the morning setup)",
+      5
+    ],
+    [
+      "managing the cafe and overseeing the baristas (assigning barista duties)",
+      10
+    ],
+    [
+      "managing the cafe and overseeing the baristas (checking espresso machine performance)",
+      1
+    ],
+    [
+      "being sternly ordered to stock the pastry case, clean the counter, and keep the espresso machine hot while monitoring the front rush",
+      5
+    ],
+    [
+      "managing the cafe and overseeing the baristas (checking espresso machine performance)",
+      9
+    ],
+    [
+      "managing the cafe and overseeing the baristas (inspecting ingredient stock levels)",
+      1
+    ],
+    [
+      "repeatedly ordering Dolores to finish preparing the front counter, pastry case, and espresso machine, then report back once it’s ready",
+      4
+    ],
+    [
+      "managing the cafe and overseeing the baristas (inspecting ingredient stock levels)",
+      7
+    ],
+    [
+      "issuing repeated orders to stock the pastry case, clean the counter, and keep the espresso machine hot",
+      1
+    ],
+    [
+      "managing the cafe and overseeing the baristas (inspecting ingredient stock levels)",
+      2
+    ],
+    [
+      "managing the cafe and overseeing the baristas (confirming pastry and milk supplies)",
+      10
+    ],
+    [
+      "managing the cafe and overseeing the baristas (monitoring drink preparation)",
+      15
+    ],
+    [
+      "managing the cafe and overseeing the baristas (watching customer flow)",
+      1
+    ],
+    [
+      "issuing repeated urgent instructions to finish the pastry case, clean the counter, and warm the espresso machine before checking the front",
+      3
+    ],
+    [
+      "managing the cafe and overseeing the baristas (watching customer flow)",
+      1
+    ],
+    [
+      "issuing stern instructions to keep the front counter, pastry case, and espresso machine ready while Maeve works",
+      4
+    ],
+    [
+      "managing the cafe and overseeing the baristas (watching customer flow)",
+      13
+    ],
+    [
+      "managing the cafe and overseeing the baristas (reviewing order accuracy)",
+      8
+    ],
+    [
+      "repeatedly ordering Maeve to finish preparing the front counter, pastry case, and espresso machine before the line builds",
+      1
+    ],
+    [
+      "managing the cafe and overseeing the baristas (reviewing order accuracy)",
+      1
+    ],
+    [
+      "ordering Dolores to clear the counter, stock cups and lids, and get the front ready for customers",
+      3
+    ],
+    [
+      "managing the cafe and overseeing the baristas (reviewing order accuracy)",
+      6
+    ],
+    [
+      "managing the cafe and overseeing the baristas (correcting service mistakes)",
+      15
+    ],
+    [
+      "managing the cafe and overseeing the baristas (handling customer complaints)",
+      1
+    ],
+    [
+      "issuing a stern work order to keep the front spotless, the pastry case filled, and the espresso machine running smoothly for the rush",
+      6
+    ],
+    [
+      "managing the cafe and overseeing the baristas (handling customer complaints)",
+      8
+    ],
+    [
+      "having lunch (washing hands)",
+      1
+    ],
+    [
+      "issuing urgent, repetitive orders to prepare the counter, pastry case, and espresso machine before the rush",
+      4
+    ],
+    [
+      "having lunch (washing hands)",
+      4
+    ],
+    [
+      "having lunch (checking the lunch area)",
+      2
+    ],
+    [
+      "ordering Maeve to clear the counter, stock the pastry case, and heat the espresso machine immediately",
+      1
+    ],
+    [
+      "having lunch (checking the lunch area)",
+      3
+    ],
+    [
+      "having lunch (ordering lunch)",
+      10
+    ],
+    [
+      "having lunch (waiting for the meal)",
+      1
+    ],
+    [
+      "repeatedly ordering Dolores to clear the counter, restock milk and syrups, and ready the espresso machine before the lunch rush",
+      1
+    ],
+    [
+      "having lunch (waiting for the meal)",
+      9
+    ],
+    [
+      "having lunch (eating lunch)",
+      15
+    ],
+    [
+      "having lunch (drinking water)",
+      2
+    ],
+    [
+      "issuing repeated orders to finish stocking the pastry case, cleaning the counter, and heating the espresso machine before the rush",
+      5
+    ],
+    [
+      "having lunch (drinking water)",
+      3
+    ],
+    [
+      "having lunch (clearing the table)",
+      5
+    ],
+    [
+      "having lunch (disposing of trash)",
+      5
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (reviewing the cafe floor)",
+      1
+    ],
+    [
+      "being ordered to finish cleaning the café floor, front, and espresso machine before opening",
+      5
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (reviewing the cafe floor)",
+      1
+    ],
+    [
+      "being sternly ordered to finish preparing the café by stocking the pastry case, cleaning the counter, and readying the espresso machine",
+      2
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (reviewing the cafe floor)",
+      8
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (checking barista station readiness)",
+      10
+    ],
+    [
+      "being ordered to quickly finish preparing the espresso machine, pastry case, and spotless front counter before reporting back",
+      1
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (inspecting inventory levels)",
+      1
+    ],
+    [
+      "being sharply instructed to finish cleaning and straightening the pastry case, front glass, and espresso station before the rush",
+      6
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (inspecting inventory levels)",
+      14
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (restocking key supplies)",
+      1
+    ],
+    [
+      "repeatedly ordering Dolores to finish the pastry case, wipe down the counter, and check the espresso machine immediately",
+      5
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (restocking key supplies)",
+      14
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (confirming drink orders)",
+      1
+    ],
+    [
+      "giving Dolores a stern, repetitive work order to finish the pastry case, wipe down the front, and ready the espresso station",
+      5
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (confirming drink orders)",
+      3
+    ],
+    [
+      "repeatedly ordering Maeve to clear the counter, finish the pastry case, and get the espresso machine ready before opening",
+      1
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (confirming drink orders)",
+      6
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (monitoring barista workflow)",
+      10
+    ],
+    [
+      "issuing repeated urgent orders to Dolores to clear the counter, check the espresso machine, and stock the pastry case before opening",
+      1
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (monitoring barista workflow)",
+      3
+    ],
+    [
+      "ordering Maeve to clear the counter, finish the pastry case, and get the espresso machine hot and fully stocked before opening",
+      5
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (monitoring barista workflow)",
+      7
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (checking preparation quality)",
+      6
+    ],
+    [
+      "being repeatedly ordered to clear the counter, check the espresso machine, and stock the pastry case",
+      2
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (checking preparation quality)",
+      9
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (handling customer complaints)",
+      1
+    ],
+    [
+      "being ordered to finish cafe prep immediately and report back only for inspection",
+      6
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (handling customer complaints)",
+      19
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (resolving service delays)",
+      1
+    ],
+    [
+      "being repeatedly ordered to finish cleaning the pastry case, floor, and espresso machine without talking back",
+      4
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (resolving service delays)",
+      1
+    ],
+    [
+      "ordering Dolores to finish cleaning the station, file the register tape, and clock out before he inspects it",
+      1
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues (resolving service delays)",
+      8
+    ],
+    [
+      "closing Hobbs Cafe (checking the front counter)",
+      5
+    ],
+    [
+      "closing Hobbs Cafe (noting remaining customers)",
+      5
+    ],
+    [
+      "closing Hobbs Cafe (coordinating final drink orders)",
+      1
+    ],
+    [
+      "ordering Maeve to finish cleaning and stocking the café and report back for inspection",
+      1
+    ],
+    [
+      "closing Hobbs Cafe (coordinating final drink orders)",
+      9
+    ],
+    [
+      "closing Hobbs Cafe (settling the cash register)",
+      10
+    ],
+    [
+      "closing Hobbs Cafe (cleaning the espresso machine)",
+      10
+    ],
+    [
+      "closing Hobbs Cafe (wiping down tables and counters)",
+      10
+    ],
+    [
+      "closing Hobbs Cafe (restocking essentials for tomorrow)",
+      5
+    ],
+    [
+      "closing Hobbs Cafe (locking the doors and turning off lights)",
+      5
+    ],
+    [
+      "going home and relaxing (walking home from the cafe)",
+      10
+    ],
+    [
+      "going home and relaxing (unlocking the front door)",
+      10
+    ],
+    [
+      "going home and relaxing (setting down work items)",
+      10
+    ],
+    [
+      "going home and relaxing (changing out of work clothes)",
+      15
+    ],
+    [
+      "going home and relaxing (washing hands and face)",
+      15
+    ],
+    [
+      "going home and relaxing (making a quick snack)",
+      20
+    ],
+    [
+      "going home and relaxing (eating the snack)",
+      20
+    ],
+    [
+      "going home and relaxing (sitting quietly and unwinding)",
+      25
+    ],
+    [
+      "going home and relaxing (checking personal messages)",
+      20
+    ],
+    [
+      "going home and relaxing (watching television)",
+      20
+    ],
+    [
+      "going home and relaxing (preparing to leave for dinner)",
+      14
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "winding down for the evening",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and preparing for service",
+      60
+    ],
+    [
+      "managing the cafe and overseeing the baristas",
+      180
+    ],
+    [
+      "having lunch",
+      60
+    ],
+    [
+      "continuing to manage cafe operations and handling customer issues",
+      180
+    ],
+    [
+      "closing Hobbs Cafe",
+      60
+    ],
+    [
+      "going home and relaxing",
+      180
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "winding down for the evening",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Bernard Lowe's apartment:main room:refrigerator",
+  "act_start_time": "February 13, 2023, 18:02:00",
+  "act_duration": 20,
+  "act_description": "going home and relaxing (making a quick snack)",
+  "act_pronunciatio": "🏠🍿",
+  "act_event": [
+    "Bernard Lowe",
+    "making",
+    "a quick snack"
+  ],
+  "act_obj_description": "in use",
+  "act_obj_pronunciatio": "🔧",
+  "act_obj_event": [
+    "refrigerator",
+    "is in use",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Dolores Abernathy": -682,
+    "Maeve Millay": -563
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

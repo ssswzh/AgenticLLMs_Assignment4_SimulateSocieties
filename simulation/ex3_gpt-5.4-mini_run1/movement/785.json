@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "rushing Dolores to finish opening duties by warming the espresso machine, stocking pastries, and cleaning the counters before eight @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, lights on. I need the espresso machine warmed up, the pastry case stocked, and these counters spotless before eight. No delays—move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the lights now, and I’ll get the counter cleaned. Maeve’s handling the pastry case, and then I’ll meet her at the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t just meet her—check the machine yourself. If it isn’t up to temperature, fix it. And make sure those counters are actually clean, not merely wiped. We open at eight, Dolores. I want this place ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll check the temperature myself and make sure the counters are properly cleaned before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. And don’t stand there waiting for me to inspect your work—get it done and move on to the front. We’re opening in minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the machine hot, the counters clean, and the front set before the first customer walks in. If anything is missing, you fix it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. I don’t want excuses, I want the espresso machine ready and the front set before eight. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop announcing it and do it. I expect the espresso machine hot, the counters clean, and the front ready when I come back through here. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it and stop reporting every step to me. I’ll check the front when I’m ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get back to work. I’ll inspect the front myself in a minute. If the machine isn’t hot and the counters aren’t clean, I’ll know exactly who missed it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "rushing Dolores to finish opening duties by warming the espresso machine, stocking pastries, and cleaning the counters before eight @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, lights on. I need the espresso machine warmed up, the pastry case stocked, and these counters spotless before eight. No delays—move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the lights now, and I’ll get the counter cleaned. Maeve’s handling the pastry case, and then I’ll meet her at the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t just meet her—check the machine yourself. If it isn’t up to temperature, fix it. And make sure those counters are actually clean, not merely wiped. We open at eight, Dolores. I want this place ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll check the temperature myself and make sure the counters are properly cleaned before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. And don’t stand there waiting for me to inspect your work—get it done and move on to the front. We’re opening in minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I want the machine hot, the counters clean, and the front set before the first customer walks in. If anything is missing, you fix it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it. I don’t want excuses, I want the espresso machine ready and the front set before eight. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop announcing it and do it. I expect the espresso machine hot, the counters clean, and the front ready when I come back through here. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it and stop reporting every step to me. I’ll check the front when I’m ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get back to work. I’ll inspect the front myself in a minute. If the machine isn’t hot and the counters aren’t clean, I’ll know exactly who missed it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe, starting work at Hobbs Cafe, preparing the cafe for the morning rush (arriving at the cafe entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:09:50"
+  }
+}

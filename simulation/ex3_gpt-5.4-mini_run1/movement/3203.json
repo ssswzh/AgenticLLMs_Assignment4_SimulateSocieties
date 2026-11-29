@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to clear the counter, finish the pastry case, and get the espresso machine hot and fully stocked before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m on the drinks and restocking the cups now. Is there anything you want me to handle first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Clear the counter, finish the pastry case, and make sure the espresso machine is ready. I want the cups and beans fully stocked before we open, not after. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll clear the counter and finish the pastry case now, then check the espresso machine and restock the cups and beans before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking about it—do it. I want the counter clear now, and I want to see that pastry case finished before the first customer walks in. If the machine isn’t hot and ready, I’ll know it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and finish it. I want the counter clear, the pastry case set, and the espresso machine hot before the doors open. No excuses, no delays."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it and don’t come back until those three things are done. I’ll check the counter, the pastry case, and the machine myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it. I’ll be at the counter checking the pastry case and the machine. Don’t make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "I won’t. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it properly. I want that counter clear, the pastry case set, and the machine hot when I come back. Don’t make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until the counter is clear, the pastry case is finished, and the machine is hot. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get back to work and finish it. I want that counter clear, the pastry case set, and the espresso machine hot before we open. I’ll be checking."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧼",
+      "description": "working at Hobbs Cafe as a barista, cleaning the counter, and assisting customers (making coffee drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to clear the counter, finish the pastry case, and get the espresso machine hot and fully stocked before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m on the drinks and restocking the cups now. Is there anything you want me to handle first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Clear the counter, finish the pastry case, and make sure the espresso machine is ready. I want the cups and beans fully stocked before we open, not after. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll clear the counter and finish the pastry case now, then check the espresso machine and restock the cups and beans before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking about it—do it. I want the counter clear now, and I want to see that pastry case finished before the first customer walks in. If the machine isn’t hot and ready, I’ll know it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and finish it. I want the counter clear, the pastry case set, and the espresso machine hot before the doors open. No excuses, no delays."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it and don’t come back until those three things are done. I’ll check the counter, the pastry case, and the machine myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it. I’ll be at the counter checking the pastry case and the machine. Don’t make me wait."
+        ],
+        [
+          "Maeve Millay",
+          "I won’t. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it properly. I want that counter clear, the pastry case set, and the machine hot when I come back. Don’t make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until the counter is clear, the pastry case is finished, and the machine is hot. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get back to work and finish it. I want that counter clear, the pastry case set, and the espresso machine hot before we open. I’ll be checking."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:52:50"
+  }
+}

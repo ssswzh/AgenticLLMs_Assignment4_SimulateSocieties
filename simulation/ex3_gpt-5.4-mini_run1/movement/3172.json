@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent orders to Dolores to clear the counter, check the espresso machine, and stock the pastry case before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Counter first. Then check the espresso machine—now. I want the pastry case stocked and the front spotless before the doors open. No excuses, no delays. Just do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move, Dolores. I don't need to hear that you're on it—I need to see it done. Counter, machine, pastry case. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the counter cleared, the machine checked, and the pastry case filled before I have to ask again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then prove it. I want the machine running and the counter clear in the next minute. No more standing there waiting for permission."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word out of you until the counter is clear and the machine is ready. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and work. I want to see that counter clear and the machine ready when I look up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and finish it. I want the counter cleared, the machine checked, and the pastry case stocked before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t stop to announce it. Clear the counter, check the machine, and stock the pastry case. I want all three done before the first customer walks through that door."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent orders to Dolores to clear the counter, check the espresso machine, and stock the pastry case before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Counter first. Then check the espresso machine—now. I want the pastry case stocked and the front spotless before the doors open. No excuses, no delays. Just do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move, Dolores. I don't need to hear that you're on it—I need to see it done. Counter, machine, pastry case. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the counter cleared, the machine checked, and the pastry case filled before I have to ask again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then prove it. I want the machine running and the counter clear in the next minute. No more standing there waiting for permission."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word out of you until the counter is clear and the machine is ready. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and work. I want to see that counter clear and the machine ready when I look up. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and finish it. I want the counter cleared, the machine checked, and the pastry case stocked before the first customer walks in. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t stop to announce it. Clear the counter, check the machine, and stock the pastry case. I want all three done before the first customer walks through that door."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🫘",
+      "description": "making coffee drinks, restocking cups and beans, keeping interactions task-oriented (steaming milk) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:47:40"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciato": "🍽️🗑️",
+      "description": "having lunch (disposing of trash) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🍽️",
+      "description": "working at Hobbs Cafe as a barista, helping with the lunch crowd, and keeping interactions task-oriented (handling the lunch crowd line) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🧑‍🍳🧹",
+      "description": "serving customers, cleaning the work area, handling the midday rush (checking the counter area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:07:50"
+  }
+}

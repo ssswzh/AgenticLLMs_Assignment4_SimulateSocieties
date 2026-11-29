@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Dolores to clear the counter, stock cups and lids, and get the front ready for customers @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop telling me what you’re doing and do it. Get the cups and lids stocked, and make sure the counter is clear. I want the front ready before customers walk in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear the counter and stock the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more confirming—just get the front ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the counter clear, the cups and lids stocked, and the front looking ready. Don’t come back to me until it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until the front is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I’ll check the front in a minute, and it better be ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get back to work. I’ll be at the front in a minute, and I expect it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Dolores to clear the counter, stock cups and lids, and get the front ready for customers @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop telling me what you’re doing and do it. Get the cups and lids stocked, and make sure the counter is clear. I want the front ready before customers walk in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll clear the counter and stock the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more confirming—just get the front ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the counter clear, the cups and lids stocked, and the front looking ready. Don’t come back to me until it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until the front is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I’ll check the front in a minute, and it better be ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get back to work. I’ll be at the front in a minute, and I expect it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️📝",
+      "description": "taking orders, preparing espresso drinks, keeping the cafe running with Dolores (taking customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:23:10"
+  }
+}

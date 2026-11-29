@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "🚶‍➡️☕",
+      "description": "walking to Hobbs Cafe (approaching the cafe block) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the coffee shop for Bernard by restocking supplies, warming the espresso machine, and tidying the front @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m here. I’ll start the drip coffee and wipe down the counters—do you want me to check the pastry case too?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yes—please check the pastry case too, and make sure the cups and milk are stocked while I warm up the espresso machine. I’ll keep an eye on the front and wipe it down once the coffee’s going."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll check the pastry case and restock the cups and milk now, then wipe down the counters once you’ve got the espresso going."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll get the espresso machine warmed up now, and then I’ll take care of the front once it’s ready. If you notice anything else missing, let me know before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll let you know if I find anything else before Bernard comes in."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate it. I’ll finish warming the machine and get the front squared away, then we should be ready for Bernard when he arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the pastry case and cups, then get the counters wiped down. If Bernard arrives before you’re done, I’ll let him know we’re almost set."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. That should cover it. I’ll finish the espresso and front, and then we’ll just wait for Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the coffee shop for Bernard by restocking supplies, warming the espresso machine, and tidying the front @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m here. I’ll start the drip coffee and wipe down the counters—do you want me to check the pastry case too?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yes—please check the pastry case too, and make sure the cups and milk are stocked while I warm up the espresso machine. I’ll keep an eye on the front and wipe it down once the coffee’s going."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll check the pastry case and restock the cups and milk now, then wipe down the counters once you’ve got the espresso going."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll get the espresso machine warmed up now, and then I’ll take care of the front once it’s ready. If you notice anything else missing, let me know before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll let you know if I find anything else before Bernard comes in."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate it. I’ll finish warming the machine and get the front squared away, then we should be ready for Bernard when he arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the pastry case and cups, then get the counters wiped down. If Bernard arrives before you’re done, I’ll let him know we’re almost set."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. That should cover it. I’ll finish the espresso and front, and then we’ll just wait for Bernard."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:58:10"
+  }
+}

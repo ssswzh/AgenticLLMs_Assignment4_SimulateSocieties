@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to finish cleaning and stocking the café and report back for inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The counter, the floor, the espresso machine, and the pastry case—finish them now. I want no more \"almost done.\" When everything is ready, report back for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the counter, floor, espresso machine, and pastry case, then report back for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’m not interested in promises—only in the floor being clean, the counter wiped, the machine ready, and the pastry case stocked. Report back when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking—get it done. I’ll be waiting for your report, and I expect every one of those tasks finished exactly as instructed."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I’ll be checking the counter, the floor, the espresso machine, and the pastry case when you’re finished. Don’t come back until it’s all done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll be back when it’s all finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and get it done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        99,
+        30
+      ],
+      "pronunciato": "🚶‍♂️🏠",
+      "description": "walking back to the dorm (leaving the cafe) @ the Ville:Dorm for Oak Hill College:common room:common room sofa",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to finish cleaning and stocking the café and report back for inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The counter, the floor, the espresso machine, and the pastry case—finish them now. I want no more \"almost done.\" When everything is ready, report back for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the counter, floor, espresso machine, and pastry case, then report back for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’m not interested in promises—only in the floor being clean, the counter wiped, the machine ready, and the pastry case stocked. Report back when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking—get it done. I’ll be waiting for your report, and I expect every one of those tasks finished exactly as instructed."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I’ll be checking the counter, the floor, the espresso machine, and the pastry case when you’re finished. Don’t come back until it’s all done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll be back when it’s all finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and get it done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:12:30"
+  }
+}

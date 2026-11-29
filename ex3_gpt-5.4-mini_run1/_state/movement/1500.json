@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️👨‍💼",
+      "description": "managing the cafe and overseeing the baristas (checking espresso machine performance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café duties by restocking cups, taking orders, and managing the line while handling drinks and pastries @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the espresso machine’s hot and the front counter’s wiped. I’m going to stock the pastry case next—do you want me to refill the cups after that, or take the next drink order?"
+        ],
+        [
+          "Maeve Millay",
+          "Refill the cups first. Then take the next drink order and keep an eye on the line. I’ll handle the pastry case and the drinks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll refill the cups now, then take the next drink order and watch the line."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it moving, and call out if the line starts to build. I’m staying on drinks and the pastry case."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll keep the cups stocked and call out if the line gets worse."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café duties by restocking cups, taking orders, and managing the line while handling drinks and pastries @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the espresso machine’s hot and the front counter’s wiped. I’m going to stock the pastry case next—do you want me to refill the cups after that, or take the next drink order?"
+        ],
+        [
+          "Maeve Millay",
+          "Refill the cups first. Then take the next drink order and keep an eye on the line. I’ll handle the pastry case and the drinks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll refill the cups now, then take the next drink order and watch the line."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it moving, and call out if the line starts to build. I’m staying on drinks and the pastry case."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll keep the cups stocked and call out if the line gets worse."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:09:00"
+  }
+}

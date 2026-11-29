@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "managing the cafe and overseeing the baristas, handling customer requests and keeping service moving (checking the cafe floor) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating restocking and cleaning duties at the café @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Cups and lids are restocked. I’m moving to the espresso machine now. If anything’s low, tell me and I’ll handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. The milk is still low, and I’ll check the pastry case next. I’ll let you know if anything else needs restocking."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll grab the milk after I finish the machine and bring it over. Let me know if the pastry case needs anything else while I’m at it."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll check the pastry case now and let you know if we need anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the machine now, and I’ll bring the milk over as soon as it’s ready. If the pastry case needs anything, just say it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I’ll check the pastry case now and let you know if anything needs restocking."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the machine and bring the milk over next. If the pastry case needs anything, tell me now so I can handle it in one pass."
+        ],
+        [
+          "Dolores Abernathy",
+          "The pastry case just needs a quick wipe and a check on the scones. I’ll handle that now."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m finishing the machine now, then I’ll bring the milk over. After that I’ll wipe the counter and check the floor, unless you need anything else from me first."
+        ],
+        [
+          "Dolores Abernathy",
+          "That covers it. I’ll finish the pastry case check and wipe now, and I’ll tell you right away if I find anything else low."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll finish the machine, bring the milk over, and then wipe down the counter and floor. If you find anything else low, just flag it and I’ll take care of it."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll keep checking the pastry case and let you know if anything else comes up."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating restocking and cleaning duties at the café @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Cups and lids are restocked. I’m moving to the espresso machine now. If anything’s low, tell me and I’ll handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. The milk is still low, and I’ll check the pastry case next. I’ll let you know if anything else needs restocking."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll grab the milk after I finish the machine and bring it over. Let me know if the pastry case needs anything else while I’m at it."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll check the pastry case now and let you know if we need anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the machine now, and I’ll bring the milk over as soon as it’s ready. If the pastry case needs anything, just say it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I’ll check the pastry case now and let you know if anything needs restocking."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the machine and bring the milk over next. If the pastry case needs anything, tell me now so I can handle it in one pass."
+        ],
+        [
+          "Dolores Abernathy",
+          "The pastry case just needs a quick wipe and a check on the scones. I’ll handle that now."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m finishing the machine now, then I’ll bring the milk over. After that I’ll wipe the counter and check the floor, unless you need anything else from me first."
+        ],
+        [
+          "Dolores Abernathy",
+          "That covers it. I’ll finish the pastry case check and wipe now, and I’ll tell you right away if I find anything else low."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll finish the machine, bring the milk over, and then wipe down the counter and floor. If you find anything else low, just flag it and I’ll take care of it."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll keep checking the pastry case and let you know if anything else comes up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:32:30"
+  }
+}

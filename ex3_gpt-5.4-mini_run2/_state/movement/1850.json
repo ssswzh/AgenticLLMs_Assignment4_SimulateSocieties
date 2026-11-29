@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👨‍💼",
+      "description": "managing the cafe and overseeing the baristas, handling customer requests and keeping service moving (monitoring drink preparation) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café prep by checking the espresso machine, cups, milk, pastry case, and counter before the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’ve got the counter and pastry case—do you want me on cups next, or should I check the espresso machine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Could you check the espresso machine first, please? I’ll do cups after that, and then I can restock the milk if we need it."
+        ],
+        [
+          "Maeve Millay",
+          "On it. I’m checking the espresso machine now, then I’ll circle back to the cups and pastry case. If anything’s low or not working, I’ll let you know right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I’ll keep an eye on the cups and milk while you do that, and I’ll let you know if anything needs attention."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll get the machine warmed up and make sure the pressure’s steady. If it’s acting up, I’ll tell you before the rush gets worse."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll finish the cups and then check the milk and the counter so we’re ready before the rush starts."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the machine now—if the pressure holds, I’ll move straight to the cups and pastry case after. Let me know if the milk’s low before we get slammed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll check the milk now and keep an eye on the counter while you finish the machine. If anything looks low, I’ll tell you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the machine check, then move to the cups and pastry case. If the pressure dips or anything’s off, I’ll flag it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great. I’ll keep moving on the milk and counter, and I’ll let you know as soon as I see anything low or off."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m moving to the cups now, then I’ll finish the pastry case and do a quick sweep of the counter. If the machine starts acting up or anything’s low, I’ll call it out immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll keep on the milk and counter here, and I’ll let you know if I see anything low or out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m nearly done here. Once I finish the pastry case and counter, I’ll check back with you on the milk and cups before the rush starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll finish the milk and keep the counter clear, and I’ll be ready to check in when you’re done with the pastry case and cups."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m finishing the pastry case and a quick counter sweep now, then I’ll come back and check in on the milk and cups. If anything’s missing or the machine slips, we’ll handle it before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll finish the milk and keep the counter clear, and then I’ll check back with you on the cups. If anything’s missing or off, I’ll let you know before Bernard arrives."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café prep by checking the espresso machine, cups, milk, pastry case, and counter before the rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’ve got the counter and pastry case—do you want me on cups next, or should I check the espresso machine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Could you check the espresso machine first, please? I’ll do cups after that, and then I can restock the milk if we need it."
+        ],
+        [
+          "Maeve Millay",
+          "On it. I’m checking the espresso machine now, then I’ll circle back to the cups and pastry case. If anything’s low or not working, I’ll let you know right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I’ll keep an eye on the cups and milk while you do that, and I’ll let you know if anything needs attention."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll get the machine warmed up and make sure the pressure’s steady. If it’s acting up, I’ll tell you before the rush gets worse."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll finish the cups and then check the milk and the counter so we’re ready before the rush starts."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the machine now—if the pressure holds, I’ll move straight to the cups and pastry case after. Let me know if the milk’s low before we get slammed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll check the milk now and keep an eye on the counter while you finish the machine. If anything looks low, I’ll tell you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the machine check, then move to the cups and pastry case. If the pressure dips or anything’s off, I’ll flag it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great. I’ll keep moving on the milk and counter, and I’ll let you know as soon as I see anything low or off."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m moving to the cups now, then I’ll finish the pastry case and do a quick sweep of the counter. If the machine starts acting up or anything’s low, I’ll call it out immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll keep on the milk and counter here, and I’ll let you know if I see anything low or out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m nearly done here. Once I finish the pastry case and counter, I’ll check back with you on the milk and cups before the rush starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll finish the milk and keep the counter clear, and I’ll be ready to check in when you’re done with the pastry case and cups."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m finishing the pastry case and a quick counter sweep now, then I’ll come back and check in on the milk and cups. If anything’s missing or the machine slips, we’ll handle it before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll finish the milk and keep the counter clear, and then I’ll check back with you on the cups. If anything’s missing or off, I’ll let you know before Bernard arrives."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:07:20"
+  }
+}

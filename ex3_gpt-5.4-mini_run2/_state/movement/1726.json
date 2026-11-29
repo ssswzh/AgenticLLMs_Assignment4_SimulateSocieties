@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing the espresso station, restocking supplies, and keeping service moving under close supervision @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the espresso station needs to be fully stocked and wiped down now. Keep the drinks moving, and don’t let the queue build up. If anything is running low, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll stock and wipe the espresso station now, keep the drinks moving, and let you know right away if anything runs low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. Wipe the station, restock the cups and lids, and check the machine pressure before you pull the next round. I don’t want to hear about a problem after it’s already slowed service."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe the station, restock the cups and lids, and check the machine pressure before the next round. If anything is low or off, I’ll tell you right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly and keep your eyes on the machine. I want that station clean, stocked, and ready before the next rush hits. If the pressure drifts or you’re short on anything, stop and tell me at once—don’t improvise."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep my eyes on the machine, make sure the station stays clean and stocked, and tell you immediately if the pressure drifts or anything runs low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep at it and don’t slow down. I want that station ready, the queue under control, and no excuses if something changes. If you need anything, report it immediately and keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the station ready, watch the queue, and report anything that changes right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your attention on the next round and don’t let the pace slip. I want the espresso station clean, stocked, and moving without interruption. If anything changes, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep my attention on the next round and tell you immediately if anything changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep doing exactly that. No drifting, no delays—just keep the station clean, stocked, and the drinks moving. If the pressure slips or you run short, you tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the station clean, stocked, and the drinks moving, and I’ll tell you immediately if the pressure slips or we run short."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it that way. I’ll check back in a moment—if anything is off, I expect to know before it becomes a problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep watching it and let you know before it becomes a problem."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it tight and stay ahead of the rush. I don’t want to see the station fall behind while I’m checking the floor."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll stay ahead of it and keep the station from falling behind while you’re on the floor."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing the espresso station, restocking supplies, and keeping service moving under close supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the espresso station needs to be fully stocked and wiped down now. Keep the drinks moving, and don’t let the queue build up. If anything is running low, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll stock and wipe the espresso station now, keep the drinks moving, and let you know right away if anything runs low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. Wipe the station, restock the cups and lids, and check the machine pressure before you pull the next round. I don’t want to hear about a problem after it’s already slowed service."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe the station, restock the cups and lids, and check the machine pressure before the next round. If anything is low or off, I’ll tell you right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly and keep your eyes on the machine. I want that station clean, stocked, and ready before the next rush hits. If the pressure drifts or you’re short on anything, stop and tell me at once—don’t improvise."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep my eyes on the machine, make sure the station stays clean and stocked, and tell you immediately if the pressure drifts or anything runs low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep at it and don’t slow down. I want that station ready, the queue under control, and no excuses if something changes. If you need anything, report it immediately and keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the station ready, watch the queue, and report anything that changes right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your attention on the next round and don’t let the pace slip. I want the espresso station clean, stocked, and moving without interruption. If anything changes, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep my attention on the next round and tell you immediately if anything changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep doing exactly that. No drifting, no delays—just keep the station clean, stocked, and the drinks moving. If the pressure slips or you run short, you tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the station clean, stocked, and the drinks moving, and I’ll tell you immediately if the pressure slips or we run short."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it that way. I’ll check back in a moment—if anything is off, I expect to know before it becomes a problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep watching it and let you know before it becomes a problem."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it tight and stay ahead of the rush. I don’t want to see the station fall behind while I’m checking the floor."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll stay ahead of it and keep the station from falling behind while you’re on the floor."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕📦",
+      "description": "helping with cafe service, restocking supplies, and working alongside Dolores (restocking milk and syrups) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:46:40"
+  }
+}

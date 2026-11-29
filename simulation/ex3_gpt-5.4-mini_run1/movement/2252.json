@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🍽️🔎",
+      "description": "having lunch (checking the lunch area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating front-of-house and stock duties to keep orders moving @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’m staying on the counter for orders—if the line starts building or we’re low on anything, let me know and I’ll adjust."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep an eye on the pastry case and the stock, and I’ll let you know if we’re running low on anything."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll handle the front and keep the orders moving. If the line picks up, just tell me and I’ll shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep the pastry case stocked and stay on the back end. If anything changes, I’ll tell you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the front moving and stay alert for the line. Let me know immediately if anything slows down."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating front-of-house and stock duties to keep orders moving @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’m staying on the counter for orders—if the line starts building or we’re low on anything, let me know and I’ll adjust."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep an eye on the pastry case and the stock, and I’ll let you know if we’re running low on anything."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll handle the front and keep the orders moving. If the line picks up, just tell me and I’ll shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep the pastry case stocked and stay on the back end. If anything changes, I’ll tell you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the front moving and stay alert for the line. Let me know immediately if anything slows down."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:14:20"
+  }
+}

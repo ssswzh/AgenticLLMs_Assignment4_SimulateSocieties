@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🧋",
+      "description": "opening Hobbs Cafe and preparing for service, checking supplies and setting up the counter (restocking cups and lids) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️👩‍🍳",
+      "description": "working at Hobbs Cafe, making coffee and serving customers (preparing espresso drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being barked at to finish wiping the counter, checking the pastry case, and restocking supplies before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. The drip coffee’s going, and I’m warming the espresso machine now. I’ll wipe down the front and check the pastry case next."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure it’s done before eight. I don’t want to hear about it again—just get the counter wiped, the pastry case checked, and the cups and lids restocked."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the counter, check the pastry case, and restock the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I want the front spotless, the pastry case checked, and the cups and lids where they belong before I reach the register."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t need a report, I need it done."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there—finish it and get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and don’t let anything slip. I want the front ready before I get there."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep moving and have the front ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish the job. I’ll be at the register when I get there, and I expect everything ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t make me repeat myself."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:56:30"
+  }
+}

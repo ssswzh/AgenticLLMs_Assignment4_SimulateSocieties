@@ -2,30 +2,104 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        78,
-        19
+        76,
+        24
       ],
-      "pronunciato": "🍳",
-      "description": "opening Hobbs Cafe, managing operations, monitoring baristas (verifying the espresso machine is ready) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "issuing strict instructions to clean the cafe counters and espresso machine before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m headed in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stand there talking—get inside and start your station. We open on time, and I expect the counters clean before the first customer walks through that door."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t just say it—do it properly. I want those counters spotless and the espresso machine wiped down thoroughly before the first customer arrives. When you’re finished, report back to me. Not before."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop wasting time and get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll be in the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ]
+      ]
     },
     "Dolores Abernathy": {
       "movement": [
-        122,
-        45
+        79,
+        19
       ],
-      "pronunciato": "🍳",
-      "description": "waking up, completing morning routine, having breakfast (organizing personal items) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+      "pronunciato": "☕🧹",
+      "description": "working at Hobbs Cafe as a barista (setting up the counter area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     },
     "Maeve Millay": {
       "movement": [
-        123,
-        45
+        76,
+        27
       ],
-      "pronunciato": "🍳",
-      "description": "waking up, completing morning routine, having breakfast (eating breakfast) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "issuing strict instructions to clean the cafe counters and espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m headed in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stand there talking—get inside and start your station. We open on time, and I expect the counters clean before the first customer walks through that door."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t just say it—do it properly. I want those counters spotless and the espresso machine wiped down thoroughly before the first customer arrives. When you’re finished, report back to me. Not before."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop wasting time and get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll be in the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ]
+      ]
     }
   },
   "meta": {

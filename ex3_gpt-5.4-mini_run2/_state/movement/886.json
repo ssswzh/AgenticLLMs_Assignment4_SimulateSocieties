@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🔓",
+      "description": "opening Hobbs Cafe and preparing for service, checking supplies and setting up the counter (disarming the alarm system) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for Bernard’s arrival by clearing the front counter, handling the pastry case and cups, and warming up the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the drip coffee going—can you take the pastry case and cups, and then wipe down the front counter? I’ll warm up the espresso machine next."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Yes, I can do that. I’ll take the pastry case and cups, then wipe down the front counter."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll get the espresso machine warmed up, then check the milk and cups once you’ve got the front cleared. If Bernard comes in early, we need everything looking finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll clear the front counter and handle the pastry case and cups now. If anything’s missing, I’ll let you know before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll stay on the espresso machine and keep an eye on the milk and cups. Once the front’s clear, we should be set before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the front and pastry case now, and I’ll let you know if I find anything missing."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for Bernard’s arrival by clearing the front counter, handling the pastry case and cups, and warming up the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the drip coffee going—can you take the pastry case and cups, and then wipe down the front counter? I’ll warm up the espresso machine next."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Yes, I can do that. I’ll take the pastry case and cups, then wipe down the front counter."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll get the espresso machine warmed up, then check the milk and cups once you’ve got the front cleared. If Bernard comes in early, we need everything looking finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll clear the front counter and handle the pastry case and cups now. If anything’s missing, I’ll let you know before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll stay on the espresso machine and keep an eye on the milk and cups. Once the front’s clear, we should be set before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the front and pastry case now, and I’ll let you know if I find anything missing."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:26:40"
+  }
+}

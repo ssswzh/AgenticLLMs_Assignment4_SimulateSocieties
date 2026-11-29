@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent instructions to check drink orders, steam milk, and clear the station before the rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the espresso shots should already be pulled. Milk next—proper texture, no waste, no delay. Check the afternoon drink orders and make sure nothing is missing before I have to ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it correctly and quickly. I want the orders checked against the board, the milk steamed to standard, and the station cleared before the next rush. If anything is off, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the board, steam the milk to standard, and clear the station before the rush. If anything’s off, I’ll let you know right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. I want the board checked now, not after you’ve finished fussing with the milk. If you find a missing order, correct it immediately and bring me the list before the rush starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m checking it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it to me—verify every line against the board, then bring me the list. If there’s a missing drink, fix it before the rush starts. I want accuracy, not excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll verify every line against the board and bring you the list right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And don’t come back with half-checked work. I want the list complete, the station clean, and the milk ready before the rush hits. If you’re missing anything, say so now and correct it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check everything now and correct anything missing immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until you’ve checked the board and brought me the complete list. If anything is missing, fix it before the rush starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and finish the check. I want the complete list on my counter before the rush starts, and if anything is missing, you correct it before you speak to me again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the check now and bring you the complete list."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent instructions to check drink orders, steam milk, and clear the station before the rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the espresso shots should already be pulled. Milk next—proper texture, no waste, no delay. Check the afternoon drink orders and make sure nothing is missing before I have to ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it correctly and quickly. I want the orders checked against the board, the milk steamed to standard, and the station cleared before the next rush. If anything is off, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the board, steam the milk to standard, and clear the station before the rush. If anything’s off, I’ll let you know right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. I want the board checked now, not after you’ve finished fussing with the milk. If you find a missing order, correct it immediately and bring me the list before the rush starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m checking it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it to me—verify every line against the board, then bring me the list. If there’s a missing drink, fix it before the rush starts. I want accuracy, not excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll verify every line against the board and bring you the list right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And don’t come back with half-checked work. I want the list complete, the station clean, and the milk ready before the rush hits. If you’re missing anything, say so now and correct it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check everything now and correct anything missing immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until you’ve checked the board and brought me the complete list. If anything is missing, fix it before the rush starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and finish the check. I want the complete list on my counter before the rush starts, and if anything is missing, you correct it before you speak to me again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the check now and bring you the complete list."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🧹📦",
+      "description": "finishing the afternoon shift, restocking items, and tidying the cafe (checking the remaining shift tasks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:36:40"
+  }
+}

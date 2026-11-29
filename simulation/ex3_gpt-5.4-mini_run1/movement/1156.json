@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "opening Hobbs Cafe and preparing for service (reviewing opening supplies and inventory) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up café opening tasks and coordinating to meet at the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the pastry case still needs stocking, and the counter by the register needs a wipe down. I’ll finish the lights and get the espresso machine hot if you take the front case first."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll stock the front case and wipe the register counter, then meet you at the espresso machine once the lights are done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll take the lights and the machine now. Meet me there when you’re done, and we can open it together."
+        ],
+        [
+          "Maeve Millay",
+          "On it. I’ll finish the case and the counter, then I’ll meet you at the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I’ll have the machine ready when you get there."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up café opening tasks and coordinating to meet at the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the pastry case still needs stocking, and the counter by the register needs a wipe down. I’ll finish the lights and get the espresso machine hot if you take the front case first."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll stock the front case and wipe the register counter, then meet you at the espresso machine once the lights are done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll take the lights and the machine now. Meet me there when you’re done, and we can open it together."
+        ],
+        [
+          "Maeve Millay",
+          "On it. I’ll finish the case and the counter, then I’ll meet you at the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I’ll have the machine ready when you get there."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:11:40"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to restock cups and lids, check the espresso machine, and report exact counts immediately @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the cups and lids need to be fully stocked before we open. Check the espresso machine again, then start on the counter. I want this done now, not in five minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll restock the cups and lids, check the espresso machine, and start on the counter right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move in that order and don’t skip anything. Cups and lids first, then the espresso machine, then the counter. When you’re done, report back with the exact cup count and whether the lids are fully stocked. I want the numbers, not guesses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Cups and lids first, then the espresso machine, then the counter. I’ll count the cups exactly and let you know when the lids are fully stocked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear about it until it’s finished, and I want those counts the moment you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done and report back with the exact counts when I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the exact count and lid stock as soon as you finish—no delays, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the cups counted, the lids checked, and the espresso machine ready. Report back immediately when it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I will do it properly."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get to work. I expect the exact counts and the machine ready when you’re finished—nothing less."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to restock cups and lids, check the espresso machine, and report exact counts immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the cups and lids need to be fully stocked before we open. Check the espresso machine again, then start on the counter. I want this done now, not in five minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll restock the cups and lids, check the espresso machine, and start on the counter right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move in that order and don’t skip anything. Cups and lids first, then the espresso machine, then the counter. When you’re done, report back with the exact cup count and whether the lids are fully stocked. I want the numbers, not guesses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Cups and lids first, then the espresso machine, then the counter. I’ll count the cups exactly and let you know when the lids are fully stocked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear about it until it’s finished, and I want those counts the moment you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done and report back with the exact counts when I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the exact count and lid stock as soon as you finish—no delays, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want the cups counted, the lids checked, and the espresso machine ready. Report back immediately when it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I will do it properly."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get to work. I expect the exact counts and the machine ready when you’re finished—nothing less."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "preparing beverages, cleaning the workspace, and assisting Bernard's cafe operations @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:31:40"
+  }
+}

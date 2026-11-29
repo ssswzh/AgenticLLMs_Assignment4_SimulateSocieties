@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "managing the cafe and overseeing the baristas (watching customer flow) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning café duties, restocking supplies, and monitoring the line @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. The counter’s set, and I’m starting the espresso machine now. Do you want me to restock the pastry case while you finish the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes. Pastry case first, then milk and syrups. Keep the espresso hot, and call me if the line starts building before you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll restock the pastry case, then check milk and syrups, and keep an eye on the line."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll handle the orders and keep the front moving. Call me the moment the pastry case is done, or sooner if the line starts to build."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll get the pastry case finished and let you know as soon as it’s ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m on the front. Just keep it moving and let me know if anything slips."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep it moving and let you know if anything changes."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll stay on the counter and watch the line. Call me if you need anything."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning café duties, restocking supplies, and monitoring the line @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. The counter’s set, and I’m starting the espresso machine now. Do you want me to restock the pastry case while you finish the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes. Pastry case first, then milk and syrups. Keep the espresso hot, and call me if the line starts building before you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll restock the pastry case, then check milk and syrups, and keep an eye on the line."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll handle the orders and keep the front moving. Call me the moment the pastry case is done, or sooner if the line starts to build."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll get the pastry case finished and let you know as soon as it’s ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m on the front. Just keep it moving and let me know if anything slips."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep it moving and let you know if anything changes."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll stay on the counter and watch the line. Call me if you need anything."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:08:40"
+  }
+}

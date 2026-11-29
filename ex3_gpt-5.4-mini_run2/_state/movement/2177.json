@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🍽️",
+      "description": "having lunch @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating cleanup tasks and supply counts at the espresso station @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m starting on the espresso machine now. Can you handle the cups and the counter while I finish this side? If you want me to switch tasks after that, just tell me the order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Yes—I can do the cups and the counter. I’ll finish this side first, then I’ll let you know when it’s clear."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep on the machine, then I’ll check back for the supply count once you’ve cleared that side. If anything’s low, just tell me directly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll clear the cups and counter, then tell you directly if anything is low. After that, I’ll check the next section."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it practical—cups and counter first, then check the next section and bring me the supply count. If anything’s low or the espresso station needs attention, tell me right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. Cups and counter first, then the next section, and I’ll tell you right away if anything is low or if the espresso station needs attention."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m staying on the machine until you’re back with the count. If the cups or counter are clear before then, move to the next section and let me know what you find."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll clear the cups and counter, then move to the next section and bring you the supply count as soon as I have it."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll stay on the machine here. Bring me the count as soon as you’ve cleared that section, and if anything’s off, tell me before you move on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll clear this section and bring you the count before I move on."
+        ],
+        [
+          "Maeve Millay",
+          "Good. That’s all I needed for now. Bring me the count when you’re back, and we’ll take it from there."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating cleanup tasks and supply counts at the espresso station @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m starting on the espresso machine now. Can you handle the cups and the counter while I finish this side? If you want me to switch tasks after that, just tell me the order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Yes—I can do the cups and the counter. I’ll finish this side first, then I’ll let you know when it’s clear."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep on the machine, then I’ll check back for the supply count once you’ve cleared that side. If anything’s low, just tell me directly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll clear the cups and counter, then tell you directly if anything is low. After that, I’ll check the next section."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it practical—cups and counter first, then check the next section and bring me the supply count. If anything’s low or the espresso station needs attention, tell me right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. Cups and counter first, then the next section, and I’ll tell you right away if anything is low or if the espresso station needs attention."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m staying on the machine until you’re back with the count. If the cups or counter are clear before then, move to the next section and let me know what you find."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll clear the cups and counter, then move to the next section and bring you the supply count as soon as I have it."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll stay on the machine here. Bring me the count as soon as you’ve cleared that section, and if anything’s off, tell me before you move on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll clear this section and bring you the count before I move on."
+        ],
+        [
+          "Maeve Millay",
+          "Good. That’s all I needed for now. Bring me the count when you’re back, and we’ll take it from there."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:01:50"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕👨‍💼",
+      "description": "managing the cafe and overseeing the baristas, correcting mistakes and monitoring orders @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by restocking cups, checking pastries, and finishing the espresso machine and counter before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the cups and lids restocked, and I’m checking the pastry case now. Do you need anything else from the back before we open?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning. No, that covers it for now. I’m finishing the espresso machine and wiping the counter, then I’ll check the pastry case again. If you see anything low, just flag it."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep checking the cups and pastry case, and I’ll let you know right away if anything runs low."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the counter and espresso machine now. If the pastry case needs anything, let me know before Bernard starts asking."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep an eye on the pastry case and the cups, and I’ll tell you right away if anything changes before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m on the counter and machine. You handle the pastry case and cups. If Bernard comes through before we’re done, I want everything already in place."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the pastry case and cups covered and let you know if anything changes before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m finishing the counter and machine now. Once that’s done, I’ll check the pastry case one more time and we can call it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep watching the pastry case and cups, and I’ll let you know if anything changes before Bernard gets here."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by restocking cups, checking pastries, and finishing the espresso machine and counter before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the cups and lids restocked, and I’m checking the pastry case now. Do you need anything else from the back before we open?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning. No, that covers it for now. I’m finishing the espresso machine and wiping the counter, then I’ll check the pastry case again. If you see anything low, just flag it."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep checking the cups and pastry case, and I’ll let you know right away if anything runs low."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the counter and espresso machine now. If the pastry case needs anything, let me know before Bernard starts asking."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep an eye on the pastry case and the cups, and I’ll tell you right away if anything changes before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m on the counter and machine. You handle the pastry case and cups. If Bernard comes through before we’re done, I want everything already in place."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the pastry case and cups covered and let you know if anything changes before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m finishing the counter and machine now. Once that’s done, I’ll check the pastry case one more time and we can call it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep watching the pastry case and cups, and I’ll let you know if anything changes before Bernard gets here."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:08:50"
+  }
+}

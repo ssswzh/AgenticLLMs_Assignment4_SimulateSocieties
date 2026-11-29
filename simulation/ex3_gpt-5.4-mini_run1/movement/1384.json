@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👨‍💼",
+      "description": "managing the cafe and overseeing the baristas (assigning barista duties) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee shop opening duties and keeping the front moving @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the counter and pastry case—just tell me when you want the espresso machine warmed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. Warm it now, please—then I’ll finish the cups and restock the lids."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’m warming it now and I’ll keep the front moving. I’ll meet you back here once the machine’s hot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll finish the cups and lids, then wipe down this side of the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish this side and check the machine in a minute. If the line picks up, send them to the register and I’ll keep drinks moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep the counter clear and send people your way if the line builds."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the shots moving. Once the machine’s ready, I’ll start the first round and keep the front clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I’ll keep this side clear and restock the lids once I’m done here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the shots—if Bernard comes by, we’re ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee shop opening duties and keeping the front moving @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the counter and pastry case—just tell me when you want the espresso machine warmed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. Warm it now, please—then I’ll finish the cups and restock the lids."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’m warming it now and I’ll keep the front moving. I’ll meet you back here once the machine’s hot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll finish the cups and lids, then wipe down this side of the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish this side and check the machine in a minute. If the line picks up, send them to the register and I’ll keep drinks moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep the counter clear and send people your way if the line builds."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the shots moving. Once the machine’s ready, I’ll start the first round and keep the front clean."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I’ll keep this side clear and restock the lids once I’m done here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m on the shots—if Bernard comes by, we’re ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:49:40"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate café prep and repeatedly pressuring Maeve to finish the coffee, espresso machine, counter, and pastry case before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. I want the drip coffee running now, the espresso machine hot, and this front counter wiped down before eight. No delays, no excuses. Check the pastry case and make sure it’s stocked."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get the drip coffee started, warm the espresso machine, wipe the front counter, and check the pastry case right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it in that order, and do it now. I’ll be checking the counter and the pastry case myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the coffee first, then the espresso machine, then the counter and pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I don’t want to hear about it again unless something is missing."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get it done. I’ll be at the counter in a moment, and I expect everything ready when I get there."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there telling me you’re on it—finish it. I want that drip coffee already running when I reach the counter, and I want the pastry case checked, not guessed at. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I’m not interested in reassurance—I’m interested in a ready café. Coffee first, machine hot, counter clean, pastry case stocked. I’ll be there in a minute, and it better be finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on the coffee and the rest now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it. I want to see that coffee running, the machine hot, and this counter clean when I get there. If anything is missing, you’ll hear about it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it and stop reporting to me until it’s done. I’ll check the counter myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕👩‍🍳",
+      "description": "working at Hobbs Cafe, making coffee and serving customers (brewing fresh coffee batches) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate café prep and repeatedly pressuring Maeve to finish the coffee, espresso machine, counter, and pastry case before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. I want the drip coffee running now, the espresso machine hot, and this front counter wiped down before eight. No delays, no excuses. Check the pastry case and make sure it’s stocked."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get the drip coffee started, warm the espresso machine, wipe the front counter, and check the pastry case right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it in that order, and do it now. I’ll be checking the counter and the pastry case myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the coffee first, then the espresso machine, then the counter and pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I don’t want to hear about it again unless something is missing."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get it done. I’ll be at the counter in a moment, and I expect everything ready when I get there."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there telling me you’re on it—finish it. I want that drip coffee already running when I reach the counter, and I want the pastry case checked, not guessed at. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I’m not interested in reassurance—I’m interested in a ready café. Coffee first, machine hot, counter clean, pastry case stocked. I’ll be there in a minute, and it better be finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on the coffee and the rest now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it. I want to see that coffee running, the machine hot, and this counter clean when I get there. If anything is missing, you’ll hear about it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish it and stop reporting to me until it’s done. I’ll check the counter myself."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:28:30"
+  }
+}

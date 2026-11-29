@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👨‍💼",
+      "description": "managing the cafe and overseeing the baristas (handling customer complaints) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee shop duties by dividing shots, front orders, and supply checks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the pastry case stocked and the counter wiped down. Do you want me to start on the next round of cups, or keep pulling shots?"
+        ],
+        [
+          "Maeve Millay",
+          "Keep pulling shots. I’ll stay on the counter and take the next orders. If the line starts building, call it out and I’ll move faster. Once there’s a lull, we can switch to cups."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll keep on shots and call out if the line starts to build."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it steady. I’ll watch the front and call out if anything slows down or we run low on anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll keep an eye on the shots and let you know if we start running low on cups or anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s keep it that way. I’ll handle the front, and you keep me posted if anything changes."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee shop duties by dividing shots, front orders, and supply checks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the pastry case stocked and the counter wiped down. Do you want me to start on the next round of cups, or keep pulling shots?"
+        ],
+        [
+          "Maeve Millay",
+          "Keep pulling shots. I’ll stay on the counter and take the next orders. If the line starts building, call it out and I’ll move faster. Once there’s a lull, we can switch to cups."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll keep on shots and call out if the line starts to build."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it steady. I’ll watch the front and call out if anything slows down or we run low on anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll keep an eye on the shots and let you know if we start running low on cups or anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s keep it that way. I’ll handle the front, and you keep me posted if anything changes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:53:20"
+  }
+}

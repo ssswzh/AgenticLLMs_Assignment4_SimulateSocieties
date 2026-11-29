@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        25
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly instructed to rush to Hobbs Cafe and prepare the coffee, espresso, and front area before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You're late if you're not at the door by eight. Get to Hobbs Cafe now, and don't dawdle. I need the drip coffee started first, espresso machine on and hot, counters wiped, front cleaned, and the pastry case stocked before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on my way now. I’ll start the drip coffee first and get everything else ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I want the coffee running and the front presentable before the doors open. Don’t make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going straight in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to chat on the way in—get behind the counter and start the drip coffee immediately. I’ll be there to check the setup."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going straight in and starting the drip coffee now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stand there telling me what you’re doing—do it. I want the drip coffee brewing, the espresso warmed up, and the front cleaned before I walk in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll be in shortly, and I expect the counter ready when I arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m heading in now and starting the drip coffee right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get inside and start. I’ll check the coffee and the front when I arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I don’t need another report—just have the drip coffee running and the front in order when I get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly instructed to rush to Hobbs Cafe and prepare the coffee, espresso, and front area before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You're late if you're not at the door by eight. Get to Hobbs Cafe now, and don't dawdle. I need the drip coffee started first, espresso machine on and hot, counters wiped, front cleaned, and the pastry case stocked before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on my way now. I’ll start the drip coffee first and get everything else ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I want the coffee running and the front presentable before the doors open. Don’t make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going straight in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to chat on the way in—get behind the counter and start the drip coffee immediately. I’ll be there to check the setup."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going straight in and starting the drip coffee now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stand there telling me what you’re doing—do it. I want the drip coffee brewing, the espresso warmed up, and the front cleaned before I walk in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m doing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll be in shortly, and I expect the counter ready when I arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m heading in now and starting the drip coffee right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get inside and start. I’ll check the coffee and the front when I arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I don’t need another report—just have the drip coffee running and the front in order when I get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕💡",
+      "description": "starting the shift at Hobbs Cafe, preparing the counter, and serving early customers (turning on the lights) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:14:10"
+  }
+}

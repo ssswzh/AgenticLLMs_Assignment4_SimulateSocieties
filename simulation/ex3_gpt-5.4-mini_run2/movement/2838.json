@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧑‍💼",
+      "description": "continuing to manage cafe operations and handle customers, resolving complaints and overseeing the floor (handling incoming customer questions) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening duties by checking cups, lids, pastry stock, and exact counts before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the espresso machine warming up. Can you take the cups and lids, and then we’ll check the pastry case together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Yes, I can do that. I’ll take the cups and lids now, then we can check the pastry case together."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish warming the machine, and then we can move straight to the pastry case. If Bernard comes through early, I want everything already set."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep the cups and lids in order and then check the pastry case with you. If Bernard comes by, everything should already be ready."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m going to finish the machine, then I’ll meet you at the pastry case. If anything’s missing, just tell me the count and I’ll handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the counts exact and let you know right away if anything is missing."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m heading to the pastry case now. Once you’ve finished the cups, meet me there and we’ll check the stock line by line."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the cups and lids, then meet you at the pastry case and go through the stock line by line."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll be at the pastry case in a minute. If the counts are off, just flag it and I’ll fix it before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll flag anything off right away and meet you at the pastry case once I’m done here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll be at the pastry case. Once you’re done, bring me the exact counts and we’ll move on to the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll bring you the exact counts as soon as I’m finished here, then I’ll move on to the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it tight and come straight to me when you’re done. I’ll check the counts, then we’ll move on to the counter and the rest of the opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep moving and bring the counts straight to you as soon as I’m finished here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m at the pastry case now, so bring the counts here when you’re done. After that, we’ll move to the counter and finish the rest in order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m bringing the counts to you now, and then I’ll move on to the counter."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening duties by checking cups, lids, pastry stock, and exact counts before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the espresso machine warming up. Can you take the cups and lids, and then we’ll check the pastry case together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. Yes, I can do that. I’ll take the cups and lids now, then we can check the pastry case together."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish warming the machine, and then we can move straight to the pastry case. If Bernard comes through early, I want everything already set."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep the cups and lids in order and then check the pastry case with you. If Bernard comes by, everything should already be ready."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m going to finish the machine, then I’ll meet you at the pastry case. If anything’s missing, just tell me the count and I’ll handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the counts exact and let you know right away if anything is missing."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m heading to the pastry case now. Once you’ve finished the cups, meet me there and we’ll check the stock line by line."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the cups and lids, then meet you at the pastry case and go through the stock line by line."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll be at the pastry case in a minute. If the counts are off, just flag it and I’ll fix it before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll flag anything off right away and meet you at the pastry case once I’m done here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll be at the pastry case. Once you’re done, bring me the exact counts and we’ll move on to the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll bring you the exact counts as soon as I’m finished here, then I’ll move on to the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it tight and come straight to me when you’re done. I’ll check the counts, then we’ll move on to the counter and the rest of the opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll keep moving and bring the counts straight to you as soon as I’m finished here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m at the pastry case now, so bring the counts here when you’re done. After that, we’ll move to the counter and finish the rest in order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m bringing the counts to you now, and then I’ll move on to the counter."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:52:00"
+  }
+}

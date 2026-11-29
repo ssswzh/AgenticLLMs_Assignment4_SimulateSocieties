@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing Maeve to finish preparing the coffee station in exact order, with no gaps, and report back only when it is fully ready @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, the espresso machine is warming up, and I’m finishing the counter and pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish the counter and pastry case now, and check the milk and cups before you touch anything else. I want the station fully ready, not half-done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m checking the milk and cups now, then I’ll finish the counter and pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it in that order and don’t leave gaps. When you’re done, wipe the front edge of the counter and make sure the pastry case is aligned. I want no loose ends before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly, and when you finish, report back to me immediately. I’m checking the floor next, and I don’t want to find anything out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the station and report back as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I’ll be on the floor checking the rest of the setup. If anything is missing, I’ll know immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t rush past the details—milk stocked, cups counted, counter wiped, pastry case straight. When you’re finished, come straight to me and report exactly what’s done. I don’t want assumptions; I want facts."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Milk stocked, cups counted, counter wiped, and the pastry case straight. I’ll come straight to you when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it exactly as you said and don’t stop to explain it to me again. When you’re finished, report to me with the next task completed, not a summary of your effort."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the station and report back with the next task completed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop repeating yourself and get it done. I want the station finished, the front edge wiped, and the pastry case aligned before you come back to me. No delays, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it now and come back when it’s done. I want a direct report, not more words."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "working at Hobbs Cafe, making drinks and tidying the cafe (restocking cups and lids) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing Maeve to finish preparing the coffee station in exact order, with no gaps, and report back only when it is fully ready @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, the espresso machine is warming up, and I’m finishing the counter and pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then finish the counter and pastry case now, and check the milk and cups before you touch anything else. I want the station fully ready, not half-done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m checking the milk and cups now, then I’ll finish the counter and pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it in that order and don’t leave gaps. When you’re done, wipe the front edge of the counter and make sure the pastry case is aligned. I want no loose ends before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly, and when you finish, report back to me immediately. I’m checking the floor next, and I don’t want to find anything out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the station and report back as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I’ll be on the floor checking the rest of the setup. If anything is missing, I’ll know immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t rush past the details—milk stocked, cups counted, counter wiped, pastry case straight. When you’re finished, come straight to me and report exactly what’s done. I don’t want assumptions; I want facts."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Milk stocked, cups counted, counter wiped, and the pastry case straight. I’ll come straight to you when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it exactly as you said and don’t stop to explain it to me again. When you’re finished, report to me with the next task completed, not a summary of your effort."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the station and report back with the next task completed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop repeating yourself and get it done. I want the station finished, the front edge wiped, and the pastry case aligned before you come back to me. No delays, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it now and come back when it’s done. I want a direct report, not more words."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:35:50"
+  }
+}

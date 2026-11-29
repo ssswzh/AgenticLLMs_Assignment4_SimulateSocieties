@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "☕️🔒",
+      "description": "closing Hobbs Cafe (noting remaining customers) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        84,
+        30
+      ],
+      "pronunciato": "🚶‍♂️🎒",
+      "description": "walking back to the dorm (gathering belongings) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🧹🕔",
+      "description": "finishing afternoon shifts, tidying the cafe, working with Bernard Lowe's direction (following Bernard Lowe's directions for closing tasks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:10:00"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️✅",
+      "description": "continuing to manage cafe operations and handling customer issues (confirming drink orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by restocking supplies, finishing the drip station, and checking the espresso setup @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the cups and beans restocked. I’m going to finish the drip station next—let me know if you need anything on your side."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ve got the counter wiped and the espresso machine warming up. If you can finish the drip station, I’ll stock the pastry case next."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll finish the drip station now, then I’ll do a quick check on the espresso setup before the line builds."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll stock the pastry case and wipe down the front once I’m done here. If you notice anything else before opening, let me know."
+        ],
+        [
+          "Maeve Millay",
+          "Will do. I’ll check the drip station and espresso setup now, then we should be ready for the rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by restocking supplies, finishing the drip station, and checking the espresso setup @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the cups and beans restocked. I’m going to finish the drip station next—let me know if you need anything on your side."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ve got the counter wiped and the espresso machine warming up. If you can finish the drip station, I’ll stock the pastry case next."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll finish the drip station now, then I’ll do a quick check on the espresso setup before the line builds."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll stock the pastry case and wipe down the front once I’m done here. If you notice anything else before opening, let me know."
+        ],
+        [
+          "Maeve Millay",
+          "Will do. I’ll check the drip station and espresso setup now, then we should be ready for the rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:28:30"
+  }
+}

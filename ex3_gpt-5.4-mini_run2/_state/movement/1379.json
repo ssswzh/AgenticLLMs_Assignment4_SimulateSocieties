@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving strict step-by-step instructions for opening the coffee station and pastry case @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here. I’ll start the drip coffee and warm the espresso machine now, then I’ll finish the counter and check the pastry case before opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. In that order. Don’t skip ahead, and don’t leave the counter until the drip coffee is started and the espresso machine is hot. Then the pastry case. I want a progress update when each step is done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it in that order and let you know as each step is finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I don’t want chatter, I want the coffee started and the machine hot. Report back when that’s done, and don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And Dolores—if I come back and that coffee isn’t moving, I’ll know exactly where the problem is. Keep your head down and do it right."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get back to work. I want that drip coffee running now, and I want to see the espresso machine hot before I come back through here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. No excuses—just get it done. I’ll be back to check the machine and the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep at it and have the machine hot when you come back."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear about it again until the coffee is running and the machine is hot. After that, the pastry case and the counter. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the coffee now, and I’ll move straight to the machine and the counter after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving, and don’t stop to explain yourself. I want the drip coffee running, then the espresso machine hot, then the counter and pastry case finished before eight. Report each step the moment it’s done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving strict step-by-step instructions for opening the coffee station and pastry case @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here. I’ll start the drip coffee and warm the espresso machine now, then I’ll finish the counter and check the pastry case before opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. In that order. Don’t skip ahead, and don’t leave the counter until the drip coffee is started and the espresso machine is hot. Then the pastry case. I want a progress update when each step is done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it in that order and let you know as each step is finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I don’t want chatter, I want the coffee started and the machine hot. Report back when that’s done, and don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And Dolores—if I come back and that coffee isn’t moving, I’ll know exactly where the problem is. Keep your head down and do it right."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get back to work. I want that drip coffee running now, and I want to see the espresso machine hot before I come back through here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. No excuses—just get it done. I’ll be back to check the machine and the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep at it and have the machine hot when you come back."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear about it again until the coffee is running and the machine is hot. After that, the pastry case and the counter. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the coffee now, and I’ll move straight to the machine and the counter after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving, and don’t stop to explain yourself. I want the drip coffee running, then the espresso machine hot, then the counter and pastry case finished before eight. Report each step the moment it’s done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧑‍🍳",
+      "description": "working the barista station, handling customer requests, and staying focused on tasks (making requested drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:48:50"
+  }
+}

@@ -2,29 +2,29 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        80,
+        81,
         19
       ],
-      "pronunciato": "☕",
-      "description": "managing operations, monitoring baristas, serving customers at the counter (verifying inventory levels) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "☕💡",
+      "description": "opening Hobbs Cafe and preparing for service (turning on the lights) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        78,
+        80,
         19
       ],
-      "pronunciato": "☕",
-      "description": "serving customers at the counter (preparing coffee supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "☕👩‍🍳",
+      "description": "working at Hobbs Cafe as a barista, helping keep the cafe running with Maeve (preparing the first round of coffee orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     },
     "Maeve Millay": {
       "movement": [
-        78,
+        79,
         19
       ],
-      "pronunciato": "👩‍💼",
-      "description": "serving customers at the counter (checking the register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "☕🧃",
+      "description": "working at Hobbs Cafe, making drinks, serving customers, keeping interactions task-oriented (checking supplies and restocking cups) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     }
   },

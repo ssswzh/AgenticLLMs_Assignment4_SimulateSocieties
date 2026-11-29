@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👨‍🍳",
+      "description": "managing the cafe and overseeing the baristas (confirming pastry and milk supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café tasks by prioritizing the pastry case, then restocking supplies while one person handles the counter and drinks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the espresso machine warming and the shots started. Do you want me to restock the milk and syrups, or should I finish the pastry case first?"
+        ],
+        [
+          "Maeve Millay",
+          "Finish the pastry case first. Then restock the milk and syrups. I’ll keep the counter moving and watch the line. If anything builds up, tell me once."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll finish the pastry case now, then restock the milk and syrups after. If the line starts to build, I’ll let you know."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m staying on the counter and drinks. Call me once the pastry case is done, and only if the line starts to build before then."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll call you when the pastry case is done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café tasks by prioritizing the pastry case, then restocking supplies while one person handles the counter and drinks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the espresso machine warming and the shots started. Do you want me to restock the milk and syrups, or should I finish the pastry case first?"
+        ],
+        [
+          "Maeve Millay",
+          "Finish the pastry case first. Then restock the milk and syrups. I’ll keep the counter moving and watch the line. If anything builds up, tell me once."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll finish the pastry case now, then restock the milk and syrups after. If the line starts to build, I’ll let you know."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m staying on the counter and drinks. Call me once the pastry case is done, and only if the line starts to build before then."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll call you when the pastry case is done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:29:40"
+  }
+}

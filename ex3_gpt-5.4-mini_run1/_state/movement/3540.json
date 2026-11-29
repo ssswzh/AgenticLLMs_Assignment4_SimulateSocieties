@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to finish cleaning the pastry case, floor, and espresso machine without talking back @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The counter’s cleared and the service area’s tidied. I’m finishing the pastry case now, and the espresso machine is heating. I’ll check the floor once more before I report back."
+        ],
+        [
+          "Bernard Lowe",
+          "Check it properly, Maeve. I don’t want \"once more\"—I want it done. Finish the pastry case, wipe the floor, and then tell me the machine is ready. No shortcuts."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the pastry case, wipe the floor properly, and let you know when the machine’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it—do it. I want the pastry case finished, the floor clean, and the machine ready. Then come straight back and report only when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want that pastry case finished, the floor clean, and the machine ready now. No more talking—just bring me a proper report when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "I will."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until the pastry case is finished, the floor is clean, and the machine is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I expect the pastry case finished, the floor clean, and the machine ready before I have to ask again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get it done. I want that pastry case finished, the floor clean, and the machine ready. When it’s all done, come back and tell me—briefly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop saying it and do it. I want the pastry case finished, the floor clean, and the machine ready when I look up. No excuses."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "working at Hobbs Cafe as a barista, wrapping up afternoon tasks, and preparing to close out the shift @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to finish cleaning the pastry case, floor, and espresso machine without talking back @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The counter’s cleared and the service area’s tidied. I’m finishing the pastry case now, and the espresso machine is heating. I’ll check the floor once more before I report back."
+        ],
+        [
+          "Bernard Lowe",
+          "Check it properly, Maeve. I don’t want \"once more\"—I want it done. Finish the pastry case, wipe the floor, and then tell me the machine is ready. No shortcuts."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the pastry case, wipe the floor properly, and let you know when the machine’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there narrating it—do it. I want the pastry case finished, the floor clean, and the machine ready. Then come straight back and report only when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I want that pastry case finished, the floor clean, and the machine ready now. No more talking—just bring me a proper report when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop wasting time and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "I will."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until the pastry case is finished, the floor is clean, and the machine is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I expect the pastry case finished, the floor clean, and the machine ready before I have to ask again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get it done. I want that pastry case finished, the floor clean, and the machine ready. When it’s all done, come back and tell me—briefly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop saying it and do it. I want the pastry case finished, the floor clean, and the machine ready when I look up. No excuses."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:49:00"
+  }
+}

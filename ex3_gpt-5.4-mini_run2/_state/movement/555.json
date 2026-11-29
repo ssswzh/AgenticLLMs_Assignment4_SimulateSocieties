@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (continuing toward Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the coffee shop for opening by dividing up coffee, espresso, and cleaning tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Bernard wants drip coffee started first, then the espresso machine warmed up. I’m on the espresso and cups if you take the coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ll start the drip coffee now, then wipe the counters and check the pastry case. Let me know if you need anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll warm up the espresso machine and grab the cups and milk. I’ll wipe down the front once that’s going, and we should be set before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll get the coffee going and take care of the counters and pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll get the espresso machine warmed up and the front cleaned up. See you inside."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the coffee shop for opening by dividing up coffee, espresso, and cleaning tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Bernard wants drip coffee started first, then the espresso machine warmed up. I’m on the espresso and cups if you take the coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ll start the drip coffee now, then wipe the counters and check the pastry case. Let me know if you need anything else."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll warm up the espresso machine and grab the cups and milk. I’ll wipe down the front once that’s going, and we should be set before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll get the coffee going and take care of the counters and pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll get the espresso machine warmed up and the front cleaned up. See you inside."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:31:30"
+  }
+}

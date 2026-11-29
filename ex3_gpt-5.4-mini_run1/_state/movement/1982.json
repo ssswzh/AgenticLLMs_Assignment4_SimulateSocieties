@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "managing the cafe and overseeing the baristas (reviewing order accuracy) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating front-counter duties and restocking supplies to keep the café running smoothly @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’m on the front counter and drinks. If you can keep restocking cups and milk, I’ll handle the orders and espresso."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ll keep the cups and milk stocked, and I’ll check the pastry case too. If you need anything else, just say it."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the line moving and call out anything we’re low on. If Bernard checks the front, we should have the pastry case full and the counter clean by then."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep on the cups, milk, and pastry case, and I’ll wipe down the counter again once I’m done. If Bernard comes through, everything should be in order."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s keep it that way. I’ll stay on the front and call out if the line starts building or we’re short on anything."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating front-counter duties and restocking supplies to keep the café running smoothly @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’m on the front counter and drinks. If you can keep restocking cups and milk, I’ll handle the orders and espresso."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ll keep the cups and milk stocked, and I’ll check the pastry case too. If you need anything else, just say it."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the line moving and call out anything we’re low on. If Bernard checks the front, we should have the pastry case full and the counter clean by then."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep on the cups, milk, and pastry case, and I’ll wipe down the counter again once I’m done. If Bernard comes through, everything should be in order."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s keep it that way. I’ll stay on the front and call out if the line starts building or we’re short on anything."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:29:20"
+  }
+}

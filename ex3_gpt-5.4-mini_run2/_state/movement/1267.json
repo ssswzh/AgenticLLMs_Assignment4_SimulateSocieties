@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving strict opening-shift instructions and repeatedly telling Dolores to keep the coffee shop counter, cups, espresso, and pastry case stocked and spotless before eight @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started the drip coffee and I’m checking the pastry case now. If anything’s low, I’ll let Maeve know right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it moving. I want the espresso machine hot now, not in ten minutes, and I want the counters wiped down before the first rush. If the pastry case is low, tell Maeve immediately and don’t stand around waiting for it to fix itself. Do the tasks in order and don’t improvise."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get the espresso machine hot now, wipe down the counters, and keep checking the pastry case and cups. If anything is low, I’ll tell Maeve right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t wait to be asked—if the pastry case drops below par, fix it or get Maeve on it immediately. I want the front counter spotless before the doors open, and I don’t want excuses if I come through and find anything out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the front counter spotless and stay on top of the pastry case and cups. If anything drops below par, I’ll fix it or get Maeve immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear about problems—I want them handled. Keep your eyes on the floor, the cups, and the pastry case, and if anything slips, correct it immediately. I’ll be watching the counter before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll keep my eyes on the floor, the cups, and the pastry case, and I’ll correct anything that slips right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get back to it. I want the counter clear, the cups stocked, and the pastry case full before eight. No gaps, no delays. If something is low, handle it immediately and keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep moving and make sure the counter is clear, the cups are stocked, and the pastry case stays full before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get back to work. I’ll check the counter before eight, and I expect it spotless, stocked, and ready. If anything is missing, fix it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t need another report unless something is wrong. Keep the drip coffee steady, keep the espresso hot, and make sure the counter stays clean. I’ll be back to check before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep working and won’t report back unless something’s wrong."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and keep working. I’ll check the counter before eight, and I expect everything ready when I do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep working and have everything ready when you check."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving strict opening-shift instructions and repeatedly telling Dolores to keep the coffee shop counter, cups, espresso, and pastry case stocked and spotless before eight @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started the drip coffee and I’m checking the pastry case now. If anything’s low, I’ll let Maeve know right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it moving. I want the espresso machine hot now, not in ten minutes, and I want the counters wiped down before the first rush. If the pastry case is low, tell Maeve immediately and don’t stand around waiting for it to fix itself. Do the tasks in order and don’t improvise."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get the espresso machine hot now, wipe down the counters, and keep checking the pastry case and cups. If anything is low, I’ll tell Maeve right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t wait to be asked—if the pastry case drops below par, fix it or get Maeve on it immediately. I want the front counter spotless before the doors open, and I don’t want excuses if I come through and find anything out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the front counter spotless and stay on top of the pastry case and cups. If anything drops below par, I’ll fix it or get Maeve immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear about problems—I want them handled. Keep your eyes on the floor, the cups, and the pastry case, and if anything slips, correct it immediately. I’ll be watching the counter before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll keep my eyes on the floor, the cups, and the pastry case, and I’ll correct anything that slips right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get back to it. I want the counter clear, the cups stocked, and the pastry case full before eight. No gaps, no delays. If something is low, handle it immediately and keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep moving and make sure the counter is clear, the cups are stocked, and the pastry case stays full before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get back to work. I’ll check the counter before eight, and I expect it spotless, stocked, and ready. If anything is missing, fix it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t need another report unless something is wrong. Keep the drip coffee steady, keep the espresso hot, and make sure the counter stays clean. I’ll be back to check before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep working and won’t report back unless something’s wrong."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and keep working. I’ll check the counter before eight, and I expect everything ready when I do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep working and have everything ready when you check."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working the barista station, handling customer requests, and staying focused on tasks (preparing for incoming orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:30:10"
+  }
+}

@@ -2,29 +2,29 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        75,
-        21
+        76,
+        25
       ],
-      "pronunciato": "☕",
-      "description": "opening Hobbs Cafe, managing operations, monitoring baristas (setting up the customer counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "🚶🏘️",
+      "description": "walking to Hobbs Cafe (walking through the neighborhood) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        122,
-        45
+        80,
+        19
       ],
-      "pronunciato": "🚶‍♂️☁️",
-      "description": "walking to Hobbs Cafe (checking the weather forecast) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+      "pronunciato": "☕👩‍🍳",
+      "description": "working at Hobbs Cafe as a barista (preparing coffee orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     },
     "Maeve Millay": {
       "movement": [
-        121,
-        45
+        79,
+        19
       ],
-      "pronunciato": "☀️🍳",
-      "description": "waking up, completing morning routine, having breakfast (packing a water bottle) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe, arriving for the start of the shift (continuing along the route to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     }
   },

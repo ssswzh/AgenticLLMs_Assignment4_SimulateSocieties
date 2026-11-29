@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "rushing to prepare the café for opening by starting coffee, warming the espresso machine, wiping counters, and stocking pastries under Bernard’s pressure @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the drip coffee should already be running. Warm the espresso machine fully, wipe down the front counter, and make sure the pastry case is stocked before eight. I want this place ready when we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it—drip coffee first, then the espresso machine, and I’ll finish the front and pastry case before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t tell me you’re on it—do it. I want the drip coffee started now, and I want the front spotless before the first customer walks in. No delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m starting the drip coffee now, then I’ll warm the espresso machine and clean the front counter before the first customer comes in."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. And don’t stop at the counter—stock the pastry case properly and keep the front clean. I’ll be at the café in a minute, and I expect it ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll stock the pastry case and keep the front clean. Everything will be ready when you get here."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your head down and get it done. I’ll be there shortly, and I expect the drip coffee running, the espresso machine hot, and the front in order when I walk through that door."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on the drip coffee and the rest now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving, and don’t get distracted by the customers. I want the drip coffee running, the espresso machine fully hot, counters wiped, and the pastry case stocked before eight. I’ll be there shortly."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m keeping at it—drip coffee, espresso, counters, and pastry case. It’ll be ready when you walk in."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep at it, and don’t let the front slip while I’m coming in. I’ll be there in a minute, and I expect everything exactly as I said."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ve got it handled."
+        ],
+        [
+          "Bernard Lowe",
+          "You’d better. I’m almost there, and I’m not interested in excuses—just results. Keep the drip coffee going, get the espresso machine fully up to temperature, and make sure that front stays clean until I arrive."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep it that way. I’m coming in now, and I expect the coffee hot, the counters clean, and the pastry case full when I reach the door."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m keeping it moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        23
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (approaching the cafe block) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕👋",
+      "description": "starting the shift at Hobbs Cafe, preparing the counter, and serving early customers (greeting early customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:54:30"
+  }
+}

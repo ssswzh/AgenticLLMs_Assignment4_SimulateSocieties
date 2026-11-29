@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict pre-opening cleanup instructions and demanding immediate completion @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The condiment stations are restocked, and I’ve finished tidying the counter. Is there anything else you want me to handle before opening?"
+        ],
+        [
+          "Bernard Lowe",
+          "Check the pastry case, wipe down the front counter again, and make sure the napkins and lids are stocked. Then stand by the register. I don’t want to find anything missing when we open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the pastry case, wipe down the counter, restock the napkins and lids, and then stand by the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and don’t skip anything. I’ll be checking the front before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly and report back when it’s done. I want the pastry case spotless, the counter clear, and the register area ready before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get it done and report back as soon as it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I expect it finished properly, not rushed. If anything is out of place, fix it before you come back to me."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. I’ll be at the front when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me repeat myself. Finish it exactly as instructed, then come back and tell me it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish it exactly as instructed and report back when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’ll be checking the front myself, and I expect it ready when you return."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get it done. I want no excuses and no missed details. When you’re finished, report to me at the front immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧴",
+      "description": "working at Hobbs Cafe, finishing the afternoon shift (restocking cups and supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict pre-opening cleanup instructions and demanding immediate completion @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The condiment stations are restocked, and I’ve finished tidying the counter. Is there anything else you want me to handle before opening?"
+        ],
+        [
+          "Bernard Lowe",
+          "Check the pastry case, wipe down the front counter again, and make sure the napkins and lids are stocked. Then stand by the register. I don’t want to find anything missing when we open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the pastry case, wipe down the counter, restock the napkins and lids, and then stand by the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and don’t skip anything. I’ll be checking the front before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly and report back when it’s done. I want the pastry case spotless, the counter clear, and the register area ready before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get it done and report back as soon as it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I expect it finished properly, not rushed. If anything is out of place, fix it before you come back to me."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. I’ll be at the front when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me repeat myself. Finish it exactly as instructed, then come back and tell me it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish it exactly as instructed and report back when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’ll be checking the front myself, and I expect it ready when you return."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get it done. I want no excuses and no missed details. When you’re finished, report to me at the front immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:04:20"
+  }
+}

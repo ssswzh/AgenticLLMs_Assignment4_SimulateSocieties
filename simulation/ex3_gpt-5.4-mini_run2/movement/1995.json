@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕👩‍💼",
+      "description": "managing the cafe and overseeing the baristas, handling customer requests and keeping service moving (keeping service moving) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café tasks, with Dolores restocking cups and lids, wiping down the espresso station, and checking supplies before reporting back for the next assignment @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the counter started and I’m restocking the cups now. If you want me to take the next task in order, just tell me which one."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Thanks. If you’ve got the counter started, could you finish restocking the cups and lids first, then wipe down the espresso station? I’ll handle the drink orders and keep the line moving. Just let me know when you’re done with that and I’ll give you the next thing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the cups and lids, then wipe down the espresso station and let you know as soon as it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it in that order, and if anything runs low, tell me right away. I’m going to stay on the register and the line for now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep to that order and let you know right away if anything runs low."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep an eye on the line and cover the register. Once you’re done, I’ll send you the next task."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’m on the cups and lids, then I’ll wipe down the espresso station and check the supplies before I come back to you."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. Once you’ve checked the supplies, come back to me and I’ll give you the next step."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the cups and lids, wipe down the espresso station, and check the supplies now. I’ll come back as soon as that’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. That works. I’ll keep the line moving here—come back when you’ve checked the supplies, and I’ll give you the next task."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish checking the supplies and then come right back to you for the next step."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once you’re back, I’ll have the next task ready. I’m going to keep working the line for now."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right, I’ll finish the supplies check and come back to you right after."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Bring me the supply count when you’re back, and I’ll assign the next step from there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll finish the supply count now and bring it back to you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Bring the count back as soon as you have it, and I’ll give you the next task from there. If anything changes before then, tell me right away."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café tasks, with Dolores restocking cups and lids, wiping down the espresso station, and checking supplies before reporting back for the next assignment @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the counter started and I’m restocking the cups now. If you want me to take the next task in order, just tell me which one."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Thanks. If you’ve got the counter started, could you finish restocking the cups and lids first, then wipe down the espresso station? I’ll handle the drink orders and keep the line moving. Just let me know when you’re done with that and I’ll give you the next thing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll finish the cups and lids, then wipe down the espresso station and let you know as soon as it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it in that order, and if anything runs low, tell me right away. I’m going to stay on the register and the line for now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep to that order and let you know right away if anything runs low."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep an eye on the line and cover the register. Once you’re done, I’ll send you the next task."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’m on the cups and lids, then I’ll wipe down the espresso station and check the supplies before I come back to you."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. Once you’ve checked the supplies, come back to me and I’ll give you the next step."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the cups and lids, wipe down the espresso station, and check the supplies now. I’ll come back as soon as that’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. That works. I’ll keep the line moving here—come back when you’ve checked the supplies, and I’ll give you the next task."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish checking the supplies and then come right back to you for the next step."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once you’re back, I’ll have the next task ready. I’m going to keep working the line for now."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right, I’ll finish the supplies check and come back to you right after."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Bring me the supply count when you’re back, and I’ll assign the next step from there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll finish the supply count now and bring it back to you right away."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Bring the count back as soon as you have it, and I’ll give you the next task from there. If anything changes before then, tell me right away."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:31:30"
+  }
+}

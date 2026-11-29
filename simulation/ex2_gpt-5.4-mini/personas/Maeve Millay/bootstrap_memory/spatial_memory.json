@@ -7,30 +7,30 @@
         "bathroom sink"
       ],
       "main room": [
+        "closet",
         "shelf",
         "desk",
         "bed",
-        "refrigerator",
-        "closet"
+        "refrigerator"
       ]
     },
     "Dorm for Oak Hill College": {
       "Ayesha Khan's room": [
-        "desk",
-        "shelf"
+        "shelf",
+        "desk"
       ],
       "Dolores Abernathy's room": [
+        "computer",
         "desk",
         "blackboard",
         "bed",
-        "closet",
-        "computer"
+        "closet"
       ],
       "Meave Millay's room": [
+        "desk",
         "bed",
         "game console",
-        "closet",
-        "desk"
+        "closet"
       ],
       "Wolfgang Schulz's room": [
         "lifting weight"
@@ -55,9 +55,9 @@
         "bathroom sink"
       ],
       "woman's bathroom": [
+        "shower",
         "bathroom sink",
-        "toilet",
-        "shower"
+        "toilet"
       ]
     },
     "Giorgio Rossi's apartment": {
@@ -68,24 +68,27 @@
       "main room": [
         "bed",
         "blackboard",
-        "desk"
+        "desk",
+        "cooking area",
+        "kitchen sink",
+        "closet"
       ]
     },
     "Harvey Oak Supply Store": {
       "supply store": [
+        "behind the supply store counter",
         "supply store counter",
-        "supply store product shelf",
-        "behind the supply store counter"
+        "supply store product shelf"
       ]
     },
     "Hobbs Cafe": {
       "cafe": [
-        "kitchen sink",
-        "behind the cafe counter",
         "piano",
         "refrigerator",
         "cafe customer seating",
-        "cooking area"
+        "cooking area",
+        "kitchen sink",
+        "behind the cafe counter"
       ]
     },
     "Johnson Park": {
@@ -101,45 +104,45 @@
       ],
       "hallway": [],
       "library": [
-        "library sofa",
         "library table",
-        "bookshelf"
+        "bookshelf",
+        "library sofa"
       ]
     },
     "Ryan Park's apartment": {
       "bathroom": [
-        "bathroom sink",
         "toilet",
-        "shower"
+        "shower",
+        "bathroom sink"
       ],
       "main room": [
+        "bed",
+        "computer desk",
         "closet",
         "kitchen sink",
         "cooking area",
-        "refrigerator",
-        "bed",
-        "computer desk"
+        "refrigerator"
       ]
     },
     "The Rose and Crown Pub": {
       "pub": [
-        "bar customer seating",
-        "behind the bar counter",
-        "kitchen sink",
         "cooking area",
         "microphone",
         "shelf",
-        "refrigerator"
+        "refrigerator",
+        "bar customer seating",
+        "behind the bar counter",
+        "kitchen sink"
       ]
     },
     "The Willows Market and Pharmacy": {
       "store": [
-        "grocery store counter",
-        "pharmacy store shelf",
-        "pharmacy store counter",
         "behind the pharmacy counter",
         "grocery store shelf",
-        "behind the grocery counter"
+        "behind the grocery counter",
+        "grocery store counter",
+        "pharmacy store shelf",
+        "pharmacy store counter"
       ]
     }
   }

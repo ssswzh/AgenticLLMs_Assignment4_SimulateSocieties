@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧽☕",
+      "description": "closing Hobbs Cafe (wiping down tables and counters) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        95,
+        37
+      ],
+      "pronunciato": "🚶‍♂️🏠",
+      "description": "walking back to the dorm (crossing the final blocks to campus housing) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        33,
+        49
+      ],
+      "pronunciato": "👟🌳",
+      "description": "ending work at Hobbs Cafe, walking to Johnson Park, beginning an afternoon walk through the park (changing out of work apron) @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:42:20"
+  }
+}

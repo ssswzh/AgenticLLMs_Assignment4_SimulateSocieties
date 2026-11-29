@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕👥",
+      "description": "continuing to manage cafe operations and handle customers, checking quality and directing staff @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing cafe closing tasks, with Maeve handling the pastry case and counter while Dolores stays on the espresso machine and front @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The drink orders are done. I’m restocking the pastry case and wiping down the counter next. Do you want me to take the espresso machine after that, or are you already on it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m already on the espresso machine. If you could finish the pastry case and wipe the counter, that would help. I’ll check the machine and then I can take the front if you need me to."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’ll finish the pastry case and wipe the counter, then let you know when that’s done. If you want me to take the front after, I can."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. Just let me know when the pastry case is done, and I’ll take the front after I finish checking the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll finish the pastry case and wipe the counter now, then I’ll check back with you when it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll stay on the machine and take the front once I’m done checking it."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’m on the pastry case and counter now. I’ll let you know as soon as it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thanks. I’ll keep on the machine and let you know when I’m ready for the front."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’ll finish the pastry case and counter, then check back once it’s done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing cafe closing tasks, with Maeve handling the pastry case and counter while Dolores stays on the espresso machine and front @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The drink orders are done. I’m restocking the pastry case and wiping down the counter next. Do you want me to take the espresso machine after that, or are you already on it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m already on the espresso machine. If you could finish the pastry case and wipe the counter, that would help. I’ll check the machine and then I can take the front if you need me to."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’ll finish the pastry case and wipe the counter, then let you know when that’s done. If you want me to take the front after, I can."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. Just let me know when the pastry case is done, and I’ll take the front after I finish checking the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll finish the pastry case and wipe the counter now, then I’ll check back with you when it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll stay on the machine and take the front once I’m done checking it."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’m on the pastry case and counter now. I’ll let you know as soon as it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thanks. I’ll keep on the machine and let you know when I’m ready for the front."
+        ],
+        [
+          "Maeve Millay",
+          "Okay. I’ll finish the pastry case and counter, then check back once it’s done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:48:40"
+  }
+}

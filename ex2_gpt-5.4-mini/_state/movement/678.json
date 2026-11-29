@@ -3,29 +3,71 @@
     "Bernard Lowe": {
       "movement": [
         78,
-        19
+        21
       ],
-      "pronunciato": "☕",
-      "description": "opening Hobbs Cafe, managing operations, monitoring baristas (conducting a quick staff briefing) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "🚶‍➡️☕",
+      "description": "walking to Hobbs Cafe (continuing along the main route) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        117,
-        47
+        78,
+        19
       ],
-      "pronunciato": "🚶‍♂️📱",
-      "description": "walking to Hobbs Cafe (checking phone for messages) @ the Ville:Dorm for Oak Hill College:common room:common room table",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "dividing up café setup tasks, with one person cleaning the counters and espresso machine while the other finishes the rest and checks lights and equipment @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m here—I'll start on the counters and espresso machine now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Thank you. I’ve got the rest of the setup—just let me know when you’re finished with the counters and machine."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’ll get it done and let you know when the counters and machine are finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish the rest of the setup and check the lights and equipment. Let me know when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’m on it now—I'll let you know as soon as the counters and espresso machine are finished."
+        ]
+      ]
     },
     "Maeve Millay": {
       "movement": [
-        114,
-        47
+        79,
+        19
       ],
-      "pronunciato": "🚶‍♂️",
-      "description": "walking to Hobbs Cafe (setting the walking pace) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "dividing up café setup tasks, with one person cleaning the counters and espresso machine while the other finishes the rest and checks lights and equipment @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m here—I'll start on the counters and espresso machine now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Thank you. I’ve got the rest of the setup—just let me know when you’re finished with the counters and machine."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’ll get it done and let you know when the counters and machine are finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish the rest of the setup and check the lights and equipment. Let me know when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’m on it now—I'll let you know as soon as the counters and espresso machine are finished."
+        ]
+      ]
     }
   },
   "meta": {

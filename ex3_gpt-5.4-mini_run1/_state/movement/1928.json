@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Maeve to finish preparing the front counter, pastry case, and espresso machine before the line builds @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Counter first, pastry case second, espresso machine hot. I want the front ready before the line builds. No excuses—just get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get the counter, pastry case, and espresso machine ready now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain—just finish it. I want the pastry case full, the counter clean, and the espresso machine hot. Then report back once when the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on the pastry case and counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep moving. I want the pastry case filled, the counter spotless, and the espresso machine hot. Don’t come back until the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the front and report back once it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me ask twice. Get it finished and report back once the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it. I don’t want another word until the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧋",
+      "description": "working at Hobbs Cafe as a barista, restocking supplies, and taking orders (restocking cups and lids) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Maeve to finish preparing the front counter, pastry case, and espresso machine before the line builds @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Counter first, pastry case second, espresso machine hot. I want the front ready before the line builds. No excuses—just get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get the counter, pastry case, and espresso machine ready now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain—just finish it. I want the pastry case full, the counter clean, and the espresso machine hot. Then report back once when the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on the pastry case and counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep moving. I want the pastry case filled, the counter spotless, and the espresso machine hot. Don’t come back until the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the front and report back once it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me ask twice. Get it finished and report back once the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it. I don’t want another word until the front is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:20:20"
+  }
+}

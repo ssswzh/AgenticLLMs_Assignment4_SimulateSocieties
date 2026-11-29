@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to finish cafe prep immediately and report back only for inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The floor’s been wiped down and the counters are clear. I’m finishing the last of the prep now."
+        ],
+        [
+          "Bernard Lowe",
+          "\"Finishing the last of the prep\" is not an answer. I want the floor done, the counters spotless, and the espresso machine checked now. Then stock the pastry case and tell me when it’s actually finished, not when you’re almost finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the floor, wipe the counters, check the espresso machine, and stock the pastry case, then I’ll let you know when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. And when you’re done, don’t stand there waiting for permission—come find me and I’ll inspect it myself. I want this cafe ready before the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get it done and come find you for the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. I don’t want another word until it’s done. Check the floor, the counters, the machine, and the pastry case. If anything is out of place, fix it immediately. Then come straight to me for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and do it. I’ll be at the front when you’re finished. Don’t come back until every surface is clean, the machine is checked, and the pastry case is stocked."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "“I’m on it” is not progress, Maeve. I want the work done, not announced. Clear the counter first, check the espresso machine next, then stock the pastry case. When you’ve finished, come get me for inspection. Don’t waste my time with updates until then."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll do it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. No more talking—just finish the counter, the machine, and the pastry case. I’ll inspect it when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to work and don’t stop to report back until it’s finished. Counter first, espresso machine next, pastry case last. I’ll inspect it when you’re done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "working at Hobbs Cafe as a barista, wrapping up afternoon tasks, and preparing to close out the shift @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to finish cafe prep immediately and report back only for inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The floor’s been wiped down and the counters are clear. I’m finishing the last of the prep now."
+        ],
+        [
+          "Bernard Lowe",
+          "\"Finishing the last of the prep\" is not an answer. I want the floor done, the counters spotless, and the espresso machine checked now. Then stock the pastry case and tell me when it’s actually finished, not when you’re almost finished."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the floor, wipe the counters, check the espresso machine, and stock the pastry case, then I’ll let you know when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. And when you’re done, don’t stand there waiting for permission—come find me and I’ll inspect it myself. I want this cafe ready before the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll get it done and come find you for the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. I don’t want another word until it’s done. Check the floor, the counters, the machine, and the pastry case. If anything is out of place, fix it immediately. Then come straight to me for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and do it. I’ll be at the front when you’re finished. Don’t come back until every surface is clean, the machine is checked, and the pastry case is stocked."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "“I’m on it” is not progress, Maeve. I want the work done, not announced. Clear the counter first, check the espresso machine next, then stock the pastry case. When you’ve finished, come get me for inspection. Don’t waste my time with updates until then."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll do it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. No more talking—just finish the counter, the machine, and the pastry case. I’ll inspect it when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to work and don’t stop to report back until it’s finished. Counter first, espresso machine next, pastry case last. I’ll inspect it when you’re done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:24:00"
+  }
+}

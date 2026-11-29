@@ -2,30 +2,88 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        74,
-        19
+        76,
+        25
       ],
-      "pronunciato": "☕",
-      "description": "opening Hobbs Cafe, managing operations, monitoring baristas (inspecting the coffee inventory) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "pronunciato": "🚶🏘️",
+      "description": "walking to Hobbs Cafe (walking through the neighborhood) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        122,
-        45
+        78,
+        19
       ],
-      "pronunciato": "🍳",
-      "description": "waking up, completing morning routine, having breakfast (organizing personal items) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "cleaning the counters and espresso machine before opening and reporting back to Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Bernard wants the counters and espresso machine cleaned thoroughly before we open, and he said to report back only when everything’s finished. I’m setting up the counter now."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Got it—I’ll start on the counters and the espresso machine right away and let Bernard know when it’s all finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish the counter setup and check the lights and equipment, then I’ll report back once everything’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on the counters now—if you need anything else, just say so."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’m checking the lights and equipment now, and then I’ll do a final sweep before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the counters and espresso machine now, then I’ll check back once everything’s spotless."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll finish my sweep and then report to Bernard once everything’s done."
+        ]
+      ]
     },
     "Maeve Millay": {
       "movement": [
-        123,
-        45
+        75,
+        23
       ],
-      "pronunciato": "🍳",
-      "description": "waking up, completing morning routine, having breakfast (eating breakfast) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "cleaning the counters and espresso machine before opening and reporting back to Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Bernard wants the counters and espresso machine cleaned thoroughly before we open, and he said to report back only when everything’s finished. I’m setting up the counter now."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Got it—I’ll start on the counters and the espresso machine right away and let Bernard know when it’s all finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish the counter setup and check the lights and equipment, then I’ll report back once everything’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on the counters now—if you need anything else, just say so."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’m checking the lights and equipment now, and then I’ll do a final sweep before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the counters and espresso machine now, then I’ll check back once everything’s spotless."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll finish my sweep and then report to Bernard once everything’s done."
+        ]
+      ]
     }
   },
   "meta": {

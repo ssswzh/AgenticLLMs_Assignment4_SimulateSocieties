@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly instructed to finish organizing the supply cart, restock the shelf, count lids and sleeves, and report back immediately if anything is missing @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Those cups are not going to restock themselves. Finish that shelf, then check the lids and sleeves. I want the supply cart organized before you move on to anything else. No gaps, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the shelf, check the lids and sleeves, and organize the cart right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and do it now. I don’t want to come back and find the cart half-done or the shelf still a mess. When you finish, report to me before you start anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t make me ask twice. Keep your pace up, and if anything is missing, you fix it immediately. I’ll be checking the cart when you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll keep moving and report to you as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I want that shelf full, the cart sorted, and the lids counted before you come back to me. No wandering off, no improvising. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And I mean properly—count every lid, every sleeve, and make sure the cart is lined up by size. If you’re missing anything, tell me immediately, not after you’ve wasted time guessing. I’ll expect a report when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll count every lid and sleeve, line the cart up by size, and report back as soon as it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. I want that cart finished and the shelf squared away before I have to check it myself. If you’re missing anything, you come to me immediately. Otherwise, keep your head down and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I expect that cart organized, the shelf full, and the count correct. Don’t come back to me until it is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it and come back when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I expect it done correctly the first time. And Dolores—if you find anything missing, you tell me immediately. I’m not interested in surprises."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll tell you immediately if anything’s missing."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly instructed to finish organizing the supply cart, restock the shelf, count lids and sleeves, and report back immediately if anything is missing @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Those cups are not going to restock themselves. Finish that shelf, then check the lids and sleeves. I want the supply cart organized before you move on to anything else. No gaps, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the shelf, check the lids and sleeves, and organize the cart right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and do it now. I don’t want to come back and find the cart half-done or the shelf still a mess. When you finish, report to me before you start anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t make me ask twice. Keep your pace up, and if anything is missing, you fix it immediately. I’ll be checking the cart when you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll keep moving and report to you as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I want that shelf full, the cart sorted, and the lids counted before you come back to me. No wandering off, no improvising. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And I mean properly—count every lid, every sleeve, and make sure the cart is lined up by size. If you’re missing anything, tell me immediately, not after you’ve wasted time guessing. I’ll expect a report when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll count every lid and sleeve, line the cart up by size, and report back as soon as it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. I want that cart finished and the shelf squared away before I have to check it myself. If you’re missing anything, you come to me immediately. Otherwise, keep your head down and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I expect that cart organized, the shelf full, and the count correct. Don’t come back to me until it is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it and come back when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I expect it done correctly the first time. And Dolores—if you find anything missing, you tell me immediately. I’m not interested in surprises."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll tell you immediately if anything’s missing."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🧹🧴",
+      "description": "finishing the afternoon shift, restocking items, and tidying the cafe (refilling condiment stations) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:00:40"
+  }
+}

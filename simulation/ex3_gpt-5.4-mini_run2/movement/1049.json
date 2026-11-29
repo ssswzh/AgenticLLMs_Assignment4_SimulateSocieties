@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing brisk instructions to finish the coffee shop setup, restock supplies, and have the front ready before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’ve started the drip coffee and I’m warming the espresso machine now. I’ll clear the front counter and check the pastry case and cups next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. Finish the counter and check the pastry case now, then restock the cups and lids. I want the espresso hot and the front ready before eight. No delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the counter, check the pastry case, and restock the cups and lids right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain—just do it. I want that counter spotless, the pastry case checked, and the cups and lids stocked before I get to the register. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Make sure it’s done correctly the first time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I will."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing brisk instructions to finish the coffee shop setup, restock supplies, and have the front ready before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’ve started the drip coffee and I’m warming the espresso machine now. I’ll clear the front counter and check the pastry case and cups next."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. Finish the counter and check the pastry case now, then restock the cups and lids. I want the espresso hot and the front ready before eight. No delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the counter, check the pastry case, and restock the cups and lids right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain—just do it. I want that counter spotless, the pastry case checked, and the cups and lids stocked before I get to the register. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t want another word until it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Make sure it’s done correctly the first time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I will."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧑‍🍳",
+      "description": "making coffee drinks, taking orders, and keeping the cafe running @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:53:50"
+  }
+}

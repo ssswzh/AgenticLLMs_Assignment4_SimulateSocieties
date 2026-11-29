@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated orders to stock the pastry case, clean the counter, and keep the espresso machine hot @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The pastry case—stocked. Counter wiped down. Espresso machine hot. I don’t want to hear about it; I want it done. Keep the front moving and stay on the line."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get the pastry case stocked, wipe the counter, and keep the machine hot. I’ll stay on the front and call out if the line starts building."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and don’t stop to tell me about it again. I’ll check the front in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and get it done. I’ll be checking the front in a minute—pastry case full, counter clean, machine hot. Don’t make me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And don’t come back to me with excuses. I want results: pastry case full, counter spotless, machine hot. Then report once when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get it done and report once."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working at Hobbs Cafe as a barista, preparing drinks, and handling the morning rush (setting out cups and lids) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated orders to stock the pastry case, clean the counter, and keep the espresso machine hot @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The pastry case—stocked. Counter wiped down. Espresso machine hot. I don’t want to hear about it; I want it done. Keep the front moving and stay on the line."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get the pastry case stocked, wipe the counter, and keep the machine hot. I’ll stay on the front and call out if the line starts building."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and don’t stop to tell me about it again. I’ll check the front in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and get it done. I’ll be checking the front in a minute—pastry case full, counter clean, machine hot. Don’t make me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "And don’t come back to me with excuses. I want results: pastry case full, counter spotless, machine hot. Then report once when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get it done and report once."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:22:00"
+  }
+}

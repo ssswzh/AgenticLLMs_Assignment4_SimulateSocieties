@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing terse instructions while Maeve stocks the pastry case, wipes the counter, and keeps the espresso machine hot @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The espresso machine’s warming up, and I’m stocking the pastry case and wiping the front counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I’m checking the front in a minute, and I expect the pastry case stocked, the counter spotless, and the machine hot before eight. Don’t stop to tell me what you’re doing—just finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the pastry case and counter, then keep the machine hot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more talking—finish the pastry case, wipe that counter clean, and make sure the machine stays hot. I’ll be at the front in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m coming to check it now. Don’t let the front slip while I’m there."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep your head down and finish it. I’m checking the front now—if anything’s missing, you’ll hear about it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and keep working. I’m checking the front now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your mouth shut and work. I’m checking the front—pastry case, counter, machine. I want it all right."
+        ],
+        [
+          "Maeve Millay",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep at it and don’t make me ask again. I’m checking the pastry case and the counter now—make sure the machine stays hot."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️👩‍🍳",
+      "description": "working at Hobbs Cafe as a barista (making drinks and serving customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing terse instructions while Maeve stocks the pastry case, wipes the counter, and keeps the espresso machine hot @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The espresso machine’s warming up, and I’m stocking the pastry case and wiping the front counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I’m checking the front in a minute, and I expect the pastry case stocked, the counter spotless, and the machine hot before eight. Don’t stop to tell me what you’re doing—just finish it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the pastry case and counter, then keep the machine hot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more talking—finish the pastry case, wipe that counter clean, and make sure the machine stays hot. I’ll be at the front in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m coming to check it now. Don’t let the front slip while I’m there."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep your head down and finish it. I’m checking the front now—if anything’s missing, you’ll hear about it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and keep working. I’m checking the front now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your mouth shut and work. I’m checking the front—pastry case, counter, machine. I want it all right."
+        ],
+        [
+          "Maeve Millay",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep at it and don’t make me ask again. I’m checking the pastry case and the counter now—make sure the machine stays hot."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:13:40"
+  }
+}

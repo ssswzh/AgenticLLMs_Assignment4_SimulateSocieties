@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        14
+      ],
+      "pronunciato": "🛏️🚿",
+      "description": "waking up and completing his morning routine (washing up and using the bathroom) @ the Ville:Bernard Lowe's apartment:main room:bed",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        126,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "planning the cafe opening routine by starting drip coffee, warming the espresso machine, and checking supplies @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just finishing breakfast and heading out soon. Do you know if Bernard wants us to open the espresso machine first, or should I start on the drip coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning. I’m not sure Bernard’s said anything specific yet, but I’d start with the drip coffee and get the espresso machine warmed up after. That usually keeps things moving. If he changes it, we’ll adjust."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll start with the drip coffee and warm up the espresso machine after. Thanks, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll grab the cups and check the milk before we open. If Bernard comes by with anything different, we’ll just switch it up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll head over now and get started. See you at the cafe."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        129,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "planning the cafe opening routine by starting drip coffee, warming the espresso machine, and checking supplies @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just finishing breakfast and heading out soon. Do you know if Bernard wants us to open the espresso machine first, or should I start on the drip coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning. I’m not sure Bernard’s said anything specific yet, but I’d start with the drip coffee and get the espresso machine warmed up after. That usually keeps things moving. If he changes it, we’ll adjust."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll start with the drip coffee and warm up the espresso machine after. Thanks, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll grab the cups and check the milk before we open. If Bernard comes by with anything different, we’ll just switch it up."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll head over now and get started. See you at the cafe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:15:30"
+  }
+}

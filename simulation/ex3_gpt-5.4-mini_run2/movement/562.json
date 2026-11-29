@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly ordered to finish opening duties—running the drip coffee, warming the espresso machine, and cleaning the front before eight @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Counter first, then the drip coffee. Espresso machine needs to be hot, not half-awake. Wipe down the front, clean the counters, and stock the pastry case before we open at eight. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I want the drip running now, not in five minutes, and I want that espresso machine fully warmed before the first customer gets impatient. Don’t leave the front half-done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m starting the drip now, then I’ll warm the espresso machine and finish the front and pastry case before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. And don’t stand around waiting for permission—if the drip’s not running, start it. If the counters aren’t wiped, wipe them. I want this place ready before eight, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I’ll be watching the front, and if anything is out of place, fix it immediately. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard. I’ll keep moving and let you know once the drip is running and the front’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do that and stop talking about it. I don’t need a report until it’s done. Make sure the espresso is up to temperature and the pastry case is stocked before I reach the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get back to it and stay out of my way until it’s finished."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it properly. I don’t want to hear another word until the drip is running, the espresso is hot, and the front is spotless."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing it. I want the drip running, the espresso hot, and the front clean before I get to the counter. Don’t make me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "🚶‍♂️🍽️",
+      "description": "walking to Hobbs Cafe (crossing nearby streets) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly ordered to finish opening duties—running the drip coffee, warming the espresso machine, and cleaning the front before eight @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Counter first, then the drip coffee. Espresso machine needs to be hot, not half-awake. Wipe down the front, clean the counters, and stock the pastry case before we open at eight. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I want the drip running now, not in five minutes, and I want that espresso machine fully warmed before the first customer gets impatient. Don’t leave the front half-done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m starting the drip now, then I’ll warm the espresso machine and finish the front and pastry case before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. And don’t stand around waiting for permission—if the drip’s not running, start it. If the counters aren’t wiped, wipe them. I want this place ready before eight, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I’ll be watching the front, and if anything is out of place, fix it immediately. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard. I’ll keep moving and let you know once the drip is running and the front’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do that and stop talking about it. I don’t need a report until it’s done. Make sure the espresso is up to temperature and the pastry case is stocked before I reach the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get back to it and stay out of my way until it’s finished."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it properly. I don’t want to hear another word until the drip is running, the espresso is hot, and the front is spotless."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m back to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing it. I want the drip running, the espresso hot, and the front clean before I get to the counter. Don’t make me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:32:40"
+  }
+}

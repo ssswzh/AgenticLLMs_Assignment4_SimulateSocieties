@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly directing maeve to urgently prepare the bar in a strict order—hot espresso machine first, then restocked cups, then a spotless pastry case—while demanding immediate progress updates @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. I need the bar ready now. Check the espresso machine, restock the cups, and make sure the pastry case is clean before we open. No delays, no improvising—just do it correctly."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the espresso machine, restock the cups, and clean the pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And do it in that order. Espresso machine first, then cups, then the pastry case. I want the counter spotless before eight. If anything is missing, fix it immediately and tell me when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I want that machine hot, the cups stocked, and the pastry case spotless before I reach the counter. Don’t stop to explain anything—just finish it and tell me when each task is done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get the machine hot, stock the cups, and clean the pastry case, then report back when each is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the espresso machine hot first—now. Once that’s finished, move to the cups, then the pastry case. If you hit a problem, fix it immediately and don’t waste my time with excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m starting the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there—keep moving. When the machine is hot, tell me, then get to the cups. I want this done before eight."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll tell you as soon as the machine is hot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me ask twice. When it’s hot, you tell me immediately, then move straight to the cups. I want the counter ready before the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll let you know the moment it’s hot and move straight to the cups after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear another word until that machine is hot. After that, cups, then the pastry case. Keep the counter clean while you work, and report to me the moment each task is finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it. I want that machine hot, then cups, then the pastry case. No wandering off, no chatter. Report to me the second the machine is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll report as soon as it’s hot."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧾",
+      "description": "working at Hobbs Cafe, making coffee and serving customers (taking customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly directing maeve to urgently prepare the bar in a strict order—hot espresso machine first, then restocked cups, then a spotless pastry case—while demanding immediate progress updates @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. I need the bar ready now. Check the espresso machine, restock the cups, and make sure the pastry case is clean before we open. No delays, no improvising—just do it correctly."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the espresso machine, restock the cups, and clean the pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And do it in that order. Espresso machine first, then cups, then the pastry case. I want the counter spotless before eight. If anything is missing, fix it immediately and tell me when it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move. I want that machine hot, the cups stocked, and the pastry case spotless before I reach the counter. Don’t stop to explain anything—just finish it and tell me when each task is done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get the machine hot, stock the cups, and clean the pastry case, then report back when each is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the espresso machine hot first—now. Once that’s finished, move to the cups, then the pastry case. If you hit a problem, fix it immediately and don’t waste my time with excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m starting the espresso machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there—keep moving. When the machine is hot, tell me, then get to the cups. I want this done before eight."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll tell you as soon as the machine is hot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t make me ask twice. When it’s hot, you tell me immediately, then move straight to the cups. I want the counter ready before the first customer walks in."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll let you know the moment it’s hot and move straight to the cups after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want to hear another word until that machine is hot. After that, cups, then the pastry case. Keep the counter clean while you work, and report to me the moment each task is finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it. I want that machine hot, then cups, then the pastry case. No wandering off, no chatter. Report to me the second the machine is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll report as soon as it’s hot."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:46:10"
+  }
+}

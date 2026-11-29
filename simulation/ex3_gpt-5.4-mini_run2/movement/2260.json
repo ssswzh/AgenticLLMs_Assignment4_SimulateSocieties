@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent instructions to restock cups and lids first, then check the pastry case and espresso machine, with immediate reporting on any low stock @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, the espresso machine’s up, and I’m finishing the counter now. I’ll restock the cups next and then check the pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it in that order, and do it now. Cups first, lids with them, then pastry case. Check the espresso machine again before the rush gets worse, and report any low stock immediately. I want no delays and no improvising."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. Cups and lids first, then pastry case. I’ll recheck the espresso machine and let you know if anything’s low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the cups and lids stocked before you touch the pastry case, and I want the espresso machine checked again after that. If anything is low, tell me immediately—don’t wait until it becomes a problem."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. Cups and lids first. I want that done before you so much as look at the pastry case. And when you check the espresso machine again, do it properly—if anything is off, tell me at once."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. Cups and lids first, pastry case after. If the espresso machine needs anything, I want to know before the rush gets any worse."
+        ],
+        [
+          "Maeve Millay",
+          "On it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it and report back when the cups and lids are stocked. I want the pastry case checked only after that, and I want the espresso machine rechecked before the rush peaks. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on cups and lids now, then the pastry case, then I’ll recheck the espresso machine and report back if anything’s low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do exactly that and don’t stop to ask for approval. Report back immediately when the cups and lids are stocked. If anything is low, off, or missing, I want it said plainly and at once."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll report back as soon as the cups and lids are stocked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I expect the report back the moment it’s done, and I want it precise—what was stocked, what was low, and whether the espresso machine needs attention. Don’t make me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll report back precisely as soon as the cups and lids are stocked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want that report the moment the cups and lids are stocked—what was done, what’s still low, and whether the espresso machine needs attention. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧼",
+      "description": "working at Hobbs Cafe, preparing drinks and cleaning the counter (wiping down the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing repeated urgent instructions to restock cups and lids first, then check the pastry case and espresso machine, with immediate reporting on any low stock @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The coffee’s on, the espresso machine’s up, and I’m finishing the counter now. I’ll restock the cups next and then check the pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it in that order, and do it now. Cups first, lids with them, then pastry case. Check the espresso machine again before the rush gets worse, and report any low stock immediately. I want no delays and no improvising."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. Cups and lids first, then pastry case. I’ll recheck the espresso machine and let you know if anything’s low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the cups and lids stocked before you touch the pastry case, and I want the espresso machine checked again after that. If anything is low, tell me immediately—don’t wait until it becomes a problem."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. Cups and lids first. I want that done before you so much as look at the pastry case. And when you check the espresso machine again, do it properly—if anything is off, tell me at once."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it. Cups and lids first, pastry case after. If the espresso machine needs anything, I want to know before the rush gets any worse."
+        ],
+        [
+          "Maeve Millay",
+          "On it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it and report back when the cups and lids are stocked. I want the pastry case checked only after that, and I want the espresso machine rechecked before the rush peaks. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on cups and lids now, then the pastry case, then I’ll recheck the espresso machine and report back if anything’s low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do exactly that and don’t stop to ask for approval. Report back immediately when the cups and lids are stocked. If anything is low, off, or missing, I want it said plainly and at once."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll report back as soon as the cups and lids are stocked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I expect the report back the moment it’s done, and I want it precise—what was stocked, what was low, and whether the espresso machine needs attention. Don’t make me ask twice."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll report back precisely as soon as the cups and lids are stocked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want that report the moment the cups and lids are stocked—what was done, what’s still low, and whether the espresso machine needs attention. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:15:40"
+  }
+}

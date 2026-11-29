@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👨‍🍳",
+      "description": "continuing to manage cafe operations and handling customer issues (monitoring barista workflow) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by stocking supplies, taking orders, and checking equipment before the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’ve got the drip station and cups stocked. If you want, I can take the next orders while you finish the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. That would help, thanks. I’m almost done with the counter, then I can start on the espresso machine."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll take the next orders and keep an eye on the line. Let me know if the espresso machine needs anything before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll check it once I finish here. If anything comes up, I’ll let you know."
+        ],
+        [
+          "Maeve Millay",
+          "Alright. I’m going to keep the line moving and check the pastry case once this batch is done. If Bernard comes through early, we should already be set."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep moving on the machine and stay on the counter once I’m done here. If Bernard does come through, we should be ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m going to finish the pastry case and then check the espresso setup one more time. If anything’s off, I’ll fix it before the rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by stocking supplies, taking orders, and checking equipment before the rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’ve got the drip station and cups stocked. If you want, I can take the next orders while you finish the counter."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. That would help, thanks. I’m almost done with the counter, then I can start on the espresso machine."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll take the next orders and keep an eye on the line. Let me know if the espresso machine needs anything before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll check it once I finish here. If anything comes up, I’ll let you know."
+        ],
+        [
+          "Maeve Millay",
+          "Alright. I’m going to keep the line moving and check the pastry case once this batch is done. If Bernard comes through early, we should already be set."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll keep moving on the machine and stay on the counter once I’m done here. If Bernard does come through, we should be ready."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m going to finish the pastry case and then check the espresso setup one more time. If anything’s off, I’ll fix it before the rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:49:50"
+  }
+}

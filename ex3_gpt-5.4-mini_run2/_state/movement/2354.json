@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "continuing to manage cafe operations and handle customers, supervising the baristas closely (checking the front counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up café closing tasks and checking stock @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’m at the counter area—can you take the pastry case and restock cups and lids? I’ll check the espresso machine and wipe down the tables."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll take the pastry case and restock the cups and lids now. Let me know if you need anything else once I’m done."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll check the espresso machine and tables, then I’ll come back with a quick update on anything that needs attention."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll get the pastry case and cups and lids finished, then I’ll keep an eye out for your update."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m checking the espresso machine now, then I’ll sweep the tables and come back with anything low or out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I’ll finish the pastry case and the cups and lids now, then I’ll check back in with you once it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m almost done here—espresso machine looks fine so far, and I’ll sweep the tables next. If you see any low stock or anything out of place, tell me right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll let you know right away if I see anything low or out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. That covers it for now—I’m going to finish sweeping and then get back to the counter."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up café closing tasks and checking stock @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’m at the counter area—can you take the pastry case and restock cups and lids? I’ll check the espresso machine and wipe down the tables."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course. I’ll take the pastry case and restock the cups and lids now. Let me know if you need anything else once I’m done."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll check the espresso machine and tables, then I’ll come back with a quick update on anything that needs attention."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I’ll get the pastry case and cups and lids finished, then I’ll keep an eye out for your update."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’m checking the espresso machine now, then I’ll sweep the tables and come back with anything low or out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I’ll finish the pastry case and the cups and lids now, then I’ll check back in with you once it’s done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m almost done here—espresso machine looks fine so far, and I’ll sweep the tables next. If you see any low stock or anything out of place, tell me right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll let you know right away if I see anything low or out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. That covers it for now—I’m going to finish sweeping and then get back to the counter."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:31:20"
+  }
+}

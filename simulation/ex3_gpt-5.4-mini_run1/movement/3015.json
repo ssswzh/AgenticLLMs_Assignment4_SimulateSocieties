@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving Dolores a stern, repetitive work order to finish the pastry case, wipe down the front, and ready the espresso station @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started on the counter and the espresso station. What would you like me to do next?"
+        ],
+        [
+          "Bernard Lowe",
+          "I already told you the order. Finish the pastry case first, then wipe down the front, and only then get back to the espresso machine. Don’t stand there asking—just do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the pastry case, wipe down the front, and then get back to the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I want the pastry case done now, the front spotless, and the espresso station ready before the first customer walks in. Don’t make me ask again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it. I’ll be checking the pastry case, the front, and the espresso station myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it properly. I don’t want excuses, and I don’t want to see you wandering off until the pastry case, the front, and the espresso station are all ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep working."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing, not by telling me you’re working. I want that pastry case stocked, the front clean, and the espresso station ready. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and stop announcing it. I want the pastry case finished first, then the front wiped down, then the espresso station ready. I’ll check it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting it and finish the pastry case. When that’s done, wipe the front and get back to the espresso machine. I’ll be checking in a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the pastry case and then wipe the front."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more talking until the pastry case is finished and the front is wiped down. I’ll check both myself."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving Dolores a stern, repetitive work order to finish the pastry case, wipe down the front, and ready the espresso station @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started on the counter and the espresso station. What would you like me to do next?"
+        ],
+        [
+          "Bernard Lowe",
+          "I already told you the order. Finish the pastry case first, then wipe down the front, and only then get back to the espresso machine. Don’t stand there asking—just do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the pastry case, wipe down the front, and then get back to the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I want the pastry case done now, the front spotless, and the espresso station ready before the first customer walks in. Don’t make me ask again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and finish it. I’ll be checking the pastry case, the front, and the espresso station myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it properly. I don’t want excuses, and I don’t want to see you wandering off until the pastry case, the front, and the espresso station are all ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep working."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it by finishing, not by telling me you’re working. I want that pastry case stocked, the front clean, and the espresso station ready. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and stop announcing it. I want the pastry case finished first, then the front wiped down, then the espresso station ready. I’ll check it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the pastry case now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting it and finish the pastry case. When that’s done, wipe the front and get back to the espresso machine. I’ll be checking in a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the pastry case and then wipe the front."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more talking until the pastry case is finished and the front is wiped down. I’ll check both myself."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "making coffee drinks, restocking cups and beans, keeping interactions task-oriented (checking the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:21:30"
+  }
+}

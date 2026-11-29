@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕📦",
+      "description": "continuing to manage cafe operations and handling customer issues (inspecting inventory levels) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "restocking cups and preparing the pastry case before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the front area wiped down—do you want me to restock cups or start on the pastry case?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Restock the cups first, please. Then we can do the pastry case before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll restock the cups now, then move straight to the pastry case."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll heat up the espresso machine and wipe the counter while you do that."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll get the cups stocked now, then I’ll move to the pastry case and straighten it out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the machine and counter, then we can check the pastry case together before the rush starts."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll finish the cups and pastry case now, then we can do one quick check before the rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "restocking cups and preparing the pastry case before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’ve got the front area wiped down—do you want me to restock cups or start on the pastry case?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Restock the cups first, please. Then we can do the pastry case before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll restock the cups now, then move straight to the pastry case."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll heat up the espresso machine and wipe the counter while you do that."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll get the cups stocked now, then I’ll move to the pastry case and straighten it out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the machine and counter, then we can check the pastry case together before the rush starts."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll finish the cups and pastry case now, then we can do one quick check before the rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:56:30"
+  }
+}

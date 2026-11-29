@@ -1,0 +1,148 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to start the drip coffee, warm the espresso machine, and finish the counter and pastry case before eight @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here. I’ll start the drip coffee now, then warm the espresso machine and finish the counter and pastry case before opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it in that order and do not stop to explain it to me. I want the drip coffee running now, the machine hot, and the counter and pastry case finished before eight. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I want the drip coffee started first, the espresso machine warming immediately after, and the front counter and pastry case finished before I reach the counter. No delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking—get the coffee on and finish the rest before eight. I’ll be checking the counter when I come in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and work. I expect the drip coffee running, the espresso machine hot, and the counter and pastry case finished before eight. Don’t make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m getting to it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another word until the coffee is on and the counter is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to work and don’t waste another second."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t come back to me until the coffee is running, the machine is hot, and the counter and pastry case are finished."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly ordering Dolores to start the drip coffee, warm the espresso machine, and finish the counter and pastry case before eight @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here. I’ll start the drip coffee now, then warm the espresso machine and finish the counter and pastry case before opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it in that order and do not stop to explain it to me. I want the drip coffee running now, the machine hot, and the counter and pastry case finished before eight. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I want the drip coffee started first, the espresso machine warming immediately after, and the front counter and pastry case finished before I reach the counter. No delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there talking—get the coffee on and finish the rest before eight. I’ll be checking the counter when I come in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and work. I expect the drip coffee running, the espresso machine hot, and the counter and pastry case finished before eight. Don’t make me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m getting to it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I don’t want another word until the coffee is on and the counter is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to work and don’t waste another second."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and don’t come back to me until the coffee is running, the machine is hot, and the counter and pastry case are finished."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️📝",
+      "description": "making coffee drinks, taking orders, and keeping the cafe running @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:32:00"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️⏱️",
+      "description": "continuing to manage cafe operations and handling customer issues (resolving service delays) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Dolores to finish cleaning the station, file the register tape, and clock out before he inspects it @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I’m finishing the afternoon cleanup now. The register is balanced, and I’m wiping down the counter before I clock out."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it properly and don’t stand there announcing it to me. Make sure the counter is spotless, the register tape is filed, and the floor is clear. When you’re done, clock out. I’ll check the station myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish the counter, file the tape, clear the floor, and then clock out."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need another report from you—just get it done and clock out when the station is ready. I’ll be checking it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get back to work and finish it. I’ll inspect the station when you’re done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "finishing afternoon shifts, tidying the cafe, working with Bernard Lowe's direction (restocking cups and supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:51:10"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        27
+      ],
+      "pronunciato": "💬",
+      "description": "directing morning café prep by ordering drip coffee, espresso setup, cleaning, and stocking before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m heading in now—do you want me to start the drip coffee first, then warm up the espresso machine and check the cups and milk?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Start the drip coffee first, then get the espresso machine up to temperature. Check the cups and milk after that. And do it quickly—we open in an hour."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll start the drip coffee now, then warm the espresso machine and check the cups and milk right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t stand around waiting for instructions—just get it done. I’ll be at the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "And make sure the front is clean before we open. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll clean the front before opening."
+        ],
+        [
+          "Bernard Lowe",
+          "And make sure the counters are wiped down and the pastry case is stocked before we open. I don’t want to see anything out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll wipe down the counters, stock the pastry case, and keep the front clean before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I want the drip coffee running, the machine hot, and the front spotless before the doors open. Don’t make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard. I’ll get the drip coffee started and move through the rest right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’ll be at the counter when I’m done checking the register."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I want the drip coffee running and the front ready before eight. If anything’s missing, fix it now—don’t come looking for me unless it’s necessary."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        115,
+        45
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (leaving the dorm room) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "directing morning café prep by ordering drip coffee, espresso setup, cleaning, and stocking before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m heading in now—do you want me to start the drip coffee first, then warm up the espresso machine and check the cups and milk?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Start the drip coffee first, then get the espresso machine up to temperature. Check the cups and milk after that. And do it quickly—we open in an hour."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll start the drip coffee now, then warm the espresso machine and check the cups and milk right after."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t stand around waiting for instructions—just get it done. I’ll be at the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "And make sure the front is clean before we open. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll clean the front before opening."
+        ],
+        [
+          "Bernard Lowe",
+          "And make sure the counters are wiped down and the pastry case is stocked before we open. I don’t want to see anything out of place."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll wipe down the counters, stock the pastry case, and keep the front clean before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I want the drip coffee running, the machine hot, and the front spotless before the doors open. Don’t make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard. I’ll get the drip coffee started and move through the rest right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’ll be at the counter when I’m done checking the register."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I want the drip coffee running and the front ready before eight. If anything’s missing, fix it now—don’t come looking for me unless it’s necessary."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:04:10"
+  }
+}

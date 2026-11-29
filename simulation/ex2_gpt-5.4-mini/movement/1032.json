@@ -2,30 +2,72 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        80,
+        73,
         19
       ],
-      "pronunciato": "☕",
-      "description": "managing operations, monitoring baristas, serving customers at the counter (checking coffee bean freshness) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "pronunciato": "☕🥐",
+      "description": "opening Hobbs Cafe and preparing for service (restocking pastries and supplies) @ the Ville:Hobbs Cafe:cafe:refrigerator",
       "chat": null
     },
     "Dolores Abernathy": {
       "movement": [
-        79,
-        19
-      ],
-      "pronunciato": "☕",
-      "description": "serving customers at the counter (setting up the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
-      "chat": null
-    },
-    "Maeve Millay": {
-      "movement": [
         78,
         19
       ],
-      "pronunciato": "☕",
-      "description": "serving customers at the counter (inspecting the coffee inventory) @ the Ville:Hobbs Cafe:cafe:refrigerator",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "dividing up café closing tasks and coordinating when the station will be ready @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m on the counters and espresso machine. I’ll finish my side and let you know when it’s ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ll handle the cups, lids, and napkins, and check the lights and the rest of the station. Let me know when you’re done with the counters and machine."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep it straightforward. I’m wiping down the counters and finishing the espresso machine now—once that’s done, I’ll let you know."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll finish my side and keep it ready. Just let me know when the counters and machine are done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish this side now, then I’ll report back once the station’s ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up café closing tasks and coordinating when the station will be ready @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m on the counters and espresso machine. I’ll finish my side and let you know when it’s ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning. I’ll handle the cups, lids, and napkins, and check the lights and the rest of the station. Let me know when you’re done with the counters and machine."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep it straightforward. I’m wiping down the counters and finishing the espresso machine now—once that’s done, I’ll let you know."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright. I’ll finish my side and keep it ready. Just let me know when the counters and machine are done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish this side now, then I’ll report back once the station’s ready."
+        ]
+      ]
     }
   },
   "meta": {

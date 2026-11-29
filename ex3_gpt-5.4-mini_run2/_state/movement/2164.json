@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to quickly finish drinks service, wipe the counter, check the espresso station, and report any low stock or equipment issues immediately @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You’re on drinks and counter cleanup. Keep the sequence straight: finish the order, wipe the counter, then check the espresso station. No improvising, no delays. If anything is low, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the order, wipe the counter, and check the espresso station. I’ll let you know right away if anything is low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. Start with the order, and when that’s finished, wipe the counter and report back before you touch the espresso station."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting the order now, then I’ll wipe the counter and report back before I touch the espresso station."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain yourself—just do it correctly. Report back the moment the counter is wiped, and if the espresso pressure is off or stock is low, I want to know immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it exactly that way and report back as soon as the counter is wiped."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the counter wiped and the espresso station checked now. If anything is off, you report it before you move on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there waiting for praise—finish the counter, check the espresso pressure, and come back with a report. If the station isn’t ready, you’ll fix it before the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the counter, check the espresso pressure, and report back right away if anything is off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I expect the counter done, the espresso station checked, and a report back immediately if anything is off. Don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I want the counter wiped first, the espresso station checked next, and a report back the moment you’re done. Don’t come back with excuses—come back with results."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want that counter wiped and the espresso station checked now. Report back the moment you’re finished, and if anything is low or off, you tell me before you move another step."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the counter now, and I’ll report back as soon as it’s wiped."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to quickly finish drinks service, wipe the counter, check the espresso station, and report any low stock or equipment issues immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You’re on drinks and counter cleanup. Keep the sequence straight: finish the order, wipe the counter, then check the espresso station. No improvising, no delays. If anything is low, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the order, wipe the counter, and check the espresso station. I’ll let you know right away if anything is low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. Start with the order, and when that’s finished, wipe the counter and report back before you touch the espresso station."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting the order now, then I’ll wipe the counter and report back before I touch the espresso station."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain yourself—just do it correctly. Report back the moment the counter is wiped, and if the espresso pressure is off or stock is low, I want to know immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll do it exactly that way and report back as soon as the counter is wiped."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want the counter wiped and the espresso station checked now. If anything is off, you report it before you move on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there waiting for praise—finish the counter, check the espresso pressure, and come back with a report. If the station isn’t ready, you’ll fix it before the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the counter, check the espresso pressure, and report back right away if anything is off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move. I expect the counter done, the espresso station checked, and a report back immediately if anything is off. Don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I want the counter wiped first, the espresso station checked next, and a report back the moment you’re done. Don’t come back with excuses—come back with results."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want that counter wiped and the espresso station checked now. Report back the moment you’re finished, and if anything is low or off, you tell me before you move another step."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the counter now, and I’ll report back as soon as it’s wiped."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🏃",
+      "description": "continuing the lunch rush, making drinks, and keeping interactions task-oriented (making espresso drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:59:40"
+  }
+}

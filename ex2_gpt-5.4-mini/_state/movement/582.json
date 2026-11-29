@@ -2,29 +2,159 @@
   "persona": {
     "Bernard Lowe": {
       "movement": [
-        79,
-        19
+        75,
+        21
       ],
-      "pronunciato": "🍳",
-      "description": "opening Hobbs Cafe, managing operations, monitoring baristas (adjusting the lighting) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "being repeatedly instructed to thoroughly clean the counters and espresso machine before opening and report back only when finished @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. I want the counters wiped down and the espresso machine cleaned thoroughly before we open. No shortcuts. When you’re finished, report back to me immediately. Do you understand?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll clean the counters and the espresso machine thoroughly and report back when everything is finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. I want those counters spotless and the espresso machine wiped down completely before the first customer walks in. Don’t stop to chat—come straight back to me when it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I expect it done properly, not rushed. No excuses—clean every surface, wipe the machine down completely, and then come straight back to me and confirm it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll clean every surface and the espresso machine thoroughly, then I’ll come straight back and confirm when it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. And don’t come back until it’s finished and you’ve checked every inch of the machine. I’ll be watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll make sure every surface is cleaned thoroughly and I won’t come back until I’ve checked the machine and finished everything."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I want that counter and machine finished before the doors open, and I want your report the moment you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the counter and the espresso machine, check every surface, and report back as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I want that counter and machine finished before the doors open, and I want your report the moment you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I expect you back only when it’s finished. Don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m on it."
+        ]
+      ]
     },
     "Dolores Abernathy": {
       "movement": [
-        109,
-        31
+        75,
+        21
       ],
-      "pronunciato": "🚶‍♂️",
-      "description": "walking to Hobbs Cafe (confirming the route to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
-      "chat": null
+      "pronunciato": "💬",
+      "description": "being repeatedly instructed to thoroughly clean the counters and espresso machine before opening and report back only when finished @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. I want the counters wiped down and the espresso machine cleaned thoroughly before we open. No shortcuts. When you’re finished, report back to me immediately. Do you understand?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll clean the counters and the espresso machine thoroughly and report back when everything is finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. I want those counters spotless and the espresso machine wiped down completely before the first customer walks in. Don’t stop to chat—come straight back to me when it’s done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I expect it done properly, not rushed. No excuses—clean every surface, wipe the machine down completely, and then come straight back to me and confirm it’s finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’ll clean every surface and the espresso machine thoroughly, then I’ll come straight back and confirm when it’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. And don’t come back until it’s finished and you’ve checked every inch of the machine. I’ll be watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll make sure every surface is cleaned thoroughly and I won’t come back until I’ve checked the machine and finished everything."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I want that counter and machine finished before the doors open, and I want your report the moment you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the counter and the espresso machine, check every surface, and report back as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I want that counter and machine finished before the doors open, and I want your report the moment you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting it done now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I expect you back only when it’s finished. Don’t make me ask twice."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m on it."
+        ]
+      ]
     },
     "Maeve Millay": {
       "movement": [
-        122,
-        46
+        79,
+        19
       ],
-      "pronunciato": "🚶‍♂️",
-      "description": "walking to Hobbs Cafe (reviewing the route) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe, arriving for the start of the shift (continuing along the route to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
       "chat": null
     }
   },

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict pre-rush cleaning and stocking instructions to maeve and demanding immediate reporting of any problems @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, if you’re on the floor, keep moving. I want the counters wiped, the milk and syrups stocked, and the espresso station checked before the rush starts. Don’t wait to be told twice."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it in that order: counters first, milk and syrups next, then the espresso station. If anything is low, tell me immediately—don’t let me find it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll do the counters, then the milk and syrups, then the espresso station, and I’ll let you know right away if anything’s low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want those tasks finished before the doors open, and if you hit a problem, bring it to me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I don’t want excuses, and I don’t want to hear about it unless something is wrong. Finish the list and keep the floor clear."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Maeve Millay",
+          "On it."
+        ],
+        [
+          "Bernard Lowe",
+          "And Maeve—if the espresso machine isn’t ready, I want to know before I have to ask. No surprises."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the espresso machine first and let you know if there’s any issue."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. Check the machine, clear the counter and pastry case, stock the cups and lids, and if anything is low or off, report it immediately. I want the floor ready before the rush, not after it starts."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on the machine, then the counter and pastry case, then cups and lids. I’ll report back if anything’s low or off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it that way. I don’t want to hear from you again unless something is wrong or you’re finished. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📣",
+      "description": "working at Hobbs Cafe, keeping up with the morning rush (calling out completed orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict pre-rush cleaning and stocking instructions to maeve and demanding immediate reporting of any problems @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, if you’re on the floor, keep moving. I want the counters wiped, the milk and syrups stocked, and the espresso station checked before the rush starts. Don’t wait to be told twice."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it in that order: counters first, milk and syrups next, then the espresso station. If anything is low, tell me immediately—don’t let me find it myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll do the counters, then the milk and syrups, then the espresso station, and I’ll let you know right away if anything’s low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I want those tasks finished before the doors open, and if you hit a problem, bring it to me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I don’t want excuses, and I don’t want to hear about it unless something is wrong. Finish the list and keep the floor clear."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move."
+        ],
+        [
+          "Maeve Millay",
+          "On it."
+        ],
+        [
+          "Bernard Lowe",
+          "And Maeve—if the espresso machine isn’t ready, I want to know before I have to ask. No surprises."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the espresso machine first and let you know if there’s any issue."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. Check the machine, clear the counter and pastry case, stock the cups and lids, and if anything is low or off, report it immediately. I want the floor ready before the rush, not after it starts."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on the machine, then the counter and pastry case, then cups and lids. I’ll report back if anything’s low or off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep it that way. I don’t want to hear from you again unless something is wrong or you’re finished. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:03:10"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing Dolores to prioritize the espresso machine, then stock the pastry case and clear the counter, with repeated insistence on focus, speed, and immediate reporting of any problems @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started the front orders and I’m keeping the counter clear. What would you like me to handle first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Handle the espresso machine first. I want it on, warmed up, and pulling properly now. Then stock the pastry case and make sure the counter is spotless. Don’t start wandering between tasks—finish one and move to the next. And keep the orders moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get the espresso machine warmed and pulling first, then I’ll stock the pastry case and clear the counter. I’ll keep the orders moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and do it in that order. I don’t want to see you drifting back to the register until the machine is ready and the case is stocked. If anything is low, tell me immediately—don’t wait until it becomes a problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’m on the espresso machine now, and I’ll let you know right away if anything is low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your focus there. I don’t want excuses, and I don’t want to hear about the register unless there’s a real problem. If the machine sputters, if the pressure is off, if you’re short on anything for the case, you tell me immediately. Otherwise, keep moving and don’t slow down."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll stay on the machine and keep my attention there until it’s pulling properly. If anything is off, or if I’m short on cups or pastry stock, I’ll tell you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want that machine up to temperature and the first pull checked before you do anything else. If the pressure is wrong, fix it. If the case is empty, fill it. And when you’re finished, come tell me—not before."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done now and come tell you when the machine is up to temperature and the first pull is checked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I want the first pull checked and the machine stable before the rush gets any worse. If the pressure drops or the shot is off, correct it immediately and don’t waste time second-guessing yourself. When you’ve got that handled, move straight to the pastry case and make it presentable. Then come back and report to me—briefly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the first pull, correct the pressure if it’s off, then move straight to the pastry case and make it presentable. I’ll come back and report briefly when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t make me ask twice. Check the machine, stock the case, and keep the counter clear while you do it. If you run into a problem, bring it to me immediately—briefly, with the facts. Otherwise, keep your head down and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep my head down and work. I’m checking the machine now, and if anything is off I’ll bring you the facts immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and do it. I want the machine stable and the case filled before you come back to me. If the pressure slips, fix it. If the pastry stock is short, tell me exactly how short. No guessing, no wandering, no delay. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep at it. I don’t need a running commentary—I need the machine ready, the case stocked, and the counter clear. If something is wrong, fix it. If something is missing, tell me exactly what and how much. Otherwise, stay focused and don’t slow down."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing Dolores to prioritize the espresso machine, then stock the pastry case and clear the counter, with repeated insistence on focus, speed, and immediate reporting of any problems @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started the front orders and I’m keeping the counter clear. What would you like me to handle first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Handle the espresso machine first. I want it on, warmed up, and pulling properly now. Then stock the pastry case and make sure the counter is spotless. Don’t start wandering between tasks—finish one and move to the next. And keep the orders moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get the espresso machine warmed and pulling first, then I’ll stock the pastry case and clear the counter. I’ll keep the orders moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and do it in that order. I don’t want to see you drifting back to the register until the machine is ready and the case is stocked. If anything is low, tell me immediately—don’t wait until it becomes a problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’m on the espresso machine now, and I’ll let you know right away if anything is low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your focus there. I don’t want excuses, and I don’t want to hear about the register unless there’s a real problem. If the machine sputters, if the pressure is off, if you’re short on anything for the case, you tell me immediately. Otherwise, keep moving and don’t slow down."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll stay on the machine and keep my attention there until it’s pulling properly. If anything is off, or if I’m short on cups or pastry stock, I’ll tell you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I want that machine up to temperature and the first pull checked before you do anything else. If the pressure is wrong, fix it. If the case is empty, fill it. And when you’re finished, come tell me—not before."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get it done now and come tell you when the machine is up to temperature and the first pull is checked."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I want the first pull checked and the machine stable before the rush gets any worse. If the pressure drops or the shot is off, correct it immediately and don’t waste time second-guessing yourself. When you’ve got that handled, move straight to the pastry case and make it presentable. Then come back and report to me—briefly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the first pull, correct the pressure if it’s off, then move straight to the pastry case and make it presentable. I’ll come back and report briefly when it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t make me ask twice. Check the machine, stock the case, and keep the counter clear while you do it. If you run into a problem, bring it to me immediately—briefly, with the facts. Otherwise, keep your head down and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep my head down and work. I’m checking the machine now, and if anything is off I’ll bring you the facts immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and do it. I want the machine stable and the case filled before you come back to me. If the pressure slips, fix it. If the pastry stock is short, tell me exactly how short. No guessing, no wandering, no delay. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep at it. I don’t need a running commentary—I need the machine ready, the case stocked, and the counter clear. If something is wrong, fix it. If something is missing, tell me exactly what and how much. Otherwise, stay focused and don’t slow down."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "helping with cafe service, restocking supplies, and working alongside Dolores (checking the cafe floor) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:18:50"
+  }
+}

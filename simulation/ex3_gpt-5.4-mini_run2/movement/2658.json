@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👥",
+      "description": "continuing to manage cafe operations and handle customers, supervising the baristas closely (handling customer concerns) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening duties at the café, with one person handling the espresso machine checks and the other finishing drinks, pastry case, and counter restocking @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the cups restocked and the counter wiped down. Do you want me to check the pastry case next, or should I start on the espresso machine?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Start on the espresso machine first. If it’s up and running, I can handle the pastry case after that. I’ll finish the drinks and then check the counter again before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll get on the espresso machine now, then. If Bernard wants anything else checked, I can do that after I finish."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep me posted if it needs anything else. I’m going to finish the drinks and then check the pastry case."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’m on the espresso machine now, and I’ll let you know right away if anything’s off."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll finish the drinks and check the pastry case now. If the machine sputters, let me know immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll keep an eye on it and tell you right away if anything sounds off. I’m starting the machine now."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once it’s warmed up, check the pressure and the steam wand too. I’ll finish the drinks and move to the pastry case after that."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll check the pressure and steam wand once it’s warmed up, and I’ll tell you right away if anything’s off."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once that’s done, check the cup lids and pastry case again, then let me know if anything needs restocking. I’m going to finish these drinks and keep the counter clear."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ll check the lids and the pastry case again once the machine is warmed up, and I’ll let you know right away if anything needs restocking."
+        ],
+        [
+          "Maeve Millay",
+          "Good. If the pressure stays steady, I’ll move on to the pastry case and the counter. Let me know immediately if the machine needs anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’m watching the pressure now, and I’ll let you know immediately if it changes or if the steam wand acts up."
+        ],
+        [
+          "Maeve Millay",
+          "Good. If it holds steady, I’ll move to the pastry case and then do one last pass on the counter. Let me know the second anything changes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m keeping an eye on it now, and I’ll tell you the second anything changes. Once the machine’s steady, I’ll do the lids and pastry case again."
+        ],
+        [
+          "Maeve Millay",
+          "Good. If it stays steady, finish the lids and pastry case, then give me a count on anything low. I’m going to do the counter pass and then we should be set for opening."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening duties at the café, with one person handling the espresso machine checks and the other finishing drinks, pastry case, and counter restocking @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve got the cups restocked and the counter wiped down. Do you want me to check the pastry case next, or should I start on the espresso machine?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Start on the espresso machine first. If it’s up and running, I can handle the pastry case after that. I’ll finish the drinks and then check the counter again before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll get on the espresso machine now, then. If Bernard wants anything else checked, I can do that after I finish."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep me posted if it needs anything else. I’m going to finish the drinks and then check the pastry case."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’m on the espresso machine now, and I’ll let you know right away if anything’s off."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll finish the drinks and check the pastry case now. If the machine sputters, let me know immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll keep an eye on it and tell you right away if anything sounds off. I’m starting the machine now."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once it’s warmed up, check the pressure and the steam wand too. I’ll finish the drinks and move to the pastry case after that."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll check the pressure and steam wand once it’s warmed up, and I’ll tell you right away if anything’s off."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Once that’s done, check the cup lids and pastry case again, then let me know if anything needs restocking. I’m going to finish these drinks and keep the counter clear."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ll check the lids and the pastry case again once the machine is warmed up, and I’ll let you know right away if anything needs restocking."
+        ],
+        [
+          "Maeve Millay",
+          "Good. If the pressure stays steady, I’ll move on to the pastry case and the counter. Let me know immediately if the machine needs anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’m watching the pressure now, and I’ll let you know immediately if it changes or if the steam wand acts up."
+        ],
+        [
+          "Maeve Millay",
+          "Good. If it holds steady, I’ll move to the pastry case and then do one last pass on the counter. Let me know the second anything changes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m keeping an eye on it now, and I’ll tell you the second anything changes. Once the machine’s steady, I’ll do the lids and pastry case again."
+        ],
+        [
+          "Maeve Millay",
+          "Good. If it stays steady, finish the lids and pastry case, then give me a count on anything low. I’m going to do the counter pass and then we should be set for opening."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:22:00"
+  }
+}

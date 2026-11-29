@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "🔓☕",
+      "description": "opening Hobbs Cafe and preparing for service (unlocking the cafe door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up morning café opening tasks and coordinating the pastry case, counter, register, lights, and espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m here—I'll get the espresso machine warming up and start on the counters. Let me know what you want me to take first."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Could you start with the pastry case and wipe down the front counter? I’ll handle the lights and the register, then we can open up the espresso machine together."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll start on the pastry case and front counter now, then I’ll come back for the espresso machine when you’re ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll get the register set and finish the lights, then I’ll meet you at the machine once the counter’s clear."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll clear the pastry case and front counter first, then circle back to the machine. Just give me a nod when you’re ready for me to help with the espresso setup."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’m finishing the register now, then I’ll meet you at the espresso machine in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Great—I'll keep moving on the pastry case and front counter, then I’ll be at the machine as soon as you give me the nod."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m done here—go ahead and keep on the pastry case and counter, and I’ll join you at the espresso machine once I’ve finished the register."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the pastry case and front counter, then we can knock out the espresso machine together and be ready for customers."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up morning café opening tasks and coordinating the pastry case, counter, register, lights, and espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m here—I'll get the espresso machine warming up and start on the counters. Let me know what you want me to take first."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Could you start with the pastry case and wipe down the front counter? I’ll handle the lights and the register, then we can open up the espresso machine together."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll start on the pastry case and front counter now, then I’ll come back for the espresso machine when you’re ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll get the register set and finish the lights, then I’ll meet you at the machine once the counter’s clear."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll clear the pastry case and front counter first, then circle back to the machine. Just give me a nod when you’re ready for me to help with the espresso setup."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’m finishing the register now, then I’ll meet you at the espresso machine in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "Great—I'll keep moving on the pastry case and front counter, then I’ll be at the machine as soon as you give me the nod."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m done here—go ahead and keep on the pastry case and counter, and I’ll join you at the espresso machine once I’ve finished the register."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the pastry case and front counter, then we can knock out the espresso machine together and be ready for customers."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:07:30"
+  }
+}

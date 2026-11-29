@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🥐",
+      "description": "opening Hobbs Cafe and preparing for service (setting up the pastry display) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up opening duties at the café and agreeing to meet at the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’ll take the front counter and pastry case—can you handle the register and lights? Once that’s done, I’ll meet you at the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll do the register and lights, then meet you at the espresso machine. Let’s get it done before eight."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m on the pastry case and counter now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m on it. I’ll get the lights and register finished, then I’ll come meet you at the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the pastry case and wipe the counter, then I’ll be at the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I’ll finish the register and lights now. See you at the machine in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "All right. I’ll be at the machine as soon as the counter’s wiped and the case is stocked."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll finish the register and lights now, then head straight to the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll meet you there once I’ve got this counter wiped and the pastry case stocked."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dividing up opening duties at the café and agreeing to meet at the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning. I’ll take the front counter and pastry case—can you handle the register and lights? Once that’s done, I’ll meet you at the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’ll do the register and lights, then meet you at the espresso machine. Let’s get it done before eight."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’m on the pastry case and counter now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m on it. I’ll get the lights and register finished, then I’ll come meet you at the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish the pastry case and wipe the counter, then I’ll be at the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I’ll finish the register and lights now. See you at the machine in a minute."
+        ],
+        [
+          "Maeve Millay",
+          "All right. I’ll be at the machine as soon as the counter’s wiped and the case is stocked."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll finish the register and lights now, then head straight to the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll meet you there once I’ve got this counter wiped and the pastry case stocked."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:44:40"
+  }
+}

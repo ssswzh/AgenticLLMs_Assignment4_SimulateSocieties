@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly directing a staff member to restock cups and lids, finish the pastry case, and check the espresso machine while demanding exact counts and immediate progress reports @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started on the front counter and I’m checking the pastry case now. Would you like me to restock the cups next, or handle the milk first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Cups first. Not milk. I already told you the sequence. Restock the cups and lids now, then finish the pastry case, and then check the espresso machine again before the rush builds. Don’t improvise—report back immediately with what’s stocked and what’s still low."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Cups and lids first, then the pastry case, then the espresso machine. I’ll report back as soon as each step is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. No delays, no detours—cups and lids first, then the pastry case, then the espresso machine. I want a clear report the moment each step is finished, and if anything is low, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’m on the cups and lids now, and I’ll report back as soon as that’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to chat—finish the cups and lids, then move straight to the pastry case. I want the espresso machine checked immediately after that. If anything is missing or running low, tell me at once. No waiting."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t need reassurance—I need results. Cups and lids first, then the pastry case, then the espresso machine. Report back the second each step is done, and if stock is low, say exactly what and where. No excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting with the cups and lids right now, and I’ll report back the moment that’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I expect the cups and lids stocked now, the pastry case finished next, and the espresso machine checked immediately after. If anything is low, report it exactly—no vague answers."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I want that done now, then straight to the pastry case—no pauses, no wandering off. When the cups and lids are finished, report back immediately with the count and move on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing the cups and lids now, and I’ll report back with the count as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and keep moving. I want the exact count when you’re done with the cups and lids, then straight to the pastry case—no hesitation. If anything is short, say so immediately and tell me what you need."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll count the cups and lids exactly and tell you if anything is short before I move to the pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do that now. Count them, restock them, and don’t come back to me until you can tell me the exact number on hand and whether the lids are fully stocked. Then move straight to the pastry case. No pauses."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly directing a staff member to restock cups and lids, finish the pastry case, and check the espresso machine while demanding exact counts and immediate progress reports @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ve started on the front counter and I’m checking the pastry case now. Would you like me to restock the cups next, or handle the milk first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Cups first. Not milk. I already told you the sequence. Restock the cups and lids now, then finish the pastry case, and then check the espresso machine again before the rush builds. Don’t improvise—report back immediately with what’s stocked and what’s still low."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Cups and lids first, then the pastry case, then the espresso machine. I’ll report back as soon as each step is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. No delays, no detours—cups and lids first, then the pastry case, then the espresso machine. I want a clear report the moment each step is finished, and if anything is low, tell me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I’m on the cups and lids now, and I’ll report back as soon as that’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to chat—finish the cups and lids, then move straight to the pastry case. I want the espresso machine checked immediately after that. If anything is missing or running low, tell me at once. No waiting."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t need reassurance—I need results. Cups and lids first, then the pastry case, then the espresso machine. Report back the second each step is done, and if stock is low, say exactly what and where. No excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting with the cups and lids right now, and I’ll report back the moment that’s finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and do it. I expect the cups and lids stocked now, the pastry case finished next, and the espresso machine checked immediately after. If anything is low, report it exactly—no vague answers."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on the cups and lids now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I want that done now, then straight to the pastry case—no pauses, no wandering off. When the cups and lids are finished, report back immediately with the count and move on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing the cups and lids now, and I’ll report back with the count as soon as it’s done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it properly and keep moving. I want the exact count when you’re done with the cups and lids, then straight to the pastry case—no hesitation. If anything is short, say so immediately and tell me what you need."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll count the cups and lids exactly and tell you if anything is short before I move to the pastry case."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do that now. Count them, restock them, and don’t come back to me until you can tell me the exact number on hand and whether the lids are fully stocked. Then move straight to the pastry case. No pauses."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "serving customers, wiping tables, and managing the busy afternoon at the cafe (checking the counter area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:26:50"
+  }
+}

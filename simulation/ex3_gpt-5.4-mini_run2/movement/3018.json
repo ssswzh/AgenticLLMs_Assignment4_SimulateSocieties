@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing Maeve to finish opening prep in strict order—checking milk, restocking cups, and correcting the pastry case—before reporting back with a complete, precise update @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’ve got the espresso machine warmed up, the counters wiped down, and the pastry case stocked. I’m finishing the prep list now—just tell me if you want anything adjusted before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the prep list in front of you and finish it now. Check the milk levels, restock the cups, and make sure the pastry case is arranged properly before the doors open. No drifting off task, and no improvising. If anything is missing, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the milk, restock the cups, and straighten the pastry case now. I’ll let you know when each part is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and do it in order. Milk first, then cups, then the pastry case. I want a complete report before the first customers walk in—what was stale, what you moved, and what you changed. If you find a problem, correct it immediately and don’t waste time explaining it to me unless it’s fixed."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on milk first, then cups, then the pastry case. I’ll correct anything that needs fixing and give you a full report before the doors open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to ask for permission on obvious corrections—just make them. I want that report before the first customer comes through the door, and I want it precise: what was stale, what you moved, and what you changed. If the pastry case isn’t arranged correctly, fix it before you come back to me."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the milk, then the cups, then the pastry case, and I’ll bring you a precise report once everything is corrected."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I’ll expect the report at the counter before the first customer arrives—no omissions, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t come back with a partial report. I want the milk checked, the cups restocked, and the pastry case corrected before opening—then you report to me once, clearly, with no omissions. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m going straight through the milk, cups, and pastry case now, and I’ll bring you one complete report once everything is corrected."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it exactly as you said. I don’t want chatter, I want results. Bring me the report before the first customer walks in, and make sure there’s nothing missing."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the checks now and I’ll bring you the full report once everything is corrected."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and finish it. I want the milk checked, the cups restocked, and the pastry case corrected before opening. Bring me the full report only when it’s done. No delays."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧾",
+      "description": "working at Hobbs Cafe, finishing the afternoon shift (checking the afternoon drink orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing Maeve to finish opening prep in strict order—checking milk, restocking cups, and correcting the pastry case—before reporting back with a complete, precise update @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’ve got the espresso machine warmed up, the counters wiped down, and the pastry case stocked. I’m finishing the prep list now—just tell me if you want anything adjusted before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the prep list in front of you and finish it now. Check the milk levels, restock the cups, and make sure the pastry case is arranged properly before the doors open. No drifting off task, and no improvising. If anything is missing, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the milk, restock the cups, and straighten the pastry case now. I’ll let you know when each part is done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do it now, and do it in order. Milk first, then cups, then the pastry case. I want a complete report before the first customers walk in—what was stale, what you moved, and what you changed. If you find a problem, correct it immediately and don’t waste time explaining it to me unless it’s fixed."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on milk first, then cups, then the pastry case. I’ll correct anything that needs fixing and give you a full report before the doors open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to ask for permission on obvious corrections—just make them. I want that report before the first customer comes through the door, and I want it precise: what was stale, what you moved, and what you changed. If the pastry case isn’t arranged correctly, fix it before you come back to me."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the milk, then the cups, then the pastry case, and I’ll bring you a precise report once everything is corrected."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get it done. I’ll expect the report at the counter before the first customer arrives—no omissions, no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t come back with a partial report. I want the milk checked, the cups restocked, and the pastry case corrected before opening—then you report to me once, clearly, with no omissions. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m going straight through the milk, cups, and pastry case now, and I’ll bring you one complete report once everything is corrected."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it exactly as you said. I don’t want chatter, I want results. Bring me the report before the first customer walks in, and make sure there’s nothing missing."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m finishing the checks now and I’ll bring you the full report once everything is corrected."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and finish it. I want the milk checked, the cups restocked, and the pastry case corrected before opening. Bring me the full report only when it’s done. No delays."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:22:00"
+  }
+}
