@@ -55,9 +55,9 @@ python3 scripts/analyze_ex1.py --output analysis/ex1/ --start 2023-02-13T08:00:0
 
 Run Qwen model:
 ```bash
-TEXT_MODEL_URL="http://localhost:11434/v1" &&
-TEXT_MODEL_KEY="ollama" &&
-TEXT_MODEL_LLM="qwen3:4b-instruct-16k" &&
+export TEXT_MODEL_URL="http://localhost:11434/v1"
+export TEXT_MODEL_KEY="ollama"
+export TEXT_MODEL_LLM="qwen3:4b-instruct-16k"
 screen -L -Logfile ${RUNDIR}/logs/ex2_${TEXT_MODEL_LLM}-screen.log \
     -dmS ex2_${TEXT_MODEL_LLM} \
     python3 -u scripts/run_until.py \
@@ -69,9 +69,9 @@ screen -L -Logfile ${RUNDIR}/logs/ex2_${TEXT_MODEL_LLM}-screen.log \
 
 Run GPT model:
 ```bash
-TEXT_MODEL_URL="https://api.openai.com/v1" &&
-TEXT_MODEL_KEY="$OPENAI_API_KEY" &&
-TEXT_MODEL_LLM="gpt-5.4-mini" &&
+export TEXT_MODEL_URL="https://api.openai.com/v1"
+export TEXT_MODEL_KEY="${OPENAI_API_KEY:?OPENAI_API_KEY is not set}"
+export TEXT_MODEL_LLM="gpt-5.4-mini"
 screen -L -Logfile ${RUNDIR}/logs/ex2_${TEXT_MODEL_LLM}-screen.log \
     -dmS ex2_${TEXT_MODEL_LLM} \
     python3 -u scripts/run_until.py \
@@ -103,12 +103,12 @@ Tables use UTF-8 encoding and tab separators (`.tsv`). Select the tab delimiter 
 
 ## Exercise 3
 
-Run Qwen model till 20:05 with two repetations:
+Run GPT model till 18:05 with two repetations:
 ```bash
-ex="ex3_negbias" &&
-TEXT_MODEL_URL="http://localhost:11434/v1" &&
-TEXT_MODEL_KEY="ollama" &&
-TEXT_MODEL_LLM="qwen3:4b-instruct-64k" &&
+export TEXT_MODEL_URL="https://api.openai.com/v1"
+export TEXT_MODEL_KEY="${OPENAI_API_KEY:?OPENAI_API_KEY is not set}"
+export TEXT_MODEL_LLM="gpt-5.4-mini"
+ex="ex3_${TEXT_MODEL_LLM}"
 for run in 1 2
 do
 screen -L -Logfile ${RUNDIR}/logs/${ex}_run${run}-screen.log \
@@ -116,7 +116,7 @@ screen -L -Logfile ${RUNDIR}/logs/${ex}_run${run}-screen.log \
     python3 -u scripts/run_until.py \
     --simulation ${ex}_run${run} \
     --simulation-dir ${RUNDIR}/simulation \
-    --until 2023-02-13T20:05:00Z \
+    --until 2023-02-13T18:05:00Z \
     --log-dir ${RUNDIR}/logs/
 done
 ```
