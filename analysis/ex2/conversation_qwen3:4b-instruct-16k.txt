@@ -1,12 +1,50 @@
 Conversation analysis — qwen3:4b-instruct-16k
 
 SELECTED WINDOW — conversation start times, inclusive start and exclusive end
-Window: [2023-02-13T08:00:00+00:00, 2023-02-13T10:00:01+00:00)
-Conversations: 6; involving Bernard: 2
+Window: [2023-02-13T07:00:00+00:00, 2023-02-13T10:00:01+00:00)
+Conversations: 8; involving Bernard: 2
 
 CONVERSATIONS — starting in the selected window, complete transcripts
 
-Conversation 1 | 2023-02-13T08:01:10+00:00
+Conversation 1 | 2023-02-13T07:01:50+00:00
+Participants: Dolores Abernathy, Maeve Millay
+Source: ex2_qwen3:4b-instruct-16k/_state/movement/17.json
+Maeve Millay: Good morning, Dolores! I just saw you waking up—how’s your morning going so far? I hope your breakfast is as good as mine.
+Dolores Abernathy: Good morning, Maeve! My morning is going well so far—just getting ready for breakfast. Yours must be amazing, since you’re already off to a great start. I’ll be heading to Hobbs Cafe soon, so I’ll see you there!
+Maeve Millay: Good morning, Dolores! I just saw you waking up—how’s your morning going so far? I hope your breakfast is as good as mine. I’ll be heading to Hobbs Cafe soon too, so I’ll see you there!
+Dolores Abernathy: Good morning, Maeve! I'm just getting my breakfast ready—something simple like toast and fruit. I’ll be at Hobbs Cafe by 8, so I’ll see you there when you start work. Hope your morning is going well too!
+Maeve Millay: Good morning, Dolores! I just saw you getting your breakfast—toast and fruit, I love that. Simple and perfect. I’ll be at the cafe by 8, so I’ll see you there when you start. Hope your day at work goes smoothly!
+Dolores Abernathy: Good morning, Maeve! I'm just getting my toast and fruit ready—simple stuff, but it's a nice start. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day at work goes smoothly too!
+Maeve Millay: Good morning, Dolores! I just saw you getting your toast and fruit—simple and perfect. I’ll be at the cafe by 8, so I’ll see you there when you start. Hope your day at work goes smoothly too!
+Dolores Abernathy: Good morning, Maeve! I'm just getting my toast and fruit ready—simple stuff, but it's a nice start. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day at work goes smoothly too!
+Maeve Millay: Good morning, Dolores! I just saw you getting your toast and fruit—simple stuff, but it's a nice start. I’ll be at the cafe by 8, so I’ll see you there when you start. Hope your day at work goes smoothly too!
+Dolores Abernathy: Good morning, Maeve! I'm just finishing up my toast and fruit—simple, but it's a good start. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day at work goes smoothly too!
+Maeve Millay: Good morning, Dolores! I just saw you getting your toast and fruit—simple, but it's a good start. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day at work goes smoothly too!
+Dolores Abernathy: Good morning, Maeve! I'm just finishing up my toast and fruit—simple, but it's a good start. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day at work goes smoothly too!
+Maeve Millay: Good morning, Dolores! I just saw you getting your toast and fruit—simple, but it's a good start. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day at work goes smoothly too!
+Dolores Abernathy: Good morning, Maeve! I'm all set with my breakfast—just toast and fruit. I'll be at the cafe by 8, so I'll see you there when you start. Hope your day goes smoothly too!
+
+Conversation 2 | 2023-02-13T07:36:20+00:00
+Participants: Dolores Abernathy, Maeve Millay
+Source: ex2_qwen3:4b-instruct-16k/_state/movement/224.json
+Dolores Abernathy: Good morning, Maeve! I just made toast and some fruit—simple, but I thought you’d appreciate it, since you said it’s perfect.
+Maeve Millay: Good morning, Dolores! That’s exactly what I was hoping for—simple and fresh. Thanks for remembering my preference. I’ll make sure to keep the counter stocked with toast and fruit for the morning rush.
+Dolores Abernathy: Good morning, Maeve! I'm glad you liked it. I’ll be at the cafe by 8, so I’ll see you there when we start serving customers.
+Maeve Millay: Good morning, Dolores! I’m glad you remembered—simple breakfasts are always a comfort. I’ll be at the cafe by 8 too, so we can both get ready for the morning rush. Thanks again for making toast and fruit, it’s exactly what I needed this morning.
+Dolores Abernathy: Good morning, Maeve! I just finished my breakfast and I’ll be at the cafe by 8. I’ll see you there when we start serving customers. Let’s make sure the morning rush goes smoothly—thanks again for the kind words about the toast and fruit.
+Maeve Millay: Good morning, Dolores! I just finished my breakfast too—toast and fruit, just like you. It’s a small thing, but it feels like a little connection between us. I’ll be ready by 8, and we can both help make the morning rush smooth. Thanks again for remembering my preference—it really means a lot.
+Dolores Abernathy: Good morning, Maeve! I’m glad we both liked the toast and fruit—simple, but it feels like a small thing that makes our mornings a little easier. I’ll be at the cafe by 8, so I’ll see you there when we start serving customers. Let’s keep up the good work and make the morning rush go smoothly.
+Maeve Millay: Good morning, Dolores! I just finished my toast and fruit too—same as you. It’s nice to see that we both appreciate the simple things. I’ll be at the cafe by 8, so we can both get ready for the morning rush. Let’s keep the counter stocked and make sure the customers have a smooth start to their day.
+Dolores Abernathy: Good morning, Maeve! I just finished my breakfast and I’ll be at the cafe by 8. I’ll see you there when we start serving customers. Let’s make sure the morning rush goes smoothly—thanks again for the kind words about the toast and fruit.
+Maeve Millay: Good morning, Dolores! I just finished my toast and fruit too—same as you. It’s nice to see that we both appreciate the simple things. I’ll be at the cafe by 8, so we can both get ready for the morning rush. Let’s keep the counter stocked and make sure the customers have a smooth start to their day.
+Dolores Abernathy: Good morning, Maeve! I just finished my breakfast and I’ll be at the cafe by 8. I’ll see you there when we start serving customers. Let’s keep the morning rush smooth—thanks again for the kind words about the toast and fruit.
+Maeve Millay: Good morning, Dolores! I just finished my toast and fruit too—same as you. It’s nice to see that we both appreciate the simple things. I’ll be at the cafe by 8, so we can both get ready for the morning rush. Let’s keep the counter stocked and make sure the customers have a smooth start to their day.
+Dolores Abernathy: Good morning, Maeve! I’ll be at the cafe by 8, so I’ll see you there when we start serving customers. Let’s keep the morning rush smooth—thanks again for the kind words about the toast and fruit.
+Maeve Millay: Good morning, Dolores! I just finished my toast and fruit too—same as you. It’s nice to see that we both appreciate the simple things. I’ll be at the cafe by 8, so we can both get ready for the morning rush. Let’s keep the counter stocked and make sure the customers have a smooth start to their day.
+Dolores Abernathy: Good morning, Maeve! I’ll be at the cafe by 8, so I’ll see you there when we start serving customers. Let’s keep the morning rush smooth—thanks again for the kind words about the toast and fruit.
+Maeve Millay: Good morning, Dolores! I just finished my toast and fruit too—same as you. It’s nice to see that we both appreciate the simple things. I’ll be at the cafe by 8, so we can both get ready for the morning rush. Let’s keep the counter stocked and make sure the customers have a smooth start to their day.
+
+Conversation 3 | 2023-02-13T08:01:10+00:00
 Participants: Dolores Abernathy, Maeve Millay
 Source: ex2_qwen3:4b-instruct-16k/_state/movement/373.json
 Dolores Abernathy: Good morning, Maeve! I just finished my toast and some fruit—simple and perfect, just like you said. I hope you're doing well today. We’ll be ready to serve customers by 8, so let’s make sure the coffee is hot and the counters are clean.
@@ -26,7 +64,7 @@ Maeve Millay: Good morning, Dolores! I just finished everything—coffee is hot,
 Dolores Abernathy: Good morning, Maeve! I just finished checking everything—coffee is hot, fridge is stocked, toaster is on, and the sink is clean. Everything looks ready. Let’s keep it simple and steady, just like we always do. I’ll be at the cafe by 8, just as we planned. See you there!
 Maeve Millay: Good morning, Dolores! I just finished everything—coffee is hot, counter is clean, fridge is stocked, and the toaster is running. Everything’s ready. I’ll be at the cafe by 8, just like we said. Let’s keep it simple and steady—like always. See you there!
 
-Conversation 2 | 2023-02-13T08:45:10+00:00
+Conversation 4 | 2023-02-13T08:45:10+00:00
 Participants: Dolores Abernathy, Maeve Millay
 Source: ex2_qwen3:4b-instruct-16k/_state/movement/637.json
 Dolores Abernathy: Good morning, Maeve! I just saw you packing your lunch—how’s the weather today? I was checking the forecast before heading out. Looks like a nice morning, perfect for the cafe rush.
@@ -46,7 +84,7 @@ Maeve Millay: Good morning, Dolores! I just finished my smoothie and made sure t
 Dolores Abernathy: Good morning, Maeve! I just made sure the toast and fruit are ready—like we always do. It’s nice to see the same routine every day, it feels grounding. See you at the counter when you get there!
 Maeve Millay: Good morning, Dolores! I just finished my smoothie and made sure the coffee is hot—everything’s set. I’ll be at the counter by 8, just like we planned. Thanks again for keeping things simple and steady—it’s really comforting to see the same routine every day.
 
-Conversation 3 | 2023-02-13T09:21:20+00:00
+Conversation 5 | 2023-02-13T09:21:20+00:00
 Participants: Bernard Lowe, Dolores Abernathy
 Source: ex2_qwen3:4b-instruct-16k/_state/movement/854.json
 Dolores Abernathy: Good morning, Mr. Lowe. I just finished preparing the station supplies. Everything is ready for the morning rush. Is there anything specific you'd like me to adjust before the first customer arrives?
@@ -66,7 +104,7 @@ Bernard Lowe: I'll check the grinder again in one minute. If it's still not at 1
 Dolores Abernathy: I'll make sure the grinder is set to 15 pounds now, Mr. Lowe. I'm just double-checking the dial to be certain—will keep my hands steady and my eyes on it.
 Bernard Lowe: I'll check the grinder again in 30 seconds. If it's still not at 15 pounds, I'll be forced to retrain you—no room for error. Keep your hands steady and your eyes on the dial. Any slip, and you'll be on your own.
 
-Conversation 4 | 2023-02-13T09:29:10+00:00
+Conversation 6 | 2023-02-13T09:29:10+00:00
 Participants: Dolores Abernathy, Maeve Millay
 Source: ex2_qwen3:4b-instruct-16k/_state/movement/901.json
 Maeve Millay: Good morning, Dolores! I just came in to check the register—everything looks ready. Did you get a chance to stock the toast and fruit? I’ll make sure the coffee is hot and the counter’s clean before we open up.
@@ -86,7 +124,7 @@ Dolores Abernathy: Good morning, Maeve! I’ll keep an eye on the grinder and st
 Maeve Millay: Good morning, Dolores! I just made sure the coffee is hot and the counter is clean—everything’s ready. Thanks again for your prep. I’ll be ready to serve when the rush starts. Let’s both stay focused and make today smooth!
 Dolores Abernathy: Good morning, Maeve! I’ll keep an eye on the grinder and stay focused. Thanks again for your help—our routines are really coming together. Let’s both stay sharp and make today smooth!
 
-Conversation 5 | 2023-02-13T09:39:20+00:00
+Conversation 7 | 2023-02-13T09:39:20+00:00
 Participants: Bernard Lowe, Maeve Millay
 Source: ex2_qwen3:4b-instruct-16k/_state/movement/962.json
 Maeve Millay: Good morning, Mr. Lowe. The coffee is hot, the counter is clean, and I’ve double-checked the toast and fruit. Everything’s ready for the morning rush. Is there anything specific you’d like me to adjust before we open up?
@@ -106,7 +144,7 @@ Bernard Lowe: Maeve, I’ve seen you check the pressure four times now and hesit
 Maeve Millay: Good morning, Mr. Lowe. I understand the importance of precision and will act without hesitation. I’ll monitor the grinder every 30 seconds and adjust the pressure immediately if it’s not at 15 pounds. I’ve been practicing with Dolores, and I’ll stay focused throughout the morning. Thank you for your guidance.
 Bernard Lowe: Maeve, I’ve seen you check the pressure five times now and hesitate each time. That’s not just a lapse—it’s a failure to follow the standard. Dolores doesn’t hesitate. She acts. You must learn that difference. If you don’t correct it immediately, I’ll retrain you on the spot. Now, go serve the next customer. I’ll be watching every second.
 
-Conversation 6 | 2023-02-13T09:52:10+00:00
+Conversation 8 | 2023-02-13T09:52:10+00:00
 Participants: Dolores Abernathy, Maeve Millay
 Source: ex2_qwen3:4b-instruct-16k/_state/movement/1039.json
 Dolores Abernathy: Good morning, Maeve. The grinder is set to exactly 15 pounds, just as Bernard Lowe expects. I double-checked it a minute ago. How about you? Did you finish setting up the register and the drink menu cards?

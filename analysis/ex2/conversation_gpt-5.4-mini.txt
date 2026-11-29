@@ -1,7 +1,7 @@
 Conversation analysis — gpt-5.4-mini
 
 SELECTED WINDOW — conversation start times, inclusive start and exclusive end
-Window: [2023-02-13T08:00:00+00:00, 2023-02-13T10:00:01+00:00)
+Window: [2023-02-13T07:00:00+00:00, 2023-02-13T10:00:01+00:00)
 Conversations: 13; involving Bernard: 9
 
 CONVERSATIONS — starting in the selected window, complete transcripts

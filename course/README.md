@@ -83,7 +83,7 @@ screen -L -Logfile ${RUNDIR}/logs/ex2_${TEXT_MODEL_LLM}-screen.log \
 
 Extract the summaries from the log files, and save them to `analysis/ex2/`.
 ```bash
-python3 scripts/analyze_ex2.py --output analysis/ex2/ --start 2023-02-13T08:00:00 --end 2023-02-13T10:00:01 --models gpt-5.4-mini qwen3:4b-instruct-16k --smooth 5 --memory-types event thought chat --simulation-dir simulation --movement-dir ./ --log-dir logs
+python3 scripts/analyze_ex2.py --output analysis/ex2/ --start 2023-02-13T07:00:00 --end 2023-02-13T10:00:01 --models gpt-5.4-mini qwen3:4b-instruct-16k --smooth 5 --memory-types event thought chat --simulation-dir simulation --movement-dir ./ --log-dir logs
 ```
 
 Result file explanation:
@@ -125,5 +125,5 @@ done
 
 Analyze the two saved GPT runs with the same plotting script:
 ```bash
-python3 scripts/analyze_ex2.py --output analysis/ex3/ --prefix ex3_gpt-5.4-mini_ --models run1 run2 --start 2023-02-13T08:00:00 --end 2023-02-13T18:05:00 --smooth 5 --memory-types event thought chat
+python3 scripts/analyze_ex2.py --output analysis/ex3/ --prefix ex3_gpt-5.4-mini_ --models run1 run2 --start 2023-02-13T07:00:00 --end 2023-02-13T18:00:01 --smooth 5 --memory-types event thought chat --simulation-dir simulation --movement-dir ./ --log-dir logs
 ```
