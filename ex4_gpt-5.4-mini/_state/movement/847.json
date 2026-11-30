@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to finish cleaning the counter, stock cups, and ready the espresso machine before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here early. The espresso machine is warming up, and I’m finishing the cups and front counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. Finish the cups, wipe the front counter, and make sure the machine is ready before eight. I don’t want to see you standing around."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the cups and wipe the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. No more talking. Finish the counter, check the machine, and get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and do it. I want the cups stocked, the counter wiped, and the machine fully ready before eight. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there waiting for permission. Finish the counter, stock the cups, and make sure that machine is ready when the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’ll be checking the floor myself, so I expect the counter clear and the machine ready when I get there. No excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it. I’ll be at the register in a minute, and I expect everything ready when I get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll have it ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get it done. I don’t want another word until the counter is wiped and the machine is ready."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being repeatedly ordered to finish cleaning the counter, stock cups, and ready the espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here early. The espresso machine is warming up, and I’m finishing the cups and front counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. Finish the cups, wipe the front counter, and make sure the machine is ready before eight. I don’t want to see you standing around."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the cups and wipe the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. No more talking. Finish the counter, check the machine, and get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and do it. I want the cups stocked, the counter wiped, and the machine fully ready before eight. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there waiting for permission. Finish the counter, stock the cups, and make sure that machine is ready when the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. I’ll be checking the floor myself, so I expect the counter clear and the machine ready when I get there. No excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m finishing it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your head down and finish it. I’ll be at the register in a minute, and I expect everything ready when I get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll have it ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get it done. I don’t want another word until the counter is wiped and the machine is ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (preparing the cafe station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:20:10"
+  }
+}

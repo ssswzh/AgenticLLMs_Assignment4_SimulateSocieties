@@ -1,0 +1,67 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe and opening the cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict pre-opening instructions and pushing for the espresso station to be ready on time @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m on my way in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Be on time and get to your station. We open at eight, not a minute later."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll be there on time."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I want the counter ready, the machine warmed up, and no delays when the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll get everything ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get moving. I expect the espresso machine ready, cups stocked, and the front clean before the first customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        91,
+        37
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (leaving the dorm entrance) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:05:30"
+  }
+}

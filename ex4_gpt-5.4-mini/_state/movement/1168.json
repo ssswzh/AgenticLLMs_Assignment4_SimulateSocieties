@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to finish stocking and preparing the espresso station immediately @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The espresso station should already be ready. Stop hesitating and finish the counter—cups, lids, napkins, all of it. I want this opening clean and on time. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need assurances—I need the counter cleared and the station ready now. Cups stocked, lids filled, napkins in place, and the machine warmed before I reach the register. No more delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m stocking the cups and lids now, wiping the counter, and warming the machine. It’ll be ready before you reach the register."
+        ],
+        [
+          "Bernard Lowe",
+          "See that it is. I’ll check it myself. Don’t stand there talking—finish the station and keep moving."
+        ],
+        [
+          "Maeve Millay",
+          "Got it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I want the cups stocked, lids filled, napkins in place, and the machine hot. Don’t come back to me until the station is ready."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving and get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧾",
+      "description": "working at Hobbs Cafe, making drinks and taking orders (making espresso drinks and brewed coffee) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to finish stocking and preparing the espresso station immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The espresso station should already be ready. Stop hesitating and finish the counter—cups, lids, napkins, all of it. I want this opening clean and on time. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it. I don’t need assurances—I need the counter cleared and the station ready now. Cups stocked, lids filled, napkins in place, and the machine warmed before I reach the register. No more delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m stocking the cups and lids now, wiping the counter, and warming the machine. It’ll be ready before you reach the register."
+        ],
+        [
+          "Bernard Lowe",
+          "See that it is. I’ll check it myself. Don’t stand there talking—finish the station and keep moving."
+        ],
+        [
+          "Maeve Millay",
+          "Got it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it. I want the cups stocked, lids filled, napkins in place, and the machine hot. Don’t come back to me until the station is ready."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "I’m moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving and get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing it now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:13:40"
+  }
+}

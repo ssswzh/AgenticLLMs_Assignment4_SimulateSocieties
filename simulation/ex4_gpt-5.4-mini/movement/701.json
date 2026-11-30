@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to prepare the espresso station and front counter before he arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Inside, now. Warm the espresso machine, stock the cups, and wipe down the front counter before eight."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there telling me you’re on it—do it. I want that machine warming and the counter cleared before I get inside."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m heading straight to the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and start. I don’t want another word until that station is ready. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get moving, Maeve. I want the machine on, cups stocked, and that front counter clean before I step through the door."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and get to it."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and do it. I’ll be inside in a minute—have that station ready when I get there."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting the machine on and the counter cleared now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I want the espresso machine warming now, cups stocked, and the front counter cleared before I walk in. No more standing around."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        21
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (approaching Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to prepare the espresso station and front counter before he arrives @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Inside, now. Warm the espresso machine, stock the cups, and wipe down the front counter before eight."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stand there telling me you’re on it—do it. I want that machine warming and the counter cleared before I get inside."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m heading straight to the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and start. I don’t want another word until that station is ready. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then prove it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get moving, Maeve. I want the machine on, cups stocked, and that front counter clean before I step through the door."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and get to it."
+        ],
+        [
+          "Maeve Millay",
+          "I’m on it, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop saying it and do it. I’ll be inside in a minute—have that station ready when I get there."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m getting the machine on and the counter cleared now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. I want the espresso machine warming now, cups stocked, and the front counter cleared before I walk in. No more standing around."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m moving."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:55:50"
+  }
+}

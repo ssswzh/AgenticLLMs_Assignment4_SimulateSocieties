@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe and opening the cafe (preparing the register and opening the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the espresso station setup and front counter cleanup before Bernard arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m heading straight to the espresso station—if you want, I can warm the machine while you stock the cups and wipe the front counter."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Yes—I'll stock the cups and wipe the counter. You take the machine, and I'll meet you at the front once it's warm."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll get the machine warmed up now, and then I’ll wipe down the front if you need a hand."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll clear the cups and get the front counter wiped down now. Once the machine’s warm, we can finish the setup and be ready before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll get the machine started now, and then I’ll meet you at the front to finish up before Bernard arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’ll finish the cups and front, and then we can both check the counter together. If Bernard shows up early, we’ll already be ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the espresso station setup and front counter cleanup before Bernard arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m heading straight to the espresso station—if you want, I can warm the machine while you stock the cups and wipe the front counter."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Yes—I'll stock the cups and wipe the counter. You take the machine, and I'll meet you at the front once it's warm."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll get the machine warmed up now, and then I’ll wipe down the front if you need a hand."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll clear the cups and get the front counter wiped down now. Once the machine’s warm, we can finish the setup and be ready before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll get the machine started now, and then I’ll meet you at the front to finish up before Bernard arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Right. I’ll finish the cups and front, and then we can both check the counter together. If Bernard shows up early, we’ll already be ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:06:40"
+  }
+}

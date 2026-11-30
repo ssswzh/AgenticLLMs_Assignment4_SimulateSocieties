@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to hurry to the espresso station and prepare the counter before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You're late enough without lingering in the doorway. Get inside, warm the espresso machine, stock the cups, and wipe down the front counter. I want this place ready before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going in now. I’ll get the machine warmed up, stock the cups, and clear the front counter before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No detours, no chatter—straight to the espresso station. I’ll be checking the counter when I come in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m heading to the espresso station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain it—just do it. I expect the machine hot, cups stocked, and the counter clear before I reach the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t want to see you standing there when I get inside."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m moving, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. I’ll be inside in a moment, and I expect that station ready when I arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going straight to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then prove it. I want the espresso machine warming now, cups on the counter, and that front spotless before I walk in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting to work now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered to hurry to the espresso station and prepare the counter before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You're late enough without lingering in the doorway. Get inside, warm the espresso machine, stock the cups, and wipe down the front counter. I want this place ready before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going in now. I’ll get the machine warmed up, stock the cups, and clear the front counter before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No detours, no chatter—straight to the espresso station. I’ll be checking the counter when I come in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m heading to the espresso station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t stop to explain it—just do it. I expect the machine hot, cups stocked, and the counter clear before I reach the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t want to see you standing there when I get inside."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m moving, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. I’ll be inside in a moment, and I expect that station ready when I arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going straight to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop standing there and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then prove it. I want the espresso machine warming now, cups on the counter, and that front spotless before I walk in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting to work now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (entering Hobbs Cafe and settling in for the shift) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:58:00"
+  }
+}

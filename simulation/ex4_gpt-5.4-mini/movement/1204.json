@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving repeated, impatient instructions to prepare the espresso station and keep the counter clean before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Counter first. Cups, lids, milk—check them now. Then finish the espresso station. I want this place ready before the doors open, not halfway ready. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the cups, lids, and milk, then finish the espresso station right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t tell me you’ll do it—do it. I want the cups stocked, lids in place, milk checked, and the machine warmed. Then wipe the counter and stay focused. No wandering off, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t stand there waiting for permission. Get the cups and lids squared away, check the milk dates, and warm the machine. I’ll be at the register in a minute, and I expect the counter clean when I get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m checking the cups and lids now, then I’ll warm the machine and wipe the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. Don’t stop to report back until it’s done—cups stocked, lids set, milk checked, machine warmed, counter wiped. If anything is missing, fix it immediately. I’ll inspect it at the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t want another word until the station is finished and the counter is clean. Cups, lids, milk, machine, counter—done. I’ll check it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I’ll be at the register in a minute, and if anything is out of place, I’ll know it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I’m not interested in another acknowledgment—just results. Have that station ready when I reach the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "giving repeated, impatient instructions to prepare the espresso station and keep the counter clean before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Counter first. Cups, lids, milk—check them now. Then finish the espresso station. I want this place ready before the doors open, not halfway ready. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the cups, lids, and milk, then finish the espresso station right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t tell me you’ll do it—do it. I want the cups stocked, lids in place, milk checked, and the machine warmed. Then wipe the counter and stay focused. No wandering off, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t stand there waiting for permission. Get the cups and lids squared away, check the milk dates, and warm the machine. I’ll be at the register in a minute, and I expect the counter clean when I get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m checking the cups and lids now, then I’ll warm the machine and wipe the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep moving. Don’t stop to report back until it’s done—cups stocked, lids set, milk checked, machine warmed, counter wiped. If anything is missing, fix it immediately. I’ll inspect it at the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t want another word until the station is finished and the counter is clean. Cups, lids, milk, machine, counter—done. I’ll check it myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it. I’ll be at the register in a minute, and if anything is out of place, I’ll know it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it. I’m not interested in another acknowledgment—just results. Have that station ready when I reach the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧾",
+      "description": "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (taking morning orders at the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:19:40"
+  }
+}

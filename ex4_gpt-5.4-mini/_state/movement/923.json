@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to prepare the espresso station before opening and repeatedly urging her to stop talking and get to work @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Stop talking and get inside. Warm the espresso machine, stock the cups, and clear the front counter. I want this ready before eight. No delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t stand there. Get to it and make sure it’s done right."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get to work. I want that station ready before I come in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. Espresso machine on, cups stocked, counter wiped. I’ll check it when I come in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I don’t want another word until that station is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️🧋",
+      "description": "working at Hobbs Cafe, making drinks and taking orders (restocking cups, lids, and milk) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ordering Maeve to prepare the espresso station before opening and repeatedly urging her to stop talking and get to work @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Stop talking and get inside. Warm the espresso machine, stock the cups, and clear the front counter. I want this ready before eight. No delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t stand there. Get to it and make sure it’s done right."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop answering and get to work. I want that station ready before I come in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m on it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. Espresso machine on, cups stocked, counter wiped. I’ll check it when I come in."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m getting it done."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop reporting and get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go. I don’t want another word until that station is ready."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop standing there and get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:32:50"
+  }
+}

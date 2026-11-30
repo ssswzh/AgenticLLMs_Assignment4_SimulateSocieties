@@ -1,0 +1,394 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:34:50",
+  "curr_tile": [
+    78,
+    19
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 55,
+  "importance_ele_n": 14,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "have breakfast at 7:00 am",
+    "walk to Hobbs Cafe at 8:00 am",
+    "work at Hobbs Cafe from 8:00 am to 4:00 pm",
+    "walk through Johnson Park from 4:00 pm to 6:00 pm",
+    "return to the dorm and relax from 6:00 pm to 8:00 pm",
+    "have dinner at 8:00 pm",
+    "spend the evening in her room from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (waking up)",
+      2
+    ],
+    [
+      "waiting for the kitchen to free up before grabbing breakfast and heading out",
+      1
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (getting out of bed)",
+      10
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (washing up in the bathroom)",
+      10
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (getting dressed for work)",
+      10
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (brushing teeth)",
+      2
+    ],
+    [
+      "checking whether the kitchen is free before heading out",
+      1
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (brushing teeth)",
+      2
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (making breakfast)",
+      5
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (eating breakfast)",
+      10
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast (packing a work bag)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (leaving the dorm entrance)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the route to Hobbs Cafe)",
+      1
+    ],
+    [
+      "heading to Hobbs Cafe together and getting inside before Bernard notices their delay",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the route to Hobbs Cafe)",
+      1
+    ],
+    [
+      "giving Maeve repeated, impatient instructions to get the espresso station and front counter ready before opening",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the route to Hobbs Cafe)",
+      13
+    ],
+    [
+      "walking to Hobbs Cafe (waiting at a crosswalk)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (continuing the walk toward the cafe)",
+      1
+    ],
+    [
+      "repeatedly ordering Maeve to stop talking and get the espresso station ready before eight",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (continuing the walk toward the cafe)",
+      12
+    ],
+    [
+      "rushing to grab food and prepare the espresso station before Bernard arrives",
+      2
+    ],
+    [
+      "walking to Hobbs Cafe (continuing the walk toward the cafe)",
+      2
+    ],
+    [
+      "walking to Hobbs Cafe (checking the time before arrival)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (entering Hobbs Cafe and settling in for the shift)",
+      2
+    ],
+    [
+      "ordering Maeve to prepare the espresso station and front counter before he arrives",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (entering Hobbs Cafe and settling in for the shift)",
+      9
+    ],
+    [
+      "coordinating the espresso station setup and front counter cleanup before Bernard arrives",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (entering Hobbs Cafe and settling in for the shift)",
+      1
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (preparing the cafe station)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (turning on equipment and lights)",
+      10
+    ],
+    [
+      "ordering Maeve to prepare the espresso station before opening and repeatedly urging her to stop talking and get to work",
+      1
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (checking the pastry case and stock levels)",
+      1
+    ],
+    [
+      "finishing the front counter setup and hurrying to get inside before Bernard notices",
+      2
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (checking the pastry case and stock levels)",
+      9
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (restocking cups, lids, and napkins)",
+      9
+    ],
+    [
+      "preparing the espresso station and front counter before Bernard arrives",
+      2
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (restocking cups, lids, and napkins)",
+      1
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (reviewing the opening handoff with Dolores)",
+      15
+    ],
+    [
+      "ordering Maeve to finish stocking and preparing the espresso station immediately",
+      1
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (taking morning orders at the counter)",
+      3
+    ],
+    [
+      "dividing up café prep tasks and getting ready before Bernard arrives",
+      2
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (taking morning orders at the counter)",
+      27
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (making espresso drinks and brewed coffee)",
+      30
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (preparing food orders and warming pastries)",
+      20
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (cleaning the espresso station and wiping counters)",
+      10
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (handling the midmorning rush at the register)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (refilling milk, syrups, and ice bins)",
+      10
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (restocking the front display and takeaway supplies)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (serving the lunch crowd at the counter)",
+      20
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (preparing lunch drinks and food orders)",
+      30
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (eating a meal break in the back room)",
+      20
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (washing used pitchers and tools)",
+      10
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (resuming afternoon drink service)",
+      20
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (supporting Dolores with customer orders)",
+      20
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (cleaning tables and clearing dishes)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (counting remaining pastries and supplies)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (restocking the pastry case and condiment bar)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (balancing the till and checking receipts)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (sanitizing the work surfaces)",
+      10
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (closing out the service area with Dolores)",
+      15
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (tidying the back counter and storage shelves)",
+      10
+    ],
+    [
+      "walking to Johnson Park and beginning an evening walk through the park",
+      60
+    ],
+    [
+      "walking through Johnson Park and enjoying a quiet park walk",
+      60
+    ],
+    [
+      "returning to the dorm and relaxing",
+      120
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending time in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up, getting ready for the day, and having breakfast",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores",
+      420
+    ],
+    [
+      "walking to Johnson Park and beginning an evening walk through the park",
+      60
+    ],
+    [
+      "walking through Johnson Park and enjoying a quiet park walk",
+      60
+    ],
+    [
+      "returning to the dorm and relaxing",
+      120
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending time in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 10:19:00",
+  "act_duration": 27,
+  "act_description": "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (taking morning orders at the counter)",
+  "act_pronunciatio": "☕️🧾",
+  "act_event": [
+    "Maeve Millay",
+    "working at",
+    "Hobbs Cafe"
+  ],
+  "act_obj_description": "in use",
+  "act_obj_pronunciatio": "🛠️",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "is in use",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Bernard Lowe": -16,
+    "Dolores Abernathy": 9
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

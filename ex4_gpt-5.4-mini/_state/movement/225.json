@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "☕🌅",
+      "description": "waking up and completing his morning routine (making and drinking breakfast coffee) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "checking whether the kitchen is free before heading out @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m just about ready—do you want to check if the kitchen’s free? If it’s still busy, I can grab something quick and we can head out together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ll check. If it’s still in use, I’ll just grab something quick and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll wait here a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll check now. If it’s still busy, I’ll just take something quick and meet you out front."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll wait here—just let me know what you find."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "checking whether the kitchen is free before heading out @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m just about ready—do you want to check if the kitchen’s free? If it’s still busy, I can grab something quick and we can head out together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ll check. If it’s still in use, I’ll just grab something quick and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll wait here a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll check now. If it’s still busy, I’ll just take something quick and meet you out front."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll wait here—just let me know what you find."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:36:30"
+  }
+}

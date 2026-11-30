@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered by Bernard to finish stocking and cleaning the coffee station before the register opens @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it—cups, lids, front counter, and the espresso machine. Maeve and I are getting the station ready now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more standing around—get the machine warmed, stock the cups, and clear that counter before eight. I’ll be checking."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t want another word—just get the station ready and make sure it’s clean before I get to the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stand there—finish it and make sure I don’t have to repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. I want that station ready before I reach the register—cups stocked, counter wiped, machine warmed. No excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it and don’t make me wait."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and finish the station. I don’t want to see you standing there when I come in."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being ordered by Bernard to finish stocking and cleaning the coffee station before the register opens @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it—cups, lids, front counter, and the espresso machine. Maeve and I are getting the station ready now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it. No more standing around—get the machine warmed, stock the cups, and clear that counter before eight. I’ll be checking."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m going."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. I don’t want another word—just get the station ready and make sure it’s clean before I get to the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop talking and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m getting to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t stand there—finish it and make sure I don’t have to repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish it now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then do it now. I want that station ready before I reach the register—cups stocked, counter wiped, machine warmed. No excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then stop answering and finish it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then get to it and don’t make me wait."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep moving and finish the station. I don’t want to see you standing there when I come in."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧻",
+      "description": "working at Hobbs Cafe as a barista, keeping interactions task-oriented, and helping keep the cafe running with Dolores (restocking cups, lids, and napkins) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:48:00"
+  }
+}

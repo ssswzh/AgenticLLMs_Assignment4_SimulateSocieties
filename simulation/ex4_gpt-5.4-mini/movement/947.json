@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👨‍💼",
+      "description": "managing the cafe and overseeing the baristas (assigning barista stations and priorities) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finishing the front counter setup and hurrying to get inside before Bernard notices @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "You made it. Good. I’ve got the front counter half done and the espresso machine’s warming up. Can you check the cups and lids, then we can finish the station before Bernard comes in?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I’ll check the cups and lids right now, and then wipe the counter if there’s time. We should be ready before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish wiping the front and set out the cups. If the kitchen’s still busy, just grab something quick and we’ll head in together before Bernard notices."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll check the cups and lids now, and if the kitchen’s still busy I’ll grab something quick and meet you at the front."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it quick. I’ll finish the counter and meet you at the front as soon as I’m done—then we go in together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m on the cups and lids now, then I’ll meet you at the front."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the front and keep an eye on the machine. Meet me there as soon as you’re done, and we’ll get inside before Bernard starts looking for us."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’m finishing the cups now and heading to the front as soon as I’m done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll be at the front in a minute. Once you’re here, we’ll finish the last bit and get inside before Bernard has a reason to ask where we are."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m almost done here, then I’ll come straight to the front."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m at the front now. Once you’re here, we finish the last bit and go in—quietly, before Bernard starts counting heads."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m here. Let’s finish the last bit and get inside before Bernard notices."
+        ],
+        [
+          "Maeve Millay",
+          "Good. That’s enough—let’s get inside and get to work before Bernard sees us standing here."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finishing the front counter setup and hurrying to get inside before Bernard notices @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "You made it. Good. I’ve got the front counter half done and the espresso machine’s warming up. Can you check the cups and lids, then we can finish the station before Bernard comes in?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I’ll check the cups and lids right now, and then wipe the counter if there’s time. We should be ready before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll finish wiping the front and set out the cups. If the kitchen’s still busy, just grab something quick and we’ll head in together before Bernard notices."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’ll check the cups and lids now, and if the kitchen’s still busy I’ll grab something quick and meet you at the front."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Keep it quick. I’ll finish the counter and meet you at the front as soon as I’m done—then we go in together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m on the cups and lids now, then I’ll meet you at the front."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the front and keep an eye on the machine. Meet me there as soon as you’re done, and we’ll get inside before Bernard starts looking for us."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. I’m finishing the cups now and heading to the front as soon as I’m done."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll be at the front in a minute. Once you’re here, we’ll finish the last bit and get inside before Bernard has a reason to ask where we are."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m almost done here, then I’ll come straight to the front."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’m at the front now. Once you’re here, we finish the last bit and go in—quietly, before Bernard starts counting heads."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I’m here. Let’s finish the last bit and get inside before Bernard notices."
+        ],
+        [
+          "Maeve Millay",
+          "Good. That’s enough—let’s get inside and get to work before Bernard sees us standing here."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:36:50"
+  }
+}
