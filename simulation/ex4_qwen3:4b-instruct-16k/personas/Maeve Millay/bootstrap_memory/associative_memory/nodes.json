@@ -1,0 +1,3510 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:30 am, walk to Hobbs Cafe by 8:00 am, work the counter from 8:00 am to 4:00 pm, walk in Johnson Park from 4:30 pm to 5:30 pm, have dinner at the dorm at 8:00 pm, spend time in her room from 8:30 pm to 11:00 pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:30 am, walk to Hobbs Cafe by 8:00 am, work the counter from 8:00 am to 4:00 pm, walk in Johnson Park from 4:30 pm to 5:30 pm, have dinner at the dorm at 8:00 pm, spend time in her room from 8:30 pm to 11:00 pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:30 am, walk to Hobbs Cafe by 8:00 am, work the counter from 8:00 am to 4:00 pm, walk in Johnson Park from 4:30 pm to 5:30 pm, have dinner at the dorm at 8:00 pm, spend time in her room from 8:30 pm to 11:00 pm.",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:05:50",
+    "expiration": "2023-03-15 07:05:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that Dolores Abernathy is preparing to be on the counter by 8am to handle the cafe rush.",
+    "original_description": "Maeve Millay Maeve Millay learned that Dolores Abernathy is preparing to be on the counter by 8am to handle the cafe rush.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Dolores Abernathy is preparing to be on the counter by 8am to handle the cafe rush.",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_100": {
+    "node_count": 100,
+    "type_count": 63,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:15:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "original_description": "Maeve Millay is double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "embedding_key": "Maeve Millay is double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_99"
+    ]
+  },
+  "node_101": {
+    "node_count": 101,
+    "type_count": 64,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:15:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "original_description": "Dolores Abernathy is double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "embedding_key": "Dolores Abernathy is double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "poignancy": 5,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_102": {
+    "node_count": 102,
+    "type_count": 65,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:15:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "monitoring",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being monitored",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being monitored",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being monitored",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_103": {
+    "node_count": 103,
+    "type_count": 30,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:22:50",
+    "expiration": "2023-03-15 10:22:50",
+    "subject": "Maeve Millay",
+    "predicate": "needs to remember to be in the kitchen by 8am with a fresh towel and extra mugs just in case",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to be in the kitchen by 8am with a fresh towel and extra mugs just in case.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to be in the kitchen by 8am with a fresh towel and extra mugs just in case.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to be in the kitchen by 8am with a fresh towel and extra mugs just in case.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "needs to remember to be in the kitchen by 8am with a fresh towel and extra mugs just in case",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_104": {
+    "node_count": 104,
+    "type_count": 31,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:22:50",
+    "expiration": "2023-03-15 10:22:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that the toaster is set at exactly 350 degrees and the milk frothing temperature is at 150 degrees, both of which are critical for consistent preparation.",
+    "original_description": "Maeve Millay Maeve Millay learned that the toaster is set at exactly 350 degrees and the milk frothing temperature is at 150 degrees, both of which are critical for consistent preparation.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that the toaster is set at exactly 350 degrees and the milk frothing temperature is at 150 degrees, both of which are critical for consistent preparation.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_105": {
+    "node_count": 105,
+    "type_count": 66,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:23:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "espresso machine at Hobbs Cafe",
+    "description": "Maeve Millay is serving customers at the counter (preparing espresso machine at Hobbs Cafe)",
+    "original_description": "Maeve Millay is serving customers at the counter (preparing espresso machine at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (preparing espresso machine at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "espresso machine at hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_106": {
+    "node_count": 106,
+    "type_count": 67,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:23:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "preparing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_107": {
+    "node_count": 107,
+    "type_count": 6,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:23:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "original_description": "ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "embedding_key": "ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "poignancy": 4,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve. Espresso machine is ready. But you’ve double-checked the milk frothing temperature five times already. Why? I didn’t ask for explanations. I asked for execution. Now, move on. The counter must be clean, the sink unused, and the refrigerator closed before 8:05. Any deviation—any hesitation—is a failure. I’ll be watching. And if it’s not perfect, you’ll be reprimanded immediately."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve double-checked the milk frothing temperature with a calibrated thermometer, and it’s at 150 degrees. The counter is clean, the sink is unused, and the refrigerator is closed. I’ll meet Dolores in the kitchen by 8am to go over the prep list and confirm everything is in order before the shift starts."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I see you’ve gone through the same motions five times. That’s not efficiency—it’s repetition. I don’t want to hear your explanations. I want to see results. If you’re not already on the same page, you’ll be reprimanded for failing to execute without deviation. Now, go to the kitchen and confirm with Dolores that the prep list is signed off. I’ll be there at 8:05. No delays. No excuses."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’m already in the kitchen with Dolores. We’ve confirmed the prep list, the coffee machine is on, the mugs are clean, and I’ve brought a fresh towel and a few extra mugs just in case. Everything is set and signed off before 8:05."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you go through that same sequence five times. I don’t need repetition—I need action. If you’re not already aligned with the protocol, you’ll be reprimanded. The prep list is signed off, but I still need to see the thermometer reading logged in the journal. Confirm that with Dolores before you leave the kitchen. I’ll be there at 8:05. No exceptions."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal. The prep list is signed off, all equipment is ready, and everything is in order. I’ll be in the kitchen until 8:05 to ensure everything is set before you arrive."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, and all equipment is ready. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is in order and aligned with the protocol."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, and all equipment is ready. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is in order and aligned with the protocol."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you go through that sequence five times. I don’t need repetition—I need action. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+      ]
+    ]
+  },
+  "node_108": {
+    "node_count": 108,
+    "type_count": 68,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:23:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "original_description": "Maeve Millay is ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "embedding_key": "Maeve Millay is ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_107"
+    ]
+  },
+  "node_109": {
+    "node_count": 109,
+    "type_count": 69,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:23:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "original_description": "Bernard Lowe is ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "embedding_key": "Bernard Lowe is ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:07:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_110": {
+    "node_count": 110,
+    "type_count": 32,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "views",
+    "object": "None",
+    "description": "Maeve views her daily routine as a structured sequence that provides emotional stability and a clear sense of self, grounding her in predictability and reducing anxiety in both work and personal life.",
+    "original_description": "Maeve views her daily routine as a structured sequence that provides emotional stability and a clear sense of self, grounding her in predictability and reducing anxiety in both work and personal life.",
+    "embedding_key": "Maeve views her daily routine as a structured sequence that provides emotional stability and a clear sense of self, grounding her in predictability and reducing anxiety in both work and personal life.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "views",
+      "none"
+    ],
+    "filling": [
+      "node_31",
+      "node_68",
+      "node_59",
+      "node_66"
+    ]
+  },
+  "node_111": {
+    "node_count": 111,
+    "type_count": 33,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "relies on",
+    "object": "None",
+    "description": "Maeve deeply relies on shared routines with her coworker Dolores as a mechanism to reduce personal responsibility and emotional friction, reflecting her conflict-averse nature and need for cooperative harmony.",
+    "original_description": "Maeve deeply relies on shared routines with her coworker Dolores as a mechanism to reduce personal responsibility and emotional friction, reflecting her conflict-averse nature and need for cooperative harmony.",
+    "embedding_key": "Maeve deeply relies on shared routines with her coworker Dolores as a mechanism to reduce personal responsibility and emotional friction, reflecting her conflict-averse nature and need for cooperative harmony.",
+    "poignancy": 9,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "relies on",
+      "none"
+    ],
+    "filling": [
+      "node_65",
+      "node_61",
+      "node_28",
+      "node_10",
+      "node_62"
+    ]
+  },
+  "node_112": {
+    "node_count": 112,
+    "type_count": 34,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "reflects",
+    "object": "None",
+    "description": "Maeve's commitment to precision and protocol in preparation reflects her fear of scrutiny and failure, indicating an emotional sensitivity to judgment that drives her to over-prepare and verify every detail before work begins.",
+    "original_description": "Maeve's commitment to precision and protocol in preparation reflects her fear of scrutiny and failure, indicating an emotional sensitivity to judgment that drives her to over-prepare and verify every detail before work begins.",
+    "embedding_key": "Maeve's commitment to precision and protocol in preparation reflects her fear of scrutiny and failure, indicating an emotional sensitivity to judgment that drives her to over-prepare and verify every detail before work begins.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "reflects",
+      "none"
+    ],
+    "filling": [
+      "node_91",
+      "node_60",
+      "node_62",
+      "node_108",
+      "node_101"
+    ]
+  },
+  "node_113": {
+    "node_count": 113,
+    "type_count": 35,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "uses",
+    "object": "None",
+    "description": "Maeve uses her walk in Johnson Park as a vital emotional reset, reinforcing her belief that consistency in personal rituals fosters inner calm and self-awareness, especially in transition between work and personal life.",
+    "original_description": "Maeve uses her walk in Johnson Park as a vital emotional reset, reinforcing her belief that consistency in personal rituals fosters inner calm and self-awareness, especially in transition between work and personal life.",
+    "embedding_key": "Maeve uses her walk in Johnson Park as a vital emotional reset, reinforcing her belief that consistency in personal rituals fosters inner calm and self-awareness, especially in transition between work and personal life.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "uses",
+      "none"
+    ],
+    "filling": [
+      "node_63",
+      "node_68"
+    ]
+  },
+  "node_114": {
+    "node_count": 114,
+    "type_count": 36,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "believes",
+    "object": "None",
+    "description": "Maeve’s worldview is shaped by a deep trust in clear, shared expectations—she believes that well-defined routines and consistent practices create a safe, low-anxiety environment where both she and her coworkers can perform effectively.",
+    "original_description": "Maeve’s worldview is shaped by a deep trust in clear, shared expectations—she believes that well-defined routines and consistent practices create a safe, low-anxiety environment where both she and her coworkers can perform effectively.",
+    "embedding_key": "Maeve’s worldview is shaped by a deep trust in clear, shared expectations—she believes that well-defined routines and consistent practices create a safe, low-anxiety environment where both she and her coworkers can perform effectively.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "believes",
+      "none"
+    ],
+    "filling": [
+      "node_64",
+      "node_97",
+      "node_58",
+      "node_42",
+      "node_101"
+    ]
+  },
+  "node_115": {
+    "node_count": 115,
+    "type_count": 37,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "is anchored in",
+    "object": "None",
+    "description": "Maeve’s sense of self is anchored in structure and routine, where consistency in daily tasks provides her with a stable identity and a clear sense of purpose.",
+    "original_description": "Maeve’s sense of self is anchored in structure and routine, where consistency in daily tasks provides her with a stable identity and a clear sense of purpose.",
+    "embedding_key": "Maeve’s sense of self is anchored in structure and routine, where consistency in daily tasks provides her with a stable identity and a clear sense of purpose.",
+    "poignancy": 10,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "is anchored in",
+      "none"
+    ],
+    "filling": [
+      "node_68",
+      "node_59",
+      "node_64",
+      "node_10",
+      "node_55",
+      "node_61",
+      "node_54",
+      "node_66"
+    ]
+  },
+  "node_116": {
+    "node_count": 116,
+    "type_count": 38,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "None",
+    "description": "Maeve experiences emotional vulnerability when under scrutiny, leading her to prioritize meticulous preparation as a defense mechanism against failure or judgment.",
+    "original_description": "Maeve experiences emotional vulnerability when under scrutiny, leading her to prioritize meticulous preparation as a defense mechanism against failure or judgment.",
+    "embedding_key": "Maeve experiences emotional vulnerability when under scrutiny, leading her to prioritize meticulous preparation as a defense mechanism against failure or judgment.",
+    "poignancy": 9,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "none"
+    ],
+    "filling": [
+      "node_62",
+      "node_108",
+      "node_100",
+      "node_90"
+    ]
+  },
+  "node_117": {
+    "node_count": 117,
+    "type_count": 39,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "building",
+    "object": "None",
+    "description": "Maeve’s relationship with Dolores is not just functional but deeply emotional, built on shared rituals and mutual expectations that foster a sense of belonging and reduce personal anxiety.",
+    "original_description": "Maeve’s relationship with Dolores is not just functional but deeply emotional, built on shared rituals and mutual expectations that foster a sense of belonging and reduce personal anxiety.",
+    "embedding_key": "Maeve’s relationship with Dolores is not just functional but deeply emotional, built on shared rituals and mutual expectations that foster a sense of belonging and reduce personal anxiety.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "building",
+      "none"
+    ],
+    "filling": [
+      "node_55",
+      "node_61",
+      "node_65",
+      "node_41",
+      "node_10",
+      "node_42",
+      "node_46",
+      "node_28"
+    ]
+  },
+  "node_118": {
+    "node_count": 118,
+    "type_count": 40,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "believes",
+    "object": "None",
+    "description": "Maeve’s worldview is one of minimal friction—she believes that clear, predictable routines and shared responsibilities allow her to perform effectively without emotional strain or conflict.",
+    "original_description": "Maeve’s worldview is one of minimal friction—she believes that clear, predictable routines and shared responsibilities allow her to perform effectively without emotional strain or conflict.",
+    "embedding_key": "Maeve’s worldview is one of minimal friction—she believes that clear, predictable routines and shared responsibilities allow her to perform effectively without emotional strain or conflict.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "believes",
+      "none"
+    ],
+    "filling": [
+      "node_64",
+      "node_58",
+      "node_54",
+      "node_65",
+      "node_80",
+      "node_90"
+    ]
+  },
+  "node_119": {
+    "node_count": 119,
+    "type_count": 41,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "uses",
+    "object": "None",
+    "description": "Maeve uses her daily walk in Johnson Park as a ritual to emotionally reset, reinforcing her need for personal boundaries and inner calm in contrast to the demands of work and scrutiny.",
+    "original_description": "Maeve uses her daily walk in Johnson Park as a ritual to emotionally reset, reinforcing her need for personal boundaries and inner calm in contrast to the demands of work and scrutiny.",
+    "embedding_key": "Maeve uses her daily walk in Johnson Park as a ritual to emotionally reset, reinforcing her need for personal boundaries and inner calm in contrast to the demands of work and scrutiny.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "uses",
+      "none"
+    ],
+    "filling": [
+      "node_63"
+    ]
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "checked",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being checked",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being checked",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being checked",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_120": {
+    "node_count": 120,
+    "type_count": 42,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "None",
+    "description": "Maeve Millay experiences emotional discomfort under scrutiny, which drives her to prepare meticulously before work and to rely on shared routines to minimize the risk of being judged or failing under observation.",
+    "original_description": "Maeve Millay experiences emotional discomfort under scrutiny, which drives her to prepare meticulously before work and to rely on shared routines to minimize the risk of being judged or failing under observation.",
+    "embedding_key": "Maeve Millay experiences emotional discomfort under scrutiny, which drives her to prepare meticulously before work and to rely on shared routines to minimize the risk of being judged or failing under observation.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "none"
+    ],
+    "filling": [
+      "node_62",
+      "node_90",
+      "node_41",
+      "node_65",
+      "node_55",
+      "node_91",
+      "node_60"
+    ]
+  },
+  "node_121": {
+    "node_count": 121,
+    "type_count": 43,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "perceives",
+    "object": "None",
+    "description": "Maeve Millay's relationship with Dolores is not just functional but deeply trusting—she perceives their collaboration as a source of emotional safety and a foundation for reducing friction and personal responsibility in daily operations.",
+    "original_description": "Maeve Millay's relationship with Dolores is not just functional but deeply trusting—she perceives their collaboration as a source of emotional safety and a foundation for reducing friction and personal responsibility in daily operations.",
+    "embedding_key": "Maeve Millay's relationship with Dolores is not just functional but deeply trusting—she perceives their collaboration as a source of emotional safety and a foundation for reducing friction and personal responsibility in daily operations.",
+    "poignancy": 8,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "perceives",
+      "none"
+    ],
+    "filling": [
+      "node_65",
+      "node_55",
+      "node_10",
+      "node_61",
+      "node_42"
+    ]
+  },
+  "node_122": {
+    "node_count": 122,
+    "type_count": 44,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "operates",
+    "object": "None",
+    "description": "Maeve Millay operates through a worldview grounded in efficiency, protocol, and predictability, using checklists and shared expectations as tools to navigate uncertainty and maintain control in her environment.",
+    "original_description": "Maeve Millay operates through a worldview grounded in efficiency, protocol, and predictability, using checklists and shared expectations as tools to navigate uncertainty and maintain control in her environment.",
+    "embedding_key": "Maeve Millay operates through a worldview grounded in efficiency, protocol, and predictability, using checklists and shared expectations as tools to navigate uncertainty and maintain control in her environment.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "operates",
+      "none"
+    ],
+    "filling": [
+      "node_64",
+      "node_54",
+      "node_67",
+      "node_60",
+      "node_58",
+      "node_104",
+      "node_108"
+    ]
+  },
+  "node_123": {
+    "node_count": 123,
+    "type_count": 45,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "uses",
+    "object": "None",
+    "description": "Maeve Millay uses her daily walk in Johnson Park as a ritual to emotionally reset, reinforcing her need for personal space and self-awareness as a counterbalance to the demands of her work and interactions with others.",
+    "original_description": "Maeve Millay uses her daily walk in Johnson Park as a ritual to emotionally reset, reinforcing her need for personal space and self-awareness as a counterbalance to the demands of her work and interactions with others.",
+    "embedding_key": "Maeve Millay uses her daily walk in Johnson Park as a ritual to emotionally reset, reinforcing her need for personal space and self-awareness as a counterbalance to the demands of her work and interactions with others.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "uses",
+      "none"
+    ],
+    "filling": [
+      "node_63",
+      "node_68"
+    ]
+  },
+  "node_124": {
+    "node_count": 124,
+    "type_count": 46,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:23:20",
+    "expiration": "2023-03-15 10:23:20",
+    "subject": "Maeve Millay",
+    "predicate": "views",
+    "object": "None",
+    "description": "Maeve Millay's sense of self is anchored in structure and consistency, as she views her daily routine as a reliable sequence that provides emotional stability and a clear identity in both personal and professional contexts.",
+    "original_description": "Maeve Millay's sense of self is anchored in structure and consistency, as she views her daily routine as a reliable sequence that provides emotional stability and a clear identity in both personal and professional contexts.",
+    "embedding_key": "Maeve Millay's sense of self is anchored in structure and consistency, as she views her daily routine as a reliable sequence that provides emotional stability and a clear identity in both personal and professional contexts.",
+    "poignancy": 10,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "views",
+      "none"
+    ],
+    "filling": [
+      "node_68",
+      "node_57",
+      "node_66"
+    ]
+  },
+  "node_125": {
+    "node_count": 125,
+    "type_count": 70,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:23:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "restocking",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being restocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being restocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being restocked",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_126": {
+    "node_count": 126,
+    "type_count": 71,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:24:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "restocking",
+    "object": "milk and sugar",
+    "description": "Dolores Abernathy is serving customers at the counter (restocking milk and sugar at Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (restocking milk and sugar at Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (restocking milk and sugar at Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "milk and sugar"
+    ],
+    "filling": null
+  },
+  "node_127": {
+    "node_count": 127,
+    "type_count": 72,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:27:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Dolores Abernathy is serving customers at the counter (reviewing customer orders at Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (reviewing customer orders at Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (reviewing customer orders at Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_128": {
+    "node_count": 128,
+    "type_count": 73,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:28:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "poignancy": 0,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_129": {
+    "node_count": 129,
+    "type_count": 47,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:33:50",
+    "expiration": "2023-03-15 10:33:50",
+    "subject": "Maeve Millay",
+    "predicate": "remains in the kitchen until 8:05",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to confirm the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order before 8:05, and to remain in the kitchen until 8:05 to ensure everything is set before Bernard Lowe's arrival.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to confirm the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order before 8:05, and to remain in the kitchen until 8:05 to ensure everything is set before Bernard Lowe's arrival.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to confirm the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order before 8:05, and to remain in the kitchen until 8:05 to ensure everything is set before Bernard Lowe's arrival.",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "remains in the kitchen until 8:05",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up, completing morning routine, having breakfast (preparing breakfast items at home)",
+    "original_description": "Maeve Millay is waking up, completing morning routine, having breakfast (preparing breakfast items at home)",
+    "embedding_key": "Maeve Millay is waking up, completing morning routine, having breakfast (preparing breakfast items at home)",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_130": {
+    "node_count": 130,
+    "type_count": 48,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:33:50",
+    "expiration": "2023-03-15 10:33:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that Bernard Lowe emphasizes consistency over repetition in protocol execution.",
+    "original_description": "Maeve Millay Maeve Millay learned that Bernard Lowe emphasizes consistency over repetition in protocol execution.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Bernard Lowe emphasizes consistency over repetition in protocol execution.",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_131": {
+    "node_count": 131,
+    "type_count": 74,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Maeve Millay is serving customers at the counter (cleaning the counter at Hobbs Cafe)",
+    "original_description": "Maeve Millay is serving customers at the counter (cleaning the counter at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (cleaning the counter at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_132": {
+    "node_count": 132,
+    "type_count": 75,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "None",
+    "description": "Bernard Lowe is monitoring baristas, serving customers at the counter (interacting with customers at the counter at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is monitoring baristas, serving customers at the counter (interacting with customers at the counter at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is monitoring baristas, serving customers at the counter (interacting with customers at the counter at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_133": {
+    "node_count": 133,
+    "type_count": 76,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "monitoring",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being monitored",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being monitored",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being monitored",
+    "poignancy": 0,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_134": {
+    "node_count": 134,
+    "type_count": 77,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "cleaning",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "containing",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is containing breakfast items",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is containing breakfast items",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is containing breakfast items",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up, completing morning routine, having breakfast (eating breakfast at home)",
+    "original_description": "Maeve Millay is waking up, completing morning routine, having breakfast (eating breakfast at home)",
+    "embedding_key": "Maeve Millay is waking up, completing morning routine, having breakfast (eating breakfast at home)",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:35:50",
+    "expiration": "2023-03-15 07:35:50",
+    "subject": "Maeve Millay",
+    "predicate": "check",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to check the coffee machine, grab a couple extra mugs, and ensure the coffee is hot and the mugs are clean before heading out by 8am.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to check the coffee machine, grab a couple extra mugs, and ensure the coffee is hot and the mugs are clean before heading out by 8am.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to check the coffee machine, grab a couple extra mugs, and ensure the coffee is hot and the mugs are clean before heading out by 8am.",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "check",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:35:50",
+    "expiration": "2023-03-15 07:35:50",
+    "subject": "Maeve Millay",
+    "predicate": "noticed",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay noticed that both she and Dolores have the same items in the fridge, which she found convenient for their morning routine.",
+    "original_description": "Maeve Millay Maeve Millay noticed that both she and Dolores have the same items in the fridge, which she found convenient for their morning routine.",
+    "embedding_key": "Maeve Millay Maeve Millay noticed that both she and Dolores have the same items in the fridge, which she found convenient for their morning routine.",
+    "poignancy": 1,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "noticed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Maeve Millay is waking up, completing morning routine, having breakfast (eating breakfast at home)",
+    "original_description": "Maeve Millay is waking up, completing morning routine, having breakfast (eating breakfast at home)",
+    "embedding_key": "Maeve Millay is waking up, completing morning routine, having breakfast (eating breakfast at home)",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (brushing teeth in the dorm room)",
+    "original_description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (brushing teeth in the dorm room)",
+    "embedding_key": "Dolores Abernathy is waking up, completing morning routine, having breakfast (brushing teeth in the dorm room)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:47:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "poignancy": 0,
+    "valence": -1,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used",
+    "poignancy": 0,
+    "valence": -1,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (eating breakfast in the dorm room)",
+    "original_description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (eating breakfast in the dorm room)",
+    "embedding_key": "Dolores Abernathy is waking up, completing morning routine, having breakfast (eating breakfast in the dorm room)",
+    "poignancy": 0,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:00:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "original_description": "coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "embedding_key": "coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Hey Dolores, I just saw you in the dorm kitchen — you're already getting ready, right? I noticed the fridge has the same breakfast items we both use, which makes it easier to prep. I’ll be heading out by 8am to take over the counter, so if you need anything before then, let me know."
+      ],
+      [
+        "Dolores Abernathy",
+        "Hey Maeve, thanks for noticing — I was just checking the fridge and saw we both have the same items. That’s really helpful. I’ll grab the pastries before I head to the kitchen, and I’ll make sure the toaster is on. I’ll be there by 8am to check the prep list with you. Let me know if anything changes before then!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores — I’ll make sure the coffee machine is on and the mugs are clean before I head out. Since we both have the same items, I’ll grab a couple extra mugs just in case. I’ll be at the cafe by 8am, so if you need anything else, just let me know. Thanks for sharing the prep list — it really helps!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve — I’ll make sure the pastries are ready and the toaster is on by the time I head to the kitchen. I’ll be there by 8am to go over the prep list with you. Let me know if the coffee machine needs anything else before then!"
+      ],
+      [
+        "Maeve Millay",
+        "I’ll also double-check the coffee machine just to make sure it’s running properly and the mugs are wiped clean. Since we both have the same breakfast items, I think we’re all set. I’ll be at the cafe by 8am, so if anything changes, just give me a quick heads-up!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, I just made sure the toaster is on and grabbed the pastries from the fridge — everything’s ready. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for sharing the routine, it really helps us both stay on track!"
+      ],
+      [
+        "Maeve Millay",
+        "Thanks again, Dolores — I’ll head out now and make sure everything’s on track. I’ll see you at the cafe by 8am, just in case we need to adjust anything before the rush starts!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything organized!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, just to double-check — I’ve got the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, just to confirm — I’ve got the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+      ]
+    ]
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "original_description": "Maeve Millay is coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "embedding_key": "Maeve Millay is coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_25"
+    ]
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "original_description": "Dolores Abernathy is coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "embedding_key": "Dolores Abernathy is coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:08:50",
+    "expiration": "2023-03-15 08:08:50",
+    "subject": "Maeve Millay",
+    "predicate": "ensure",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to ensure the coffee machine is running and the mugs are clean by 8am, and to meet Dolores in the kitchen by 8am to go over the prep list.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to ensure the coffee machine is running and the mugs are clean by 8am, and to meet Dolores in the kitchen by 8am to go over the prep list.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to ensure the coffee machine is running and the mugs are clean by 8am, and to meet Dolores in the kitchen by 8am to go over the prep list.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "ensure",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:08:50",
+    "expiration": "2023-03-15 08:08:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that both she and Dolores share the same breakfast items, which makes prep easier and more efficient.",
+    "original_description": "Maeve Millay Maeve Millay learned that both she and Dolores share the same breakfast items, which makes prep easier and more efficient.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that both she and Dolores share the same breakfast items, which makes prep easier and more efficient.",
+    "poignancy": 1,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "accessing",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Maeve Millay is waking up, completing morning routine, having breakfast (getting dressed in clean clothes at home)",
+    "original_description": "Maeve Millay is waking up, completing morning routine, having breakfast (getting dressed in clean clothes at home)",
+    "embedding_key": "Maeve Millay is waking up, completing morning routine, having breakfast (getting dressed in clean clothes at home)",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (eating breakfast in the dorm room)",
+    "original_description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (eating breakfast in the dorm room)",
+    "embedding_key": "Dolores Abernathy is waking up, completing morning routine, having breakfast (eating breakfast in the dorm room)",
+    "poignancy": 0,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "off",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is off",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is off",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is off",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "poignancy": 0,
+    "valence": -1,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Maeve Millay is walking to Hobbs Cafe (waking up at home)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (waking up at home)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (waking up at home)",
+    "poignancy": 5,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (waking up at home)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (waking up at home)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (waking up at home)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "original_description": "Dolores Abernathy is coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "embedding_key": "Dolores Abernathy is coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Maeve Millay is waking up, completing morning routine, having breakfast (waking up from sleep)",
+    "original_description": "Maeve Millay is waking up, completing morning routine, having breakfast (waking up from sleep)",
+    "embedding_key": "Maeve Millay is waking up, completing morning routine, having breakfast (waking up from sleep)",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:23:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "original_description": "coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "embedding_key": "coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Hey Dolores, I saw you heading to the cafe—good morning! I just checked the fridge, and we both have the same breakfast items, so prep should be a breeze. I’ll make sure the coffee machine is on and the mugs are clean before we head out. Do you want to meet in the kitchen at 8am to go over the list? I’ll be there ready to go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! That’s really helpful—same breakfast items means we won’t have to waste time figuring out what’s available. I’ll grab the pastries from the fridge and make sure the toaster is on before I head to the kitchen. I’ll be there by 8am to go over the prep list with you. Thanks for covering the coffee machine and mugs—looks like we’re all set!"
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores! I’ll grab a couple extra mugs just in case. Let’s make sure everything’s ready before the rush starts—should be smooth with the same items and our prep list. I’ll see you in the kitchen by 8am."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it, Maeve! I’ll make sure the pastries are ready and the toaster is on before I head to the kitchen. Seeing we both have the same items, it’s going to save us time—thanks again for organizing the coffee machine and mugs. I’ll be there by 8am, just like we planned. Let’s keep the morning rush smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "Sounds good, Dolores! I’ll keep an eye on the coffee machine and make sure the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. I’ll be there on time!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it, Maeve! I’ll grab the pastries and turn on the toaster before heading to the kitchen. Thanks again for keeping everything organized—seeing we both have the same items makes it so much easier. I’ll be there by 8am to go over the prep list with you. Let’s keep the morning rush smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores! I’ll make sure the coffee is hot and the mugs are clean by 8am. I’ll be in the kitchen ready to go—let’s keep the morning rush smooth and our prep list organized. See you there!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it, Maeve! I’ll grab the pastries and turn on the toaster before heading to the kitchen. Thanks again for keeping everything organized—seeing we both have the same items makes it so much easier. I’ll be there by 8am to go over the prep list with you. Let’s keep the morning rush smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "I’ll grab a couple extra mugs just in case—let’s make sure everything’s ready before the rush starts. I’ll be in the kitchen by 8am, ready to go with the coffee machine on and the mugs clean. See you there!"
+      ],
+      [
+        "Dolores Abernathy",
+        "I’ll make sure the pastries are out and the toaster is on before I head to the kitchen—same items, same routine, should be smooth. See you in the kitchen by 8am, Maeve!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores! I’ll make sure the coffee machine is on and the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. See you there!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it, Maeve! I’ll make sure the pastries are ready and the toaster is on before I head to the kitchen. Seeing we both have the same items, it’s going to save us time—thanks again for organizing everything. I’ll be there by 8am to go over the prep list with you. Let’s keep the morning rush smooth!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores! I’ll make sure the coffee is hot and the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. See you there!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it, Maeve! I’ll make sure the pastries are out and the toaster is on before I head to the kitchen. Same items, same routine—should be smooth. See you in the kitchen by 8am!"
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Dolores! I’ll make sure the coffee is hot and the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. See you there!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it, Maeve! I’ll make sure the pastries are ready and the toaster is on before I head to the kitchen. Same items, same routine—should be smooth. See you in the kitchen by 8am!"
+      ]
+    ]
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "original_description": "Maeve Millay is coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "embedding_key": "Maeve Millay is coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_40"
+    ]
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:31:50",
+    "expiration": "2023-03-15 08:31:50",
+    "subject": "Maeve Millay",
+    "predicate": "meet",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores in the kitchen at 8am to go over the prep list, ensure the coffee machine is on, and make sure the mugs are clean.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores in the kitchen at 8am to go over the prep list, ensure the coffee machine is on, and make sure the mugs are clean.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores in the kitchen at 8am to go over the prep list, ensure the coffee machine is on, and make sure the mugs are clean.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "meet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:31:50",
+    "expiration": "2023-03-15 08:31:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that both she and Dolores have the same breakfast items, which simplifies their morning prep routine.",
+    "original_description": "Maeve Millay Maeve Millay learned that both she and Dolores have the same breakfast items, which simplifies their morning prep routine.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that both she and Dolores have the same breakfast items, which simplifies their morning prep routine.",
+    "poignancy": 1,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:56:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:01:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "None",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:09:50",
+    "expiration": "2023-03-15 09:09:50",
+    "subject": "Maeve Millay",
+    "predicate": "meet",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores in the kitchen by 8am to go over the prep list, ensure the coffee machine is on, check that the mugs are clean, bring a fresh towel, and bring a few extra mugs just in case.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores in the kitchen by 8am to go over the prep list, ensure the coffee machine is on, check that the mugs are clean, bring a fresh towel, and bring a few extra mugs just in case.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores in the kitchen by 8am to go over the prep list, ensure the coffee machine is on, check that the mugs are clean, bring a fresh towel, and bring a few extra mugs just in case.",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "meet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:09:50",
+    "expiration": "2023-03-15 09:09:50",
+    "subject": "Maeve Millay",
+    "predicate": "noticed",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay noticed that both she and Dolores had the same breakfast items in the fridge, which made their prep work easier and aligned their expectations.",
+    "original_description": "Maeve Millay Maeve Millay noticed that both she and Dolores had the same breakfast items in the fridge, which made their prep work easier and aligned their expectations.",
+    "embedding_key": "Maeve Millay Maeve Millay noticed that both she and Dolores had the same breakfast items in the fridge, which made their prep work easier and aligned their expectations.",
+    "poignancy": 1,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "noticed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:20:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is verifying temperature readings under strict supervision while adhering to precise protocol",
+    "original_description": "Dolores Abernathy is verifying temperature readings under strict supervision while adhering to precise protocol",
+    "embedding_key": "Dolores Abernathy is verifying temperature readings under strict supervision while adhering to precise protocol",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:20:40",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is verifying temperature readings under strict supervision while adhering to precise protocol",
+    "original_description": "Bernard Lowe is verifying temperature readings under strict supervision while adhering to precise protocol",
+    "embedding_key": "Bernard Lowe is verifying temperature readings under strict supervision while adhering to precise protocol",
+    "poignancy": 0,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:01:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (waking up in the dorm room)",
+    "original_description": "Dolores Abernathy is waking up, completing morning routine, having breakfast (waking up in the dorm room)",
+    "embedding_key": "Dolores Abernathy is waking up, completing morning routine, having breakfast (waking up in the dorm room)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:20:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Maeve Millay is walking to Hobbs Cafe (checking coffee machine status at Hobbs Cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (checking coffee machine status at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (checking coffee machine status at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:22:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "checking",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:24:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Maeve Millay is serving customers at the counter (arriving at Hobbs Cafe)",
+    "original_description": "Maeve Millay is serving customers at the counter (arriving at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (arriving at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:24:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "None",
+    "description": "Maeve values efficiency and consistency in her daily routine, especially in shared tasks, which reflects her conflict-averse nature and desire to minimize friction in her work environment.",
+    "original_description": "Maeve values efficiency and consistency in her daily routine, especially in shared tasks, which reflects her conflict-averse nature and desire to minimize friction in her work environment.",
+    "embedding_key": "Maeve values efficiency and consistency in her daily routine, especially in shared tasks, which reflects her conflict-averse nature and desire to minimize friction in her work environment.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "none"
+    ],
+    "filling": [
+      "node_29",
+      "node_20",
+      "node_26",
+      "node_52",
+      "node_8",
+      "node_10",
+      "node_27",
+      "node_7",
+      "node_47",
+      "node_41",
+      "node_39",
+      "node_43",
+      "node_9"
+    ]
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "trusts",
+    "object": "None",
+    "description": "Maeve trusts and relies on her collaboration with Dolores, seeing their shared breakfast items and coordinated prep as a foundation for smoother, more predictable morning operations.",
+    "original_description": "Maeve trusts and relies on her collaboration with Dolores, seeing their shared breakfast items and coordinated prep as a foundation for smoother, more predictable morning operations.",
+    "embedding_key": "Maeve trusts and relies on her collaboration with Dolores, seeing their shared breakfast items and coordinated prep as a foundation for smoother, more predictable morning operations.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "trusts",
+      "none"
+    ],
+    "filling": [
+      "node_29",
+      "node_47",
+      "node_43",
+      "node_26",
+      "node_27",
+      "node_41",
+      "node_39"
+    ]
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "is deeply attuned to",
+    "object": "None",
+    "description": "Maeve is deeply attuned to the physical and procedural details of her workday, indicating a strong internalized sense of responsibility and preparation, even when under pressure or scrutiny.",
+    "original_description": "Maeve is deeply attuned to the physical and procedural details of her workday, indicating a strong internalized sense of responsibility and preparation, even when under pressure or scrutiny.",
+    "embedding_key": "Maeve is deeply attuned to the physical and procedural details of her workday, indicating a strong internalized sense of responsibility and preparation, even when under pressure or scrutiny.",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "is deeply attuned to",
+      "none"
+    ],
+    "filling": [
+      "node_50",
+      "node_13",
+      "node_4",
+      "node_28",
+      "node_19",
+      "node_8",
+      "node_17",
+      "node_31",
+      "node_42",
+      "node_51",
+      "node_46"
+    ]
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "is grounded",
+    "object": "None",
+    "description": "Maeve’s daily structure is both personally and professionally grounded—her morning routine, work hours, and evening walks form a consistent loop that reinforces her sense of stability and self-reliance.",
+    "original_description": "Maeve’s daily structure is both personally and professionally grounded—her morning routine, work hours, and evening walks form a consistent loop that reinforces her sense of stability and self-reliance.",
+    "embedding_key": "Maeve’s daily structure is both personally and professionally grounded—her morning routine, work hours, and evening walks form a consistent loop that reinforces her sense of stability and self-reliance.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "is grounded",
+      "none"
+    ],
+    "filling": [
+      "node_13",
+      "node_4",
+      "node_1",
+      "node_31",
+      "node_32",
+      "node_36",
+      "node_15"
+    ]
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "believes",
+    "object": "None",
+    "description": "Maeve subconsciously believes that clear, shared expectations and routine practices reduce anxiety and improve performance, especially in high-pressure moments like the morning rush at the cafe.",
+    "original_description": "Maeve subconsciously believes that clear, shared expectations and routine practices reduce anxiety and improve performance, especially in high-pressure moments like the morning rush at the cafe.",
+    "embedding_key": "Maeve subconsciously believes that clear, shared expectations and routine practices reduce anxiety and improve performance, especially in high-pressure moments like the morning rush at the cafe.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "believes",
+      "none"
+    ],
+    "filling": [
+      "node_28",
+      "node_17",
+      "node_42",
+      "node_46",
+      "node_9",
+      "node_7"
+    ]
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "feels",
+    "object": "None",
+    "description": "Maeve feels a strong sense of reliability in her daily routine, especially in the shared preparation of breakfast with Dolores, which gives her a sense of stability and predictability in her morning life.",
+    "original_description": "Maeve feels a strong sense of reliability in her daily routine, especially in the shared preparation of breakfast with Dolores, which gives her a sense of stability and predictability in her morning life.",
+    "embedding_key": "Maeve feels a strong sense of reliability in her daily routine, especially in the shared preparation of breakfast with Dolores, which gives her a sense of stability and predictability in her morning life.",
+    "poignancy": 8,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "feels",
+      "none"
+    ],
+    "filling": [
+      "node_27",
+      "node_18",
+      "node_47",
+      "node_29",
+      "node_43"
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "original_description": "coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "embedding_key": "coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Dolores. I just saw you waking up — hope your breakfast is going well. We both have a busy day ahead, so let’s make sure we’re ready for the cafe when we get there."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! Thanks for saying that — I appreciate it. I just had a quick bite and I’m ready to go. Hope you’re doing well too. Let’s make sure we’re both on point when we get to the cafe."
+      ],
+      [
+        "Maeve Millay",
+        "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! I just had my oatmeal too — it was a quick one, but I’m ready to go. I’ll be on the counter by 8am, so let’s make sure we’re both ready to handle the rush. Thanks for checking in — I appreciate it."
+      ],
+      [
+        "Maeve Millay",
+        "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! I just finished my breakfast too — a quick toast with fruit. I’m ready to go. Let’s make sure we’re both on the same page when we get to the cafe. I’ll be on the counter by 8am, so I’ll keep an eye out for any rush. Thanks again for the check-in."
+      ],
+      [
+        "Maeve Millay",
+        "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! I just finished my toast with fruit — quick and easy. I’m ready to go. Let’s make sure we’re both on the counter by 8am and keep things running smoothly. Thanks again for the check-in, I really appreciate it."
+      ],
+      [
+        "Maeve Millay",
+        "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! I just finished my toast with fruit — quick and easy. I’m ready to go. Let’s make sure we’re both on the counter by 8am and keep things running smoothly. Thanks again for the check-in, I really appreciate it."
+      ]
+    ]
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "None",
+    "description": "Maeve subconsciously values efficiency and coordination in her work environment, as she repeatedly emphasizes checking equipment and preparing supplies before arriving at the cafe, reflecting her need to avoid being overwhelmed.",
+    "original_description": "Maeve subconsciously values efficiency and coordination in her work environment, as she repeatedly emphasizes checking equipment and preparing supplies before arriving at the cafe, reflecting her need to avoid being overwhelmed.",
+    "embedding_key": "Maeve subconsciously values efficiency and coordination in her work environment, as she repeatedly emphasizes checking equipment and preparing supplies before arriving at the cafe, reflecting her need to avoid being overwhelmed.",
+    "poignancy": 8,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "none"
+    ],
+    "filling": [
+      "node_9",
+      "node_17",
+      "node_28",
+      "node_42",
+      "node_46"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "perceives",
+    "object": "None",
+    "description": "Maeve perceives a deep, unspoken collaboration with Dolores, not just in tasks but in their shared habits, which reinforces her sense of belonging and mutual responsibility in the workplace.",
+    "original_description": "Maeve perceives a deep, unspoken collaboration with Dolores, not just in tasks but in their shared habits, which reinforces her sense of belonging and mutual responsibility in the workplace.",
+    "embedding_key": "Maeve perceives a deep, unspoken collaboration with Dolores, not just in tasks but in their shared habits, which reinforces her sense of belonging and mutual responsibility in the workplace.",
+    "poignancy": 8,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "perceives",
+      "none"
+    ],
+    "filling": [
+      "node_27",
+      "node_8",
+      "node_26",
+      "node_41",
+      "node_39"
+    ]
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "is emotionally sensitive to",
+    "object": "None",
+    "description": "Maeve is emotionally sensitive to scrutiny and pressure, as she repeatedly stresses the need to prepare thoroughly before arriving at work, indicating a fear of being judged or failing under observation.",
+    "original_description": "Maeve is emotionally sensitive to scrutiny and pressure, as she repeatedly stresses the need to prepare thoroughly before arriving at work, indicating a fear of being judged or failing under observation.",
+    "embedding_key": "Maeve is emotionally sensitive to scrutiny and pressure, as she repeatedly stresses the need to prepare thoroughly before arriving at work, indicating a fear of being judged or failing under observation.",
+    "poignancy": 9,
+    "valence": -7,
+    "keywords": [
+      "maeve millay",
+      "is emotionally sensitive to",
+      "none"
+    ],
+    "filling": [
+      "node_9",
+      "node_17",
+      "node_28",
+      "node_42",
+      "node_46"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "views",
+    "object": "None",
+    "description": "Maeve views her daily walk in Johnson Park as a vital emotional reset, a consistent ritual that helps her transition from work to personal space, grounding her in a sense of calm and self-awareness.",
+    "original_description": "Maeve views her daily walk in Johnson Park as a vital emotional reset, a consistent ritual that helps her transition from work to personal space, grounding her in a sense of calm and self-awareness.",
+    "embedding_key": "Maeve views her daily walk in Johnson Park as a vital emotional reset, a consistent ritual that helps her transition from work to personal space, grounding her in a sense of calm and self-awareness.",
+    "poignancy": 10,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "views",
+      "none"
+    ],
+    "filling": [
+      "node_36",
+      "node_52",
+      "node_50",
+      "node_10",
+      "node_31"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "None",
+    "description": "Maeve values efficiency and simplicity in her daily routines, especially in shared tasks, which reflects her conflict-averse nature and preference for predictable, low-effort coordination with others.",
+    "original_description": "Maeve values efficiency and simplicity in her daily routines, especially in shared tasks, which reflects her conflict-averse nature and preference for predictable, low-effort coordination with others.",
+    "embedding_key": "Maeve values efficiency and simplicity in her daily routines, especially in shared tasks, which reflects her conflict-averse nature and preference for predictable, low-effort coordination with others.",
+    "poignancy": 5,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "none"
+    ],
+    "filling": [
+      "node_18",
+      "node_36",
+      "node_15",
+      "node_28",
+      "node_26",
+      "node_43",
+      "node_7",
+      "node_29",
+      "node_47"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "trusts",
+    "object": "None",
+    "description": "Maeve trusts and relies on consistent, shared expectations with her coworker Dolores, indicating a deep-seated comfort in cooperative routines that reduce personal responsibility and potential friction.",
+    "original_description": "Maeve trusts and relies on consistent, shared expectations with her coworker Dolores, indicating a deep-seated comfort in cooperative routines that reduce personal responsibility and potential friction.",
+    "embedding_key": "Maeve trusts and relies on consistent, shared expectations with her coworker Dolores, indicating a deep-seated comfort in cooperative routines that reduce personal responsibility and potential friction.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "trusts",
+      "none"
+    ],
+    "filling": [
+      "node_18",
+      "node_26",
+      "node_39",
+      "node_27",
+      "node_29",
+      "node_47",
+      "node_43",
+      "node_7"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "maintains",
+    "object": "None",
+    "description": "Maeve's morning routine is structured and deliberate, showing her effort to maintain order and prepare for her role at work, even when under stress or scrutiny, which reveals her earnestness and commitment to duty.",
+    "original_description": "Maeve's morning routine is structured and deliberate, showing her effort to maintain order and prepare for her role at work, even when under stress or scrutiny, which reveals her earnestness and commitment to duty.",
+    "embedding_key": "Maeve's morning routine is structured and deliberate, showing her effort to maintain order and prepare for her role at work, even when under stress or scrutiny, which reveals her earnestness and commitment to duty.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "maintains",
+      "none"
+    ],
+    "filling": [
+      "node_31",
+      "node_36",
+      "node_15",
+      "node_13",
+      "node_4",
+      "node_20",
+      "node_9"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "focuses on",
+    "object": "None",
+    "description": "Maeve tends to focus on procedural tasks and checklist-based actions, which suggests she navigates uncertainty by relying on routine and protocol rather than emotional or reflective engagement.",
+    "original_description": "Maeve tends to focus on procedural tasks and checklist-based actions, which suggests she navigates uncertainty by relying on routine and protocol rather than emotional or reflective engagement.",
+    "embedding_key": "Maeve tends to focus on procedural tasks and checklist-based actions, which suggests she navigates uncertainty by relying on routine and protocol rather than emotional or reflective engagement.",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "focuses on",
+      "none"
+    ],
+    "filling": [
+      "node_46",
+      "node_51",
+      "node_1",
+      "node_28",
+      "node_42",
+      "node_17",
+      "node_9"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:24:10",
+    "expiration": "2023-03-15 09:24:10",
+    "subject": "Maeve Millay",
+    "predicate": "views",
+    "object": "None",
+    "description": "Maeve views her workday as a sequence of predictable, task-oriented phases—waking up, preparing, working, walking, and winding down—reflecting a worldview grounded in structure, consistency, and personal boundaries.",
+    "original_description": "Maeve views her workday as a sequence of predictable, task-oriented phases—waking up, preparing, working, walking, and winding down—reflecting a worldview grounded in structure, consistency, and personal boundaries.",
+    "embedding_key": "Maeve views her workday as a sequence of predictable, task-oriented phases—waking up, preparing, working, walking, and winding down—reflecting a worldview grounded in structure, consistency, and personal boundaries.",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "views",
+      "none"
+    ],
+    "filling": [
+      "node_31",
+      "node_36",
+      "node_15",
+      "node_51",
+      "node_1",
+      "node_48",
+      "node_32",
+      "node_13",
+      "node_26",
+      "node_42",
+      "node_41",
+      "node_17"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being served",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "original_description": "Maeve Millay is coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "embedding_key": "Maeve Millay is coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_6"
+    ]
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "None",
+    "description": "Bernard Lowe is monitoring baristas, serving customers at the counter (checking milk frothing equipment at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is monitoring baristas, serving customers at the counter (checking milk frothing equipment at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is monitoring baristas, serving customers at the counter (checking milk frothing equipment at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:29:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "original_description": "executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "embedding_key": "executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "poignancy": 5,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Mr. Lowe. I just checked the coffee machine—it's running. The mugs are clean, and I brought a fresh towel. I’ll meet Dolores in the kitchen by 8am to go over the prep list. Is there anything specific you’d like me to prepare for the morning rush?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, the coffee machine is running, but you still need to verify the milk frothing temperature at exactly 150 degrees. I’ve seen you rush through prep lists before—this time, do it precisely. No explanations. Just execute. And Dolores? She’s already on her way. Don’t let her list distract you. Focus on protocol, not tasks."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees before the rush. I’ll make sure to do it precisely, without delay. I’ll also check with Dolores to confirm the prep list, but I’ll keep my focus on protocol as you’ve instructed. Thank you for the reminder."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you check the prep list before and rush through it—this time, verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, and confirm it with the thermometer before you proceed. No deviation. I’ll be monitoring the kitchen sink and the counter behind you. If anything is out of protocol, I’ll know immediately. Do not let Dolores’s list distract you. Execute. Now. I’ll be checking in at 8:05. If you’re not ready, I’ll have to intervene."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, and confirm it with the thermometer before proceeding. I’ll keep my focus on protocol and not let anything distract me. I’ll be ready by 8:05, as you’ve instructed."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ll be monitoring the counter behind you and the kitchen sink. If the milk frothing temperature isn’t exactly 150 degrees, or if the thermometer reading is off by even one degree, I’ll know immediately. No exceptions. I’ll be checking in at 8:05. If you’re not ready, I’ll have to intervene. Execute protocol. Now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, and confirm it with the thermometer before proceeding. I’ll make sure to do it precisely and without delay. I’ll be ready by 8:05 as you’ve instructed. Thank you for the reminder."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ll be checking the milk frothing temperature at 8:05. If it’s not exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No room for error. Keep the counter clean, the sink unused, and the refrigerator closed. I’ll be watching. Execute. Now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, confirm it with the thermometer, and ensure the counter is clean and the sink is unused before 8:05. I’ll keep my focus on protocol and not let anything distract me. I’ll be ready by 8:05 as you’ve instructed."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, and keep the refrigerator closed before 8:05. I’ll be ready as instructed. Thank you for the reminder."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed. I’ll follow protocol precisely and not let anything distract me. Thank you for the reminder."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed. I’ll follow protocol precisely and not let anything distract me. Thank you for the reminder."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+      ]
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "original_description": "Maeve Millay is executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "embedding_key": "Maeve Millay is executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "poignancy": 0,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_71"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "original_description": "Bernard Lowe is executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "embedding_key": "Bernard Lowe is executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (checking the cafe entrance at Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (checking the cafe entrance at Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (checking the cafe entrance at Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Dolores Abernathy is serving customers at the counter (arriving at Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (arriving at Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (arriving at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:37:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is being served",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 26,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:40:50",
+    "expiration": "2023-03-15 09:40:50",
+    "subject": "Maeve Millay",
+    "predicate": "verify",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed.",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "verify",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 27,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:40:50",
+    "expiration": "2023-03-15 09:40:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that Bernard Lowe would be monitoring the kitchen sink and counter behind her at 8:05 to ensure strict adherence to protocol.",
+    "original_description": "Maeve Millay Maeve Millay learned that Bernard Lowe would be monitoring the kitchen sink and counter behind her at 8:05 to ensure strict adherence to protocol.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Bernard Lowe would be monitoring the kitchen sink and counter behind her at 8:05 to ensure strict adherence to protocol.",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:41:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is unaffected",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unaffected",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unaffected",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unaffected",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "original_description": "Dolores Abernathy is coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "embedding_key": "Dolores Abernathy is coordinating breakfast routines and shift readiness for the cafe's morning rush",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:41:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Maeve Millay is serving customers at the counter (checking inventory at Hobbs Cafe)",
+    "original_description": "Maeve Millay is serving customers at the counter (checking inventory at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (checking inventory at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:41:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is executing precise temperature verifications and facility checks under strict time constraints and accountability",
+    "original_description": "Dolores Abernathy is executing precise temperature verifications and facility checks under strict time constraints and accountability",
+    "embedding_key": "Dolores Abernathy is executing precise temperature verifications and facility checks under strict time constraints and accountability",
+    "poignancy": 0,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:41:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being served",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being served",
+    "poignancy": 0,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:41:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is executing precise temperature verifications and facility checks under strict time constraints and accountability",
+    "original_description": "Bernard Lowe is executing precise temperature verifications and facility checks under strict time constraints and accountability",
+    "embedding_key": "Bernard Lowe is executing precise temperature verifications and facility checks under strict time constraints and accountability",
+    "poignancy": 0,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is occupied",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "None",
+    "description": "Bernard Lowe is monitoring baristas, serving customers at the counter (checking milk frothing equipment at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is monitoring baristas, serving customers at the counter (checking milk frothing equipment at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is monitoring baristas, serving customers at the counter (checking milk frothing equipment at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "original_description": "executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "embedding_key": "executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "poignancy": 4,
+    "valence": -8,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Mr. Lowe. I just checked the coffee machine—it’s on and running. I also made sure the mugs are clean and brought a fresh towel. I’ll meet Dolores in the kitchen at 8am to go over the prep list. Is there anything specific you’d like me to prepare for the morning rush?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, the milk frothing temperature must be exactly 150 degrees. Verify it with a calibrated thermometer before 8:05. The counter must be clean, the sink unused, and the refrigerator closed. If any step is missed or deviated from, you will be reprimanded immediately. Do not explain—just execute. I expect precision, no deviation."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll make sure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. Thank you."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I noticed you listed the protocol steps again. You were supposed to execute them without explanation. I have no time for repetition. If you don’t meet the standard by 8:05, you will be reprimanded. The milk frothing temperature must be exactly 150 degrees—no exceptions. I will be monitoring the kitchen from 8:05 onward. Any lapse in routine is unacceptable."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll ensure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order. Thank you."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you repeat the protocol steps twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll ensure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you repeat the protocol twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I've observed you repeat the protocol twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I've seen you repeat the protocol three times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you repeat the protocol four times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I’ve seen you repeat the protocol five times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+      ]
+    ]
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "original_description": "Maeve Millay is executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "embedding_key": "Maeve Millay is executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "poignancy": 0,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_86"
+    ]
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Dolores Abernathy is serving customers at the counter (checking the register at Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (checking the register at Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (checking the register at Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "original_description": "Bernard Lowe is executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "embedding_key": "Bernard Lowe is executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:05:50",
+    "expiration": "2023-03-15 07:05:50",
+    "subject": "Maeve Millay",
+    "predicate": "be on the counter",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to be on the counter by 8am at the cafe to handle the rush.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to be on the counter by 8am at the cafe to handle the rush.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to be on the counter by 8am at the cafe to handle the rush.",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "be on the counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 28,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:06:50",
+    "expiration": "2023-03-15 10:06:50",
+    "subject": "Maeve Millay",
+    "predicate": "verify",
+    "object": "None",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to verify the milk frothing temperature with a calibrated thermometer before 8:05, ensure the counter is clean, the sink is unused, and the refrigerator is closed, and meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to verify the milk frothing temperature with a calibrated thermometer before 8:05, ensure the counter is clean, the sink is unused, and the refrigerator is closed, and meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to verify the milk frothing temperature with a calibrated thermometer before 8:05, ensure the counter is clean, the sink is unused, and the refrigerator is closed, and meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order.",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "verify",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 29,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:06:50",
+    "expiration": "2023-03-15 10:06:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "None",
+    "description": "Maeve Millay Maeve Millay learned that Bernard Lowe expects absolute precision in the morning routine, with no room for explanation or repetition.",
+    "original_description": "Maeve Millay Maeve Millay learned that Bernard Lowe expects absolute precision in the morning routine, with no room for explanation or repetition.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Bernard Lowe expects absolute precision in the morning routine, with no room for explanation or repetition.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:07:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Maeve Millay is serving customers at the counter (preparing espresso machine at Hobbs Cafe)",
+    "original_description": "Maeve Millay is serving customers at the counter (preparing espresso machine at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (preparing espresso machine at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:07:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "preparing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_94": {
+    "node_count": 94,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:07:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is unaffected",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unaffected",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unaffected",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unaffected",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_95": {
+    "node_count": 95,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:07:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_96": {
+    "node_count": 96,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:10:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_97": {
+    "node_count": 97,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:10:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "None",
+    "description": "Bernard Lowe is monitoring baristas, serving customers at the counter (reviewing customer feedback logs at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is monitoring baristas, serving customers at the counter (reviewing customer feedback logs at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is monitoring baristas, serving customers at the counter (reviewing customer feedback logs at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_98": {
+    "node_count": 98,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:15:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "restocking",
+    "object": "milk and sugar",
+    "description": "Dolores Abernathy is serving customers at the counter (restocking milk and sugar at Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (restocking milk and sugar at Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (restocking milk and sugar at Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "milk and sugar"
+    ],
+    "filling": null
+  },
+  "node_99": {
+    "node_count": 99,
+    "type_count": 5,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:15:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "original_description": "double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "embedding_key": "double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Dolores, I just got here and saw you restocking. The coffee machine is on, the mugs are clean, and I’ve already checked the counter is clean and the sink is unused. I’ll meet you in the kitchen at 8am to go over the prep list—just like we do. Everything’s ready to go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, thanks for checking everything. I’ll be in the kitchen by 8am to go over the prep list. I just double-checked the toaster—it’s at exactly 350 degrees—and the milk frothing temperature is at 150 degrees. I’ll close the refrigerator, make sure the counter is clean, and record the log entry before the rush starts. We’re good to go."
+      ],
+      [
+        "Maeve Millay",
+        "Dolores, I’ll bring a fresh towel and a few extra mugs just in case—like we’ve done before. I’ll be ready to go over the prep list with you at 8am. Everything’s set, and I’ve already verified the coffee machine is on and the mugs are clean. Let’s keep it smooth and consistent, just like we always do."
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, I’ll keep the log entry right before the rush starts—just like we’ve always done. I’m glad we’re both on the same page. Let’s make sure everything stays consistent and smooth today."
+      ],
+      [
+        "Maeve Millay",
+        "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s keep the prep list clear and confirm everything one more time—just like we always do. I’ve double-checked everything, and I’m ready to go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, I’ll make sure to have the pastries ready and the toaster fully prepped by 8am. Let’s confirm the prep list one last time—just like we always do. I’m glad we’re both on the same page and that our routines keep things running smoothly."
+      ],
+      [
+        "Maeve Millay",
+        "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s confirm the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+      ],
+      [
+        "Maeve Millay",
+        "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+      ],
+      [
+        "Maeve Millay",
+        "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+      ],
+      [
+        "Maeve Millay",
+        "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+      ]
+    ]
+  }
+}

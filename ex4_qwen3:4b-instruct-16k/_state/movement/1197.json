@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "👀🍳",
+      "description": "monitoring baristas, serving customers at the counter (observing barista performance at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I just got here and saw you restocking. The coffee machine is on, the mugs are clean, and I’ve already checked the counter is clean and the sink is unused. I’ll meet you in the kitchen at 8am to go over the prep list—just like we do. Everything’s ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, thanks for checking everything. I’ll be in the kitchen by 8am to go over the prep list. I just double-checked the toaster—it’s at exactly 350 degrees—and the milk frothing temperature is at 150 degrees. I’ll close the refrigerator, make sure the counter is clean, and record the log entry before the rush starts. We’re good to go."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll bring a fresh towel and a few extra mugs just in case—like we’ve done before. I’ll be ready to go over the prep list with you at 8am. Everything’s set, and I’ve already verified the coffee machine is on and the mugs are clean. Let’s keep it smooth and consistent, just like we always do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll keep the log entry right before the rush starts—just like we’ve always done. I’m glad we’re both on the same page. Let’s make sure everything stays consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s keep the prep list clear and confirm everything one more time—just like we always do. I’ve double-checked everything, and I’m ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll make sure to have the pastries ready and the toaster fully prepped by 8am. Let’s confirm the prep list one last time—just like we always do. I’m glad we’re both on the same page and that our routines keep things running smoothly."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s confirm the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "double-checking coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150, and confirming prep list before 8am @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I just got here and saw you restocking. The coffee machine is on, the mugs are clean, and I’ve already checked the counter is clean and the sink is unused. I’ll meet you in the kitchen at 8am to go over the prep list—just like we do. Everything’s ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, thanks for checking everything. I’ll be in the kitchen by 8am to go over the prep list. I just double-checked the toaster—it’s at exactly 350 degrees—and the milk frothing temperature is at 150 degrees. I’ll close the refrigerator, make sure the counter is clean, and record the log entry before the rush starts. We’re good to go."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll bring a fresh towel and a few extra mugs just in case—like we’ve done before. I’ll be ready to go over the prep list with you at 8am. Everything’s set, and I’ve already verified the coffee machine is on and the mugs are clean. Let’s keep it smooth and consistent, just like we always do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll keep the log entry right before the rush starts—just like we’ve always done. I’m glad we’re both on the same page. Let’s make sure everything stays consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s keep the prep list clear and confirm everything one more time—just like we always do. I’ve double-checked everything, and I’m ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll make sure to have the pastries ready and the toaster fully prepped by 8am. Let’s confirm the prep list one last time—just like we always do. I’m glad we’re both on the same page and that our routines keep things running smoothly."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s confirm the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ll be in the kitchen by 8am with the prep list and the log entry ready. Just to confirm, we’ve both double-checked everything—coffee machine, mugs, counter, sink, refrigerator, toaster at 350, milk frothing at 150. I’m confident we’re all set. Let’s keep this consistent and smooth today."
+        ],
+        [
+          "Maeve Millay",
+          "Dolores, I’ll be in the kitchen by 8am with the fresh towel and extra mugs just in case. Let’s go over the prep list one more time—everything’s set and we’re both on the same page. I’ve double-checked the coffee machine, mugs, counter, sink, and refrigerator. We’re good to go."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:18:30"
+  }
+}

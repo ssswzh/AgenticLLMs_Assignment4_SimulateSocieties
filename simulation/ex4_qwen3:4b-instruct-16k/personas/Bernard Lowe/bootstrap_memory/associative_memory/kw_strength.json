@@ -1,0 +1,30 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 28,
+    "found": 9,
+    "found it noteworthy": 3,
+    "inspecting": 2,
+    "monitor": 6,
+    "monitoring": 3,
+    "none": 28,
+    "noticed": 2,
+    "plan": 6,
+    "verify": 3
+  },
+  "kw_strength_event": {
+    "bed": 11,
+    "behind the cafe counter": 37,
+    "bernard lowe": 63,
+    "cafe customer seating": 10,
+    "cooking area": 3,
+    "desk": 5,
+    "dolores abernathy": 31,
+    "espresso machine at hobbs cafe": 2,
+    "espresso machine status at hobbs cafe": 3,
+    "kitchen sink": 15,
+    "maeve millay": 34,
+    "milk and sugar": 4,
+    "none": 147,
+    "refrigerator": 11
+  }
+}

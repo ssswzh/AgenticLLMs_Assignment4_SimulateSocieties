@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        16
+      ],
+      "pronunciato": "🏠",
+      "description": "completing morning routine, walking to Hobbs Cafe (dressing for work at home) @ the Ville:Bernard Lowe's apartment:main room:desk",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning prep tasks and sharing responsibilities before heading to the cafe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I just woke up and was making my breakfast—same as always. I noticed we both have the same items in the fridge, which is great for the morning rush. I’ll be at the cafe by 8am, so if you’re already there, we can double-check the prep list together."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just woke up too and was making my breakfast—same routine. I see we both have the same items in the fridge, which is perfect. I’ll be at the cafe by 8am as well. Since we both have the rush to handle, maybe we can quickly go over the prep list before we head out. I’ll grab a few extra mugs and check the coffee machine just in case."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds great, Maeve. I’ll grab the pastries from the fridge while you’re checking the coffee machine. We can both make sure we have enough for the morning rush—just a quick scan of the prep list, then we’ll head out. I’ll be on the counter by 8am, so I’ll be ready to go."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs while you’re getting the pastries. We can both double-check the prep list before we head out—just a quick one, so we’re both ready by 8am. Thanks for sharing the plan, it’s really helpful."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ll grab the pastries and head to the kitchen to check the prep list with you. I’ll be right there—just need to make sure the toaster is on for the toast, and we’ll both be ready by 8am. Thanks again for coordinating, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning prep tasks and sharing responsibilities before heading to the cafe @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I just woke up and was making my breakfast—same as always. I noticed we both have the same items in the fridge, which is great for the morning rush. I’ll be at the cafe by 8am, so if you’re already there, we can double-check the prep list together."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just woke up too and was making my breakfast—same routine. I see we both have the same items in the fridge, which is perfect. I’ll be at the cafe by 8am as well. Since we both have the rush to handle, maybe we can quickly go over the prep list before we head out. I’ll grab a few extra mugs and check the coffee machine just in case."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds great, Maeve. I’ll grab the pastries from the fridge while you’re checking the coffee machine. We can both make sure we have enough for the morning rush—just a quick scan of the prep list, then we’ll head out. I’ll be on the counter by 8am, so I’ll be ready to go."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs while you’re getting the pastries. We can both double-check the prep list before we head out—just a quick one, so we’re both ready by 8am. Thanks for sharing the plan, it’s really helpful."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ll grab the pastries and head to the kitchen to check the prep list with you. I’ll be right there—just need to make sure the toaster is on for the toast, and we’ll both be ready by 8am. Thanks again for coordinating, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ve got the pastries and the toaster is on. I’ll head to the kitchen now to check the prep list with you—just need to make sure we’re both on the same page before we head out. Thanks again for being so organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll check the coffee machine now and grab a couple extra mugs. Once you have the pastries, we can quickly go over the prep list together. I’ll be right in the kitchen—just need to make sure the coffee is hot and the mugs are clean before we head out. Thanks again for being so organized!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:34:50"
+  }
+}

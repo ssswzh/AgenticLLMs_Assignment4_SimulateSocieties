@@ -1,0 +1,116 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "completing morning routine, walking to Hobbs Cafe (waking up from sleep) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        124,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating breakfast routines and shift readiness for the cafe's morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I just saw you waking up — hope your breakfast is going well. We both have a busy day ahead, so let’s make sure we’re ready for the cafe when we get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Thanks for saying that — I appreciate it. I just had a quick bite and I’m ready to go. Hope you’re doing well too. Let’s make sure we’re both on point when we get to the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just had my oatmeal too — it was a quick one, but I’m ready to go. I’ll be on the counter by 8am, so let’s make sure we’re both ready to handle the rush. Thanks for checking in — I appreciate it."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just finished my breakfast too — a quick toast with fruit. I’m ready to go. Let’s make sure we’re both on the same page when we get to the cafe. I’ll be on the counter by 8am, so I’ll keep an eye out for any rush. Thanks again for the check-in."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just finished my toast with fruit — quick and easy. I’m ready to go. Let’s make sure we’re both on the counter by 8am and keep things running smoothly. Thanks again for the check-in, I really appreciate it."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just finished my toast with fruit — quick and easy. I’m ready to go. Let’s make sure we’re both on the counter by 8am and keep things running smoothly. Thanks again for the check-in, I really appreciate it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        124,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating breakfast routines and shift readiness for the cafe's morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I just saw you waking up — hope your breakfast is going well. We both have a busy day ahead, so let’s make sure we’re ready for the cafe when we get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Thanks for saying that — I appreciate it. I just had a quick bite and I’m ready to go. Hope you’re doing well too. Let’s make sure we’re both on point when we get to the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just had my oatmeal too — it was a quick one, but I’m ready to go. I’ll be on the counter by 8am, so let’s make sure we’re both ready to handle the rush. Thanks for checking in — I appreciate it."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just finished my breakfast too — a quick toast with fruit. I’m ready to go. Let’s make sure we’re both on the same page when we get to the cafe. I’ll be on the counter by 8am, so I’ll keep an eye out for any rush. Thanks again for the check-in."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just finished my toast with fruit — quick and easy. I’m ready to go. Let’s make sure we’re both on the counter by 8am and keep things running smoothly. Thanks again for the check-in, I really appreciate it."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I just finished my breakfast too — oatmeal and fruit. I hope we can keep the flow smooth at the cafe today. I’ll be ready to handle the rush once we get there. Let’s both stay focused on the tasks and keep things running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I just finished my toast with fruit — quick and easy. I’m ready to go. Let’s make sure we’re both on the counter by 8am and keep things running smoothly. Thanks again for the check-in, I really appreciate it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:03:00"
+  }
+}

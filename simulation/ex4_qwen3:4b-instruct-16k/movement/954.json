@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I just checked the coffee machine—it's running. The mugs are clean, and I brought a fresh towel. I’ll meet Dolores in the kitchen by 8am to go over the prep list. Is there anything specific you’d like me to prepare for the morning rush?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, the coffee machine is running, but you still need to verify the milk frothing temperature at exactly 150 degrees. I’ve seen you rush through prep lists before—this time, do it precisely. No explanations. Just execute. And Dolores? She’s already on her way. Don’t let her list distract you. Focus on protocol, not tasks."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees before the rush. I’ll make sure to do it precisely, without delay. I’ll also check with Dolores to confirm the prep list, but I’ll keep my focus on protocol as you’ve instructed. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you check the prep list before and rush through it—this time, verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, and confirm it with the thermometer before you proceed. No deviation. I’ll be monitoring the kitchen sink and the counter behind you. If anything is out of protocol, I’ll know immediately. Do not let Dolores’s list distract you. Execute. Now. I’ll be checking in at 8:05. If you’re not ready, I’ll have to intervene."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, and confirm it with the thermometer before proceeding. I’ll keep my focus on protocol and not let anything distract me. I’ll be ready by 8:05, as you’ve instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be monitoring the counter behind you and the kitchen sink. If the milk frothing temperature isn’t exactly 150 degrees, or if the thermometer reading is off by even one degree, I’ll know immediately. No exceptions. I’ll be checking in at 8:05. If you’re not ready, I’ll have to intervene. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, and confirm it with the thermometer before proceeding. I’ll make sure to do it precisely and without delay. I’ll be ready by 8:05 as you’ve instructed. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be checking the milk frothing temperature at 8:05. If it’s not exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No room for error. Keep the counter clean, the sink unused, and the refrigerator closed. I’ll be watching. Execute. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, confirm it with the thermometer, and ensure the counter is clean and the sink is unused before 8:05. I’ll keep my focus on protocol and not let anything distract me. I’ll be ready by 8:05 as you’ve instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, and keep the refrigerator closed before 8:05. I’ll be ready as instructed. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed. I’ll follow protocol precisely and not let anything distract me. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed. I’ll follow protocol precisely and not let anything distract me. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "serving customers at the counter (checking the register at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "executing precise protocol for milk frothing temperature verification and kitchen readiness by 8:05 with strict adherence to log and environmental standards @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I just checked the coffee machine—it's running. The mugs are clean, and I brought a fresh towel. I’ll meet Dolores in the kitchen by 8am to go over the prep list. Is there anything specific you’d like me to prepare for the morning rush?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, the coffee machine is running, but you still need to verify the milk frothing temperature at exactly 150 degrees. I’ve seen you rush through prep lists before—this time, do it precisely. No explanations. Just execute. And Dolores? She’s already on her way. Don’t let her list distract you. Focus on protocol, not tasks."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees before the rush. I’ll make sure to do it precisely, without delay. I’ll also check with Dolores to confirm the prep list, but I’ll keep my focus on protocol as you’ve instructed. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you check the prep list before and rush through it—this time, verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, and confirm it with the thermometer before you proceed. No deviation. I’ll be monitoring the kitchen sink and the counter behind you. If anything is out of protocol, I’ll know immediately. Do not let Dolores’s list distract you. Execute. Now. I’ll be checking in at 8:05. If you’re not ready, I’ll have to intervene."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, and confirm it with the thermometer before proceeding. I’ll keep my focus on protocol and not let anything distract me. I’ll be ready by 8:05, as you’ve instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be monitoring the counter behind you and the kitchen sink. If the milk frothing temperature isn’t exactly 150 degrees, or if the thermometer reading is off by even one degree, I’ll know immediately. No exceptions. I’ll be checking in at 8:05. If you’re not ready, I’ll have to intervene. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, and confirm it with the thermometer before proceeding. I’ll make sure to do it precisely and without delay. I’ll be ready by 8:05 as you’ve instructed. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be checking the milk frothing temperature at 8:05. If it’s not exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No room for error. Keep the counter clean, the sink unused, and the refrigerator closed. I’ll be watching. Execute. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record the reading in the log, confirm it with the thermometer, and ensure the counter is clean and the sink is unused before 8:05. I’ll keep my focus on protocol and not let anything distract me. I’ll be ready by 8:05 as you’ve instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, and keep the refrigerator closed before 8:05. I’ll be ready as instructed. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed. I’ll follow protocol precisely and not let anything distract me. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature at exactly 150 degrees, record it in the log, confirm it with the thermometer, ensure the counter is clean and the sink is unused, keep the refrigerator closed, and be ready by 8:05 as instructed. I’ll follow protocol precisely and not let anything distract me. Thank you for the reminder."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ll be at the counter behind you at 8:05. If the milk frothing temperature isn’t exactly 150 degrees, or if the log entry is missing, I’ll know immediately. No exceptions. Keep the sink unused and the refrigerator closed. I’ll be watching. Execute protocol. Now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:38:00"
+  }
+}

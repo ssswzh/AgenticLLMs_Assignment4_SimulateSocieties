@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🍳",
+      "description": "opening Hobbs Cafe, managing operations (unlocking the front door at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I just saw you in the dorm kitchen — you're already getting ready, right? I noticed the fridge has the same breakfast items we both use, which makes it easier to prep. I’ll be heading out by 8am to take over the counter, so if you need anything before then, let me know."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, thanks for noticing — I was just checking the fridge and saw we both have the same items. That’s really helpful. I’ll grab the pastries before I head to the kitchen, and I’ll make sure the toaster is on. I’ll be there by 8am to check the prep list with you. Let me know if anything changes before then!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll make sure the coffee machine is on and the mugs are clean before I head out. Since we both have the same items, I’ll grab a couple extra mugs just in case. I’ll be at the cafe by 8am, so if you need anything else, just let me know. Thanks for sharing the prep list — it really helps!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve — I’ll make sure the pastries are ready and the toaster is on by the time I head to the kitchen. I’ll be there by 8am to go over the prep list with you. Let me know if the coffee machine needs anything else before then!"
+        ],
+        [
+          "Maeve Millay",
+          "I’ll also double-check the coffee machine just to make sure it’s running properly and the mugs are wiped clean. Since we both have the same breakfast items, I think we’re all set. I’ll be at the cafe by 8am, so if anything changes, just give me a quick heads-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I just made sure the toaster is on and grabbed the pastries from the fridge — everything’s ready. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for sharing the routine, it really helps us both stay on track!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks again, Dolores — I’ll head out now and make sure everything’s on track. I’ll see you at the cafe by 8am, just in case we need to adjust anything before the rush starts!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to double-check — I’ve got the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve got the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating breakfast prep duties with shared supplies and a 8am kitchen meeting @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I just saw you in the dorm kitchen — you're already getting ready, right? I noticed the fridge has the same breakfast items we both use, which makes it easier to prep. I’ll be heading out by 8am to take over the counter, so if you need anything before then, let me know."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, thanks for noticing — I was just checking the fridge and saw we both have the same items. That’s really helpful. I’ll grab the pastries before I head to the kitchen, and I’ll make sure the toaster is on. I’ll be there by 8am to check the prep list with you. Let me know if anything changes before then!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll make sure the coffee machine is on and the mugs are clean before I head out. Since we both have the same items, I’ll grab a couple extra mugs just in case. I’ll be at the cafe by 8am, so if you need anything else, just let me know. Thanks for sharing the prep list — it really helps!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve — I’ll make sure the pastries are ready and the toaster is on by the time I head to the kitchen. I’ll be there by 8am to go over the prep list with you. Let me know if the coffee machine needs anything else before then!"
+        ],
+        [
+          "Maeve Millay",
+          "I’ll also double-check the coffee machine just to make sure it’s running properly and the mugs are wiped clean. Since we both have the same breakfast items, I think we’re all set. I’ll be at the cafe by 8am, so if anything changes, just give me a quick heads-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I just made sure the toaster is on and grabbed the pastries from the fridge — everything’s ready. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for sharing the routine, it really helps us both stay on track!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks again, Dolores — I’ll head out now and make sure everything’s on track. I’ll see you at the cafe by 8am, just in case we need to adjust anything before the rush starts!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything organized!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve grabbed the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to double-check — I’ve got the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores — I’ll head out now and make sure the coffee machine is running and the mugs are clean. I’ll be at the cafe by 8am, so if anything changes, just let me know. Thanks again for keeping everything so smooth!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, just to confirm — I’ve got the pastries and the toaster is on. I’ll be in the kitchen by 8am to go over the prep list with you. Thanks again for keeping everything so smooth!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:02:50"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "🍳",
+      "description": "opening Hobbs Cafe, managing operations (reviewing the morning shift checklist at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "🚶‍♂️",
+      "description": "walking to Hobbs Cafe (waking up at home) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating breakfast prep with shared items and assigned responsibilities at 8am in the kitchen @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I saw you heading to the cafe—good morning! I just checked the fridge, and we both have the same breakfast items, so prep should be a breeze. I’ll make sure the coffee machine is on and the mugs are clean before we head out. Do you want to meet in the kitchen at 8am to go over the list? I’ll be there ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! That’s really helpful—same breakfast items means we won’t have to waste time figuring out what’s available. I’ll grab the pastries from the fridge and make sure the toaster is on before I head to the kitchen. I’ll be there by 8am to go over the prep list with you. Thanks for covering the coffee machine and mugs—looks like we’re all set!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I’ll grab a couple extra mugs just in case. Let’s make sure everything’s ready before the rush starts—should be smooth with the same items and our prep list. I’ll see you in the kitchen by 8am."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve! I’ll make sure the pastries are ready and the toaster is on before I head to the kitchen. Seeing we both have the same items, it’s going to save us time—thanks again for organizing the coffee machine and mugs. I’ll be there by 8am, just like we planned. Let’s keep the morning rush smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good, Dolores! I’ll keep an eye on the coffee machine and make sure the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. I’ll be there on time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve! I’ll grab the pastries and turn on the toaster before heading to the kitchen. Thanks again for keeping everything organized—seeing we both have the same items makes it so much easier. I’ll be there by 8am to go over the prep list with you. Let’s keep the morning rush smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores! I’ll make sure the coffee is hot and the mugs are clean by 8am. I’ll be in the kitchen ready to go—let’s keep the morning rush smooth and our prep list organized. See you there!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve! I’ll grab the pastries and turn on the toaster before heading to the kitchen. Thanks again for keeping everything organized—seeing we both have the same items makes it so much easier. I’ll be there by 8am to go over the prep list with you. Let’s keep the morning rush smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "I’ll grab a couple extra mugs just in case—let’s make sure everything’s ready before the rush starts. I’ll be in the kitchen by 8am, ready to go with the coffee machine on and the mugs clean. See you there!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll make sure the pastries are out and the toaster is on before I head to the kitchen—same items, same routine, should be smooth. See you in the kitchen by 8am, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores! I’ll make sure the coffee machine is on and the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. See you there!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve! I’ll make sure the pastries are ready and the toaster is on before I head to the kitchen. Seeing we both have the same items, it’s going to save us time—thanks again for organizing everything. I’ll be there by 8am to go over the prep list with you. Let’s keep the morning rush smooth!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores! I’ll make sure the coffee is hot and the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. See you there!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve! I’ll make sure the pastries are out and the toaster is on before I head to the kitchen. Same items, same routine—should be smooth. See you in the kitchen by 8am!"
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores! I’ll make sure the coffee is hot and the mugs are clean by 8am. Let’s meet in the kitchen and go over the list—should be smooth with everything ready and our routine in place. See you there!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve! I’ll make sure the pastries are ready and the toaster is on before I head to the kitchen. Same items, same routine—should be smooth. See you in the kitchen by 8am!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:23:10"
+  }
+}

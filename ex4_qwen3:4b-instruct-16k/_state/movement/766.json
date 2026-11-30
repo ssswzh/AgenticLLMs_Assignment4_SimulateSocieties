@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "monitoring baristas, serving customers at the counter (checking barista shift assignments at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning prep tasks with mutual confirmation of equipment checks and shared responsibilities @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I saw you heading to the cafe—great, I'm on my way too. We should meet in the kitchen by 8am to go over the prep list, make sure the coffee machine is on, and check that the mugs are clean. I noticed we both have the same breakfast items in the fridge, so that makes things easier. Just wanted to confirm we’re both on the same page before we head in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, yeah I saw you too—good to see you’re already on the same page. I just grabbed the pastries from the fridge and turned on the toaster before heading to the kitchen. The coffee machine is on, and the mugs are clean too. We’re both set. Let’s make sure we double-check the prep list by 8am, just to be safe. I’ll be there on time."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores—appreciate you double-checking everything. I’ll make sure to grab a couple extra mugs just in case. Let’s meet at the kitchen by 8am, and I’ll bring a fresh towel to wipe down the counter too. I’ll be there on time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am, ready to go over the prep list with you. Thanks for the reminder about the extra mugs and the towel—makes sense. Let’s keep things smooth and efficient, just like we’ve been doing."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with a fresh towel and a few extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning prep tasks with mutual confirmation of equipment checks and shared responsibilities @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I saw you heading to the cafe—great, I'm on my way too. We should meet in the kitchen by 8am to go over the prep list, make sure the coffee machine is on, and check that the mugs are clean. I noticed we both have the same breakfast items in the fridge, so that makes things easier. Just wanted to confirm we’re both on the same page before we head in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, yeah I saw you too—good to see you’re already on the same page. I just grabbed the pastries from the fridge and turned on the toaster before heading to the kitchen. The coffee machine is on, and the mugs are clean too. We’re both set. Let’s make sure we double-check the prep list by 8am, just to be safe. I’ll be there on time."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores—appreciate you double-checking everything. I’ll make sure to grab a couple extra mugs just in case. Let’s meet at the kitchen by 8am, and I’ll bring a fresh towel to wipe down the counter too. I’ll be there on time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am, ready to go over the prep list with you. Thanks for the reminder about the extra mugs and the towel—makes sense. Let’s keep things smooth and efficient, just like we’ve been doing."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with a fresh towel and a few extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Dolores. I’ll be in the kitchen by 8am with the fresh towel and extra mugs. Let’s keep the prep list simple and focused—just the essentials. I’ll check the coffee machine one more time before heading out, just to be safe. Thanks again for being so organized!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Maeve. I’ll be in the kitchen by 8am with the pastries and the toaster on. Let’s keep the prep list simple and focused—just the essentials. I’ll double-check the coffee machine too. Thanks for being so organized, it helps us stay on track."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:06:40"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Espresso machine is ready. But you’ve double-checked the milk frothing temperature five times already. Why? I didn’t ask for explanations. I asked for execution. Now, move on. The counter must be clean, the sink unused, and the refrigerator closed before 8:05. Any deviation—any hesitation—is a failure. I’ll be watching. And if it’s not perfect, you’ll be reprimanded immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve double-checked the milk frothing temperature with a calibrated thermometer, and it’s at 150 degrees. The counter is clean, the sink is unused, and the refrigerator is closed. I’ll meet Dolores in the kitchen by 8am to go over the prep list and confirm everything is in order before the shift starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I see you’ve gone through the same motions five times. That’s not efficiency—it’s repetition. I don’t want to hear your explanations. I want to see results. If you’re not already on the same page, you’ll be reprimanded for failing to execute without deviation. Now, go to the kitchen and confirm with Dolores that the prep list is signed off. I’ll be there at 8:05. No delays. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m already in the kitchen with Dolores. We’ve confirmed the prep list, the coffee machine is on, the mugs are clean, and I’ve brought a fresh towel and a few extra mugs just in case. Everything is set and signed off before 8:05."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you go through that same sequence five times. I don’t need repetition—I need action. If you’re not already aligned with the protocol, you’ll be reprimanded. The prep list is signed off, but I still need to see the thermometer reading logged in the journal. Confirm that with Dolores before you leave the kitchen. I’ll be there at 8:05. No exceptions."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal. The prep list is signed off, all equipment is ready, and everything is in order. I’ll be in the kitchen until 8:05 to ensure everything is set before you arrive."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, and all equipment is ready. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is in order and aligned with the protocol."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, and all equipment is ready. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is in order and aligned with the protocol."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you go through that sequence five times. I don’t need repetition—I need action. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "🍳",
+      "description": "serving customers at the counter (reviewing customer orders at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring protocol compliance through repeated verification and final confirmation of equipment readiness and temperature logging before shift start @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Espresso machine is ready. But you’ve double-checked the milk frothing temperature five times already. Why? I didn’t ask for explanations. I asked for execution. Now, move on. The counter must be clean, the sink unused, and the refrigerator closed before 8:05. Any deviation—any hesitation—is a failure. I’ll be watching. And if it’s not perfect, you’ll be reprimanded immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve double-checked the milk frothing temperature with a calibrated thermometer, and it’s at 150 degrees. The counter is clean, the sink is unused, and the refrigerator is closed. I’ll meet Dolores in the kitchen by 8am to go over the prep list and confirm everything is in order before the shift starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I see you’ve gone through the same motions five times. That’s not efficiency—it’s repetition. I don’t want to hear your explanations. I want to see results. If you’re not already on the same page, you’ll be reprimanded for failing to execute without deviation. Now, go to the kitchen and confirm with Dolores that the prep list is signed off. I’ll be there at 8:05. No delays. No excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’m already in the kitchen with Dolores. We’ve confirmed the prep list, the coffee machine is on, the mugs are clean, and I’ve brought a fresh towel and a few extra mugs just in case. Everything is set and signed off before 8:05."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you go through that same sequence five times. I don’t need repetition—I need action. If you’re not already aligned with the protocol, you’ll be reprimanded. The prep list is signed off, but I still need to see the thermometer reading logged in the journal. Confirm that with Dolores before you leave the kitchen. I’ll be there at 8:05. No exceptions."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal. The prep list is signed off, all equipment is ready, and everything is in order. I’ll be in the kitchen until 8:05 to ensure everything is set before you arrive."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, and all equipment is ready. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is in order and aligned with the protocol."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, and all equipment is ready. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is in order and aligned with the protocol."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you go through that sequence five times. I don’t need repetition—I need action. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen your diligence, but precision without purpose is still a failure. The protocol is not about repetition—it’s about consistency. If you’re not already operating with the same clarity as the rest of the team, you’ll be reprimanded. I’ll be in the kitchen at 8:05. No delays. No excuses. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I’ve confirmed with Dolores that the thermometer reading of 150 degrees is logged in the journal, the prep list is signed off, all equipment is ready, and everything is in order. I’ll remain in the kitchen until 8:05 to ensure everything is set before your arrival. Everything is aligned with the protocol and ready for your inspection."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:27:20"
+  }
+}

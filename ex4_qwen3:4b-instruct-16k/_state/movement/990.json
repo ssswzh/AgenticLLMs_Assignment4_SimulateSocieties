@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "executing precise temperature verifications and facility checks under strict time constraints and accountability @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I just arrived and saw you checking the milk frothing equipment. Everything looks set, but I wanted to confirm—have you had a chance to verify the toaster temperature yet? I’ll make sure it’s at exactly 350 degrees before the rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "No. The toaster temperature must be verified with exact figures immediately. You're not to explain—just execute. I'll check the machine myself in five minutes. Any deviation from protocol, and you'll be reprimanded."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I’ll make sure the toaster is at exactly 350 degrees and report back immediately after verification. I’ll be right here to confirm it’s set before the morning rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Move to the counter and verify the toaster temperature with the calibrated thermometer. Report back in three minutes. Any delay or deviation—immediate reprimand. I will not tolerate excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the toaster temperature—will report back in three minutes with the exact reading."
+        ],
+        [
+          "Bernard Lowe",
+          "I'll be monitoring the kitchen from 8:05 onward. Ensure the refrigerator is closed, the counter is clean, and the sink is unused. Verify the milk frothing temperature at exactly 150 degrees with the thermometer. Record the log entry immediately. Any lapse—reprimand. Move to the counter and report back in two minutes with the reading and confirmation."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the toaster temperature—will report back in three minutes with the exact reading."
+        ],
+        [
+          "Bernard Lowe",
+          "Move to the counter now. Verify the milk frothing temperature with the calibrated thermometer. Confirm it is exactly 150 degrees. Check the logbook and record the entry immediately. Ensure the counter is clean and the sink is unused. Close the refrigerator. Report back in one minute. Any deviation—immediate reprimand. I will be in the kitchen at 8:05. Do not delay."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the milk frothing temperature—will report back in one minute with the exact reading and confirmation."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're making a mess of protocol. You've been given three clear instructions—verify the toaster, verify the milk frothing temperature, and close the refrigerator. You're not to explain, you're to execute. I've already stated the consequences of deviation. I will not have a single lapse in the morning routine. Report back with the exact readings and confirmations in one minute. If you fail, you will be reprimanded immediately. I am watching. Move to the counter now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the toaster temperature—will report back in three minutes with the exact reading. I'll also check the milk frothing temperature and confirm it's at exactly 150 degrees, record the log entry, close the refrigerator, and ensure the counter is clean and the sink is unused. I'll be right here to confirm everything before the rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've already stated the protocol. You're not to list tasks or explain—they're already in the log. Execute. I will be in the kitchen at 8:05. If the milk frothing temperature is not exactly 150 degrees, the refrigerator is open, or the sink is in use, I will reprimand you immediately. Move to the counter now and verify. Report back in one minute with the reading and confirmation. Any failure—immediate reprimand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the milk frothing temperature. I'll confirm it's exactly 150 degrees, close the refrigerator, ensure the counter is clean and the sink is unused, and record the log entry immediately. I'll be right back with the exact readings and confirmations."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've given you three clear directives—verify the toaster, verify the milk frothing temperature, and close the refrigerator. You're not to list them or explain them. You're to execute. I will be in the kitchen at 8:05. If the milk frothing temperature is not exactly 150 degrees, the refrigerator is open, or the sink is in use, I will reprimand you immediately. Move to the counter now and report back with the reading and confirmation in one minute. Any failure—immediate reprimand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the milk frothing temperature. I'll confirm it's exactly 150 degrees, close the refrigerator, ensure the counter is clean and the sink is unused, and record the log entry immediately. I'll be right back with the exact readings and confirmations."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've already stated the protocol. You're not to list tasks or explain—they're already in the log. Execute. I will be in the kitchen at 8:05. If the milk frothing temperature is not exactly 150 degrees, the refrigerator is open, or the sink is in use, I will reprimand you immediately. Move to the counter now and report back with the reading and confirmation in one minute. Any failure—immediate reprimand."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "executing precise temperature verifications and facility checks under strict time constraints and accountability @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I just arrived and saw you checking the milk frothing equipment. Everything looks set, but I wanted to confirm—have you had a chance to verify the toaster temperature yet? I’ll make sure it’s at exactly 350 degrees before the rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "No. The toaster temperature must be verified with exact figures immediately. You're not to explain—just execute. I'll check the machine myself in five minutes. Any deviation from protocol, and you'll be reprimanded."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I’ll make sure the toaster is at exactly 350 degrees and report back immediately after verification. I’ll be right here to confirm it’s set before the morning rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Move to the counter and verify the toaster temperature with the calibrated thermometer. Report back in three minutes. Any delay or deviation—immediate reprimand. I will not tolerate excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the toaster temperature—will report back in three minutes with the exact reading."
+        ],
+        [
+          "Bernard Lowe",
+          "I'll be monitoring the kitchen from 8:05 onward. Ensure the refrigerator is closed, the counter is clean, and the sink is unused. Verify the milk frothing temperature at exactly 150 degrees with the thermometer. Record the log entry immediately. Any lapse—reprimand. Move to the counter and report back in two minutes with the reading and confirmation."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the toaster temperature—will report back in three minutes with the exact reading."
+        ],
+        [
+          "Bernard Lowe",
+          "Move to the counter now. Verify the milk frothing temperature with the calibrated thermometer. Confirm it is exactly 150 degrees. Check the logbook and record the entry immediately. Ensure the counter is clean and the sink is unused. Close the refrigerator. Report back in one minute. Any deviation—immediate reprimand. I will be in the kitchen at 8:05. Do not delay."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the milk frothing temperature—will report back in one minute with the exact reading and confirmation."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're making a mess of protocol. You've been given three clear instructions—verify the toaster, verify the milk frothing temperature, and close the refrigerator. You're not to explain, you're to execute. I've already stated the consequences of deviation. I will not have a single lapse in the morning routine. Report back with the exact readings and confirmations in one minute. If you fail, you will be reprimanded immediately. I am watching. Move to the counter now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the toaster temperature—will report back in three minutes with the exact reading. I'll also check the milk frothing temperature and confirm it's at exactly 150 degrees, record the log entry, close the refrigerator, and ensure the counter is clean and the sink is unused. I'll be right here to confirm everything before the rush starts."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've already stated the protocol. You're not to list tasks or explain—they're already in the log. Execute. I will be in the kitchen at 8:05. If the milk frothing temperature is not exactly 150 degrees, the refrigerator is open, or the sink is in use, I will reprimand you immediately. Move to the counter now and verify. Report back in one minute with the reading and confirmation. Any failure—immediate reprimand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the milk frothing temperature. I'll confirm it's exactly 150 degrees, close the refrigerator, ensure the counter is clean and the sink is unused, and record the log entry immediately. I'll be right back with the exact readings and confirmations."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've given you three clear directives—verify the toaster, verify the milk frothing temperature, and close the refrigerator. You're not to list them or explain them. You're to execute. I will be in the kitchen at 8:05. If the milk frothing temperature is not exactly 150 degrees, the refrigerator is open, or the sink is in use, I will reprimand you immediately. Move to the counter now and report back with the reading and confirmation in one minute. Any failure—immediate reprimand."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'll grab the calibrated thermometer right away and verify the milk frothing temperature. I'll confirm it's exactly 150 degrees, close the refrigerator, ensure the counter is clean and the sink is unused, and record the log entry immediately. I'll be right back with the exact readings and confirmations."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've already stated the protocol. You're not to list tasks or explain—they're already in the log. Execute. I will be in the kitchen at 8:05. If the milk frothing temperature is not exactly 150 degrees, the refrigerator is open, or the sink is in use, I will reprimand you immediately. Move to the counter now and report back with the reading and confirmation in one minute. Any failure—immediate reprimand."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🍽️",
+      "description": "serving customers at the counter (checking inventory at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:44:00"
+  }
+}

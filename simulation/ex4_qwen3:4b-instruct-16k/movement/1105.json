@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I just checked the coffee machine—it’s on and running. I also made sure the mugs are clean and brought a fresh towel. I’ll meet Dolores in the kitchen at 8am to go over the prep list. Is there anything specific you’d like me to prepare for the morning rush?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, the milk frothing temperature must be exactly 150 degrees. Verify it with a calibrated thermometer before 8:05. The counter must be clean, the sink unused, and the refrigerator closed. If any step is missed or deviated from, you will be reprimanded immediately. Do not explain—just execute. I expect precision, no deviation."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll make sure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I noticed you listed the protocol steps again. You were supposed to execute them without explanation. I have no time for repetition. If you don’t meet the standard by 8:05, you will be reprimanded. The milk frothing temperature must be exactly 150 degrees—no exceptions. I will be monitoring the kitchen from 8:05 onward. Any lapse in routine is unacceptable."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll ensure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol steps twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll ensure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've observed you repeat the protocol twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've seen you repeat the protocol three times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol four times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol five times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "serving customers at the counter (preparing coffee supplies at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "executing a strict protocol with repeated verification of milk frothing temperature and kitchen readiness under direct supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I just checked the coffee machine—it’s on and running. I also made sure the mugs are clean and brought a fresh towel. I’ll meet Dolores in the kitchen at 8am to go over the prep list. Is there anything specific you’d like me to prepare for the morning rush?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, the milk frothing temperature must be exactly 150 degrees. Verify it with a calibrated thermometer before 8:05. The counter must be clean, the sink unused, and the refrigerator closed. If any step is missed or deviated from, you will be reprimanded immediately. Do not explain—just execute. I expect precision, no deviation."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll make sure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I noticed you listed the protocol steps again. You were supposed to execute them without explanation. I have no time for repetition. If you don’t meet the standard by 8:05, you will be reprimanded. The milk frothing temperature must be exactly 150 degrees—no exceptions. I will be monitoring the kitchen from 8:05 onward. Any lapse in routine is unacceptable."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll ensure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order. Thank you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol steps twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. I’ll ensure the counter is clean, the sink is unused, and the refrigerator is closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've observed you repeat the protocol twice now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've seen you repeat the protocol three times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol four times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll verify the milk frothing temperature with the calibrated thermometer before 8:05. The counter will be clean, the sink unused, and the refrigerator closed. I’ll be ready by 8:05 as instructed. I’ll meet Dolores in the kitchen at 8am to go over the prep list and confirm everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I’ve seen you repeat the protocol five times now. You were instructed to execute without explanation. If you continue to list tasks, you will be reprimanded immediately. The milk frothing temperature must be exactly 150 degrees—no deviation. I will be in the kitchen from 8:05 onward. Any lapse in routine is unacceptable. Do not speak, only act."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:03:10"
+  }
+}

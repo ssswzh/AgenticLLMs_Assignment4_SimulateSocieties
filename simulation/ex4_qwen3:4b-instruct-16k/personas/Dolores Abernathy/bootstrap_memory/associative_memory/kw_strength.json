@@ -1,0 +1,41 @@
+{
+  "kw_strength_thought": {
+    "associates": 3,
+    "be on the counter": 5,
+    "being cautious and attentive": 3,
+    "believes": 6,
+    "dolores abernathy": 99,
+    "feels": 9,
+    "finds comfort in": 3,
+    "found": 3,
+    "internalizes": 3,
+    "is deeply attuned to": 3,
+    "is planning": 2,
+    "meet": 3,
+    "none": 99,
+    "noted": 13,
+    "noticed": 11,
+    "perceives": 9,
+    "plan": 6,
+    "recognizes": 3,
+    "remember to grab": 8,
+    "turn on": 3,
+    "values": 3,
+    "verify": 6
+  },
+  "kw_strength_event": {
+    "bed": 6,
+    "behind the cafe counter": 23,
+    "bernard lowe": 39,
+    "breakfast": 13,
+    "cafe customer seating": 8,
+    "dolores abernathy": 93,
+    "espresso machine at hobbs cafe": 2,
+    "kitchen sink": 30,
+    "maeve millay": 92,
+    "milk and sugar": 4,
+    "none": 183,
+    "refrigerator": 23,
+    "toaster": 16
+  }
+}
