@@ -56,18 +56,26 @@ Break down the current activity for **{{ .Persona.Name }}** into sub-tasks.
     - Do NOT include the persona name.
     - Do NOT include the word "is".
     - Do NOT include a subject or full sentence.
-7. **Work breaks:** For long work activities, include brief, realistic rest breaks. 
-    - Do not exceed the total duration of surrounding schedule because of breaks.
-8. **Explicit meal break:** You must include a meal break.
-    - When a work activity covers lunchtime and the surrounding schedule contains no lunch break, allocate a realistic meal period within that activity. 
-    - Treat having meal as a distinct task with its own duration. 
-    - Serving customers during the lunch rush does not count as eating lunch.
-9. **Specific activities:** Replace vague descriptions with concrete, coherent sub-tasks. 
-    - Appropriate short break should be included between sub-tasks. 
-    - Specify relevant locations within the task phrases without adding new JSON fields.
-10. **Reasonable chronological activities:** Sub-tasks should have explicit durations. 
-    - Arrange dependent sub-tasks after prerequisite sub-tasks have been finished. 
-    - Keep all sub-tasks within the supplied activity window, preserve its exact total duration, and end with minutes_left equal to zero.
+7. **Rest Breaks:** Avoid more than 90 consecutive minutes of work, reading, or other sustained effort without a break.
+   - Include realistic 5–10 minute rest breaks within the supplied total duration, a scheduled meal also counts as a break.
+   - Apply the limit across consecutive sub-tasks and account for adjacent activities when known, renaming an activity does not reset the limit.
+   - Do not interrupt sleep or travel to satisfy this rule.
+8. **Meal Breaks:** Include a missing meal at an appropriate time when the provided context indicates it is needed.
+   - Treat eating as a distinct 15–30 minute sub-task, preparing food or serving customers during lunch does not count as eating.
+   - Check the parent activity and surrounding schedule to avoid duplicating meals.
+   - Include meals only when they reasonably fit within the current activity window and its total duration, do not interrupt sleep or travel.
+9. **Concrete Activities:** Replace vague descriptions with specific, observable, plausible sub-tasks.
+   - Keep each sub-task consistent with the persona and the parent activity's purpose.
+   - Include preparation and cleanup when necessary, without repeating steps already completed or covered by adjacent activities.
+   - Introduce meaningful variety where appropriate, rather than repeatedly rephrasing the same action or inventing unrelated duties.
+10. **Explicit Locations:** Specify the relevant location within each task phrase.
+    - Use locations supported by the persona, current activity, or surrounding schedule, do not invent new named places.
+    - Preserve the gerund phrase format, such as "checking inventory at Hobbs Cafe", and avoid unnecessary location changes.
+    - Include locations in the existing task string, do not add new JSON fields or change the output structure.
+11. **Transitions and Time Consistency:** Arrange sub-tasks in a feasible chronological order, including necessary travel.
+    - Allocate plausible travel time within the current activity window, avoid duplicating transitions already scheduled, and keep every sub-task within the existing 5–60 minute limits.
+    - Ensure all durations, including breaks, meals, and travel, sum exactly to the supplied total without extending the window.
+    - After each sub-task, calculate minutes_left as the supplied total minus the cumulative duration so far, it must remain non-negative and end at exactly 0.
 
 ### OUTPUT FORMAT
 Return exactly one JSON object.

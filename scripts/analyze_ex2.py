@@ -3,7 +3,7 @@
 import argparse
 import csv
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 
@@ -27,15 +27,6 @@ FAILURE_COLUMNS = [
     "model", "run_id", "llm_id", "prompt_name", "sim_time", "step",
     "msg", "reason", "attempt", "error", "source", "line",
 ]
-TABLE_NAMES = [
-    "valence", "valence_summary", "validation_summary", "validation_failures",
-    "conversation_summary", "activity_changes", "valence_combined_summary",
-]
-CONTROL_FIELDS = [
-    "innate", "learned", "lifestyle", "daily_plan_req", "recency_w",
-    "relevance_w", "importance_w", "valence_w", "asymetric_encoding",
-    "negativity_bias",
-]
 
 
 def get_args():
@@ -57,24 +48,7 @@ def get_args():
     parser.add_argument("--movement-dir", type=Path, default=ROOT,
                         help="folder containing <prefix><label>/_state/movement")
     parser.add_argument("--log-dir", type=Path, default=ROOT / "logs")
-    args = parser.parse_args()
-    try:
-        time_check(args.start, args.end)
-    except ValueError as error:
-        parser.error(str(error))
-    if args.smooth < 0:
-        parser.error("--smooth must be non-negative")
-    if len(set(args.models)) != len(args.models):
-        parser.error("--models must not contain duplicates")
-    if len(set(args.memory_types)) != len(args.memory_types):
-        parser.error("--memory-types must not contain duplicates")
-    for model in args.models:
-        if Path(model).name != model or model in {".", ".."}:
-            parser.error("model or run labels must be folder names, not paths")
-        name = f"{args.prefix}{model}"
-        if Path(name).name != name or name in {".", ".."}:
-            parser.error("--prefix and each label must form one folder name, not a path")
-    return args
+    return parser.parse_args()
 
 
 def game_time(value):
@@ -128,7 +102,7 @@ def collect_valence(memories, model_label, start, end, simulation, memory_types)
     for persona, nodes in memories.items():
         source = simulation / "personas" / persona / "bootstrap_memory" / "associative_memory" / "nodes.json"
         for node_id, node in nodes.items():
-            if node["type"] not in memory_types or node.get("valence") is None:
+            if node["type"] not in memory_types or node["valence"] is None:
                 continue
             created = game_time(node["created"])
             if not start <= created < end:
@@ -136,7 +110,7 @@ def collect_valence(memories, model_label, start, end, simulation, memory_types)
             records.append({
                 "model": model_label, "persona": persona, "node_id": node_id,
                 "type": node["type"], "time": created, "valence": node["valence"],
-                "description": node.get("description", ""), "source": source_path(source),
+                "description": node["description"], "source": source_path(source),
             })
     frame = pd.DataFrame(records, columns=VALENCE_COLUMNS)
     frame["time"] = pd.to_datetime(frame["time"], utc=True)
@@ -145,17 +119,13 @@ def collect_valence(memories, model_label, start, end, simulation, memory_types)
 
 
 def summarize_valence(valence, models, personas, memory_types):
-    # keep empty groups visible instead of treating missing memories as neutral scores
+    # keep the requested model, persona and memory-type order
     index = pd.MultiIndex.from_product(
         [models, personas, memory_types], names=["model", "persona", "type"]
     )
-    if valence.empty:
-        summary = pd.DataFrame(index=index, columns=["n", "mean", "variance", "std", "minimum", "maximum"], dtype=float)
-    else:
-        summary = valence.groupby(["model", "persona", "type"])["valence"].agg(
-            n="count", mean="mean", variance="var", std="std", minimum="min", maximum="max"
-        ).reindex(index)
-    summary["n"] = summary["n"].fillna(0).astype(int)
+    summary = valence.groupby(["model", "persona", "type"])["valence"].agg(
+        n="count", mean="mean", variance="var", std="std", minimum="min", maximum="max"
+    ).reindex(index)
     return summary.reset_index()
 
 
@@ -165,7 +135,7 @@ def combine_valence(valence, models, personas):
     summary = summarize_valence(combined, models, personas, ["combined"])
     for kind in ["event", "thought", "chat"]:
         counts = valence[valence["type"] == kind].groupby(["model", "persona"]).size()
-        summary[f"n_{kind}"] = [int(counts.get((model, persona), 0))
+        summary[f"n_{kind}"] = [int(counts.loc[(model, persona)])
                                 for model, persona in zip(summary["model"], summary["persona"])]
     return combined, summary
 
@@ -185,7 +155,7 @@ def collect_plot_data(valence, start, end, smooth=0):
         values["n"] = values["n"].fillna(0).astype(int)
         values.index.name = "time"
         groups.append(values.reset_index().assign(model=model, persona=persona, type=kind))
-    return pd.concat(groups, ignore_index=True)[columns] if groups else pd.DataFrame(columns=columns)
+    return pd.concat(groups, ignore_index=True)[columns]
 
 
 def plot_filename(kind, smooth=0):
@@ -234,8 +204,6 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
                                  & (plot_data["type"] == kind)].dropna(subset=["mean"]).sort_values("time")
                 ax.plot(line["time"], line["mean"], marker="o", markersize=3,
                         linewidth=1.1, color=colors[model])
-            if subset.empty:
-                ax.text(0.5, 0.5, "No memories in this window", ha="center", transform=ax.transAxes)
             if turns:
                 draw_conversation_markers(ax, turns, persona, models, start, end, colors)
             ax.set_title(persona, loc="left", fontsize=11)
@@ -264,40 +232,29 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
         plt.close(fig)
 
 
-def collect_logs(folder, warnings):
+def collect_logs(folder):
     # combine only the jsonl logs from this model's experiment folder
     records = []
     for path in sorted(folder.glob("*/run.jsonl")):
         current_time, current_step = None, None
         with path.open(encoding="utf-8") as file:
             for number, line in enumerate(file, 1):
-                if not line.strip():
-                    continue
-                try:
-                    record = json.loads(line)
-                except json.JSONDecodeError:
-                    if not line.endswith("\n"):
-                        warnings.append(f"Ignored an incomplete final log record: {source_path(path)}:{number}")
-                        continue
-                    raise ValueError(f"Invalid JSONL record: {source_path(path)}:{number}")
+                record = json.loads(line)
                 if record.get("msg") == "step_start":
                     current_time, current_step = record["sim_time"], record["step"]
                 record.update(_source=source_path(path), _line=number,
                               _sim_time=record.get("sim_time", current_time),
                               _step=record.get("step", current_step))
                 records.append(record)
-    if not records:
-        warnings.append(f"No JSONL logs found in {source_path(folder)}")
     return records
 
 
 def call_key(row):
-    return row.get("run_id", row.get("_source", "")), row["llm_id"]
+    return row["run_id"], row["llm_id"]
 
 
 def failure_rate(failures, total):
-    # leave undefined rates blank rather than treating an empty window as zero failures
-    return failures / total if total else None
+    return failures / total
 
 
 def validation_summary(logs):
@@ -305,14 +262,14 @@ def validation_summary(logs):
     starts, successes, failures, api_errors = set(), set(), set(), set()
     responses = {}
     for row in logs:
-        if not row.get("llm_id"):
+        if "llm_id" not in row:
             continue
-        key, message = call_key(row), row.get("msg")
+        key, message = call_key(row), row["msg"]
         if message == "llm_call_start":
             starts.add(key)
         elif message in {"llm_retry", "llm_call_ok"}:
-            attempt = row.get("attempt") if message == "llm_retry" else row.get("attempts_total", 1)
-            responses[(key, attempt)] = row.get("reason", "unknown") if message == "llm_retry" else "ok"
+            attempt = row["attempt"] if message == "llm_retry" else row["attempts_total"]
+            responses[(key, attempt)] = row["reason"] if message == "llm_retry" else "ok"
             if message == "llm_call_ok":
                 successes.add(key)
         elif message == "llm_call_fail":
@@ -386,19 +343,16 @@ def collect_movements(folder, model, maze, start, end):
     width, sectors, sector_grid = maze
     conversations, activities, first_cafe, locations = [], [], {}, {}
     previous_chats, previous_activities = set(), {}
-    first_time = last_time = None
     paths = sorted(folder.glob("*.json"), key=lambda path: int(path.stem))
     for path in paths:
         movement = read_json(path)
         current_time = game_time(movement["meta"]["curr_time"])
-        first_time = first_time or current_time
-        last_time = current_time
         current_chats = set()
         for person, state in movement["persona"].items():
             # get person's location
             x, y = state["movement"]
             index = y * width + x
-            location = sectors.get(sector_grid[index], "outside") if 0 <= x < width and 0 <= index < len(sector_grid) else "outside"
+            location = sectors.get(sector_grid[index], "outside")
             locations[person] = location
             if location == "Hobbs Cafe" and person not in first_cafe:
                 first_cafe[person] = current_time
@@ -411,7 +365,7 @@ def collect_movements(folder, model, maze, start, end):
                                        "source": source_path(path)})
                 previous_activities[person] = description
             # record chat, and only count once copy of each conversation
-            chat = state.get("chat")
+            chat = state["chat"]
             if chat:
                 signature = tuple(tuple(turn) for turn in chat)
                 # count both speakers' copies once, but retain later separate conversations
@@ -424,7 +378,6 @@ def collect_movements(folder, model, maze, start, end):
                 current_chats.add(signature)
         previous_chats = current_chats
     return {"window_chats": conversations, "activities": activities,
-            "first_time": first_time, "last_time": last_time,
             "first_cafe": first_cafe, "locations": locations}
 
 
@@ -455,8 +408,6 @@ def write_conversations(output, model, conversations, start, end):
             f"Source: {conversation['source']}",
             *[f"{speaker}: {text}" for speaker, text in conversation["chat"]],
         ])
-    if not conversations:
-        report.append("\nNo conversations started in this window.")
     (output / f"conversation_{model}.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
 
 
@@ -470,8 +421,8 @@ def conversation_summary(turns, models, personas):
                 "model": model, "persona": persona,
                 "conversations": len({turn["conversation"] for turn in selected}),
                 "turns": len(selected),
-                "mean_words_per_turn": sum(len(turn["text"].split()) for turn in selected) / len(selected) if selected else None,
-                "repeated_turn_fraction": (len(texts) - len(set(texts))) / len(texts) if texts else None,
+                "mean_words_per_turn": sum(len(turn["text"].split()) for turn in selected) / len(selected),
+                "repeated_turn_fraction": (len(texts) - len(set(texts))) / len(texts),
             })
     return summaries
 
@@ -483,17 +434,17 @@ def write_plans(output, name, model, personas, movements, saved_time, simulation
               "These are full-day plans from the saved snapshot, not the state at the analysis window end.", ""]
     for person, scratch in personas.items():
         source = simulation / "personas" / person / "bootstrap_memory" / "scratch.json"
-        arrival = movements["first_cafe"].get(person)
+        arrival = movements["first_cafe"][person]
         report.extend([
             person, f"Source: {source_path(source)}",
-            f"First physical arrival at Hobbs Cafe: {arrival.isoformat() if arrival else 'not observed'}",
-            f"Final physical location: {movements['locations'].get(person, 'not observed')}",
-            f"Final activity: {scratch.get('act_description')}", "High-level daily plan:",
-            *[f"  - {activity}" for activity in scratch.get("daily_req", [])],
+            f"First physical arrival at Hobbs Cafe: {arrival.isoformat()}",
+            f"Final physical location: {movements['locations'][person]}",
+            f"Final activity: {scratch['act_description']}", "High-level daily plan:",
+            *[f"  - {activity}" for activity in scratch["daily_req"]],
             "Original hourly schedule:",
         ])
         minute = 0
-        for activity, duration in scratch.get("f_daily_schedule_hourly_org", []):
+        for activity, duration in scratch["f_daily_schedule_hourly_org"]:
             end = minute + duration
             report.append(f"  {minute//60:02}:{minute%60:02}–{end//60:02}:{end%60:02} {activity}")
             minute = end
@@ -501,32 +452,21 @@ def write_plans(output, name, model, personas, movements, saved_time, simulation
     (output / f"plans_{name}.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
 
 
-def clean_old_outputs(output, models, memory_types, smooth=0):
-    # remove only known generated files that are no longer part of this analysis
-    obsolete = ["run_summary.csv", "valence_plot_data.csv", "validation_by_prompt.csv",
-                "persona_settings.json", "analysis_notes.txt"]
-    for model in models:
-        obsolete.append(f"conversations_ex2_{model}.txt")
-    if all((output / f"conversation_{model}.txt").is_file() for model in models):
-        obsolete.extend(["conversation_turns.csv", "conversation_turns.tsv"])
+def clean_old_outputs(output, memory_types, smooth=0):
+    # remove only plots and combined results left over from different options
     selected = set(memory_types)
     if selected == {"event", "thought", "chat"}:
         selected.add("combined")
     else:
-        obsolete.extend(["valence_combined_summary.csv", "valence_combined_summary.tsv"])
+        for path in output.glob("valence_combined_summary.tsv"):
+            path.unlink()
+    keep = {plot_filename(kind, smooth) for kind in selected}
     for kind in ["event", "thought", "chat", "combined"]:
         stem = "combined" if kind == "combined" else f"{kind}s"
-        candidates = [output / plot_filename(kind), *output.glob(f"valence_{stem}_*min.png")]
-        for path in candidates:
-            if kind not in selected or path.name != plot_filename(kind, smooth):
-                obsolete.append(path.name)
-    obsolete.append("valence_combined{f_smooth}.png")
-    # remove old csv exports only after the corresponding tsv exists
-    for name in TABLE_NAMES:
-        if (output / f"{name}.tsv").is_file():
-            obsolete.append(f"{name}.csv")
-    for filename in obsolete:
-        (output / filename).unlink(missing_ok=True)
+        for pattern in [plot_filename(kind), f"valence_{stem}_*min.png"]:
+            for path in output.glob(pattern):
+                if path.name not in keep:
+                    path.unlink()
 
 
 def write_tsv(path, rows, columns=None):
@@ -541,8 +481,8 @@ def main():
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     maze = get_map(ROOT / "maze" / "the_spiral" / "matrix")
-    warnings, frames, turns, validation_totals, failures, activities = [], [], [], [], [], []
-    settings, all_personas = {}, set()
+    frames, turns, validation_totals, failures, activities = [], [], [], [], []
+    all_personas = set()
 
     for model in args.models:
         # use the same folder name under the simulation, movement and log roots
@@ -552,10 +492,8 @@ def main():
         # collect persona settings and memories
         personas, memories = collect_persona_settings(simulation, meta)
         all_personas.update(personas)
-        settings[model] = {person: {key: scratch.get(key) for key in CONTROL_FIELDS}
-                           for person, scratch in personas.items()}
         frames.append(collect_valence(memories, model, start, end, simulation, args.memory_types))
-        logs = collect_logs(args.log_dir.resolve() / name, warnings)
+        logs = collect_logs(args.log_dir.resolve() / name)
         # collect validation results within the window
         totals, details = collect_validation(logs, model, start, end)
         validation_totals.append(totals)
@@ -567,24 +505,10 @@ def main():
         selected = movements["window_chats"]
         write_conversations(output, model, selected, start, end)
         turns.extend(collect_turns(model, selected))
-        # keep coverage checks without exporting a separate run summary
         saved_time = game_time(meta["curr_time"])
         write_plans(output, name, model, personas, movements, saved_time, simulation)
-        last_movement = movements["last_time"]
-        movement_end = last_movement + timedelta(seconds=meta["sec_per_step"]) if last_movement else None
-        coverage = movement_end is not None and movements["first_time"] <= start and saved_time >= end and movement_end >= end
-        if not coverage:
-            warnings.append(f"{model}: saved state and movements do not both cover the complete selected window.")
         bernard_chats = sum("Bernard Lowe" in chat["speakers"] for chat in selected)
-        if not bernard_chats:
-            warnings.append(f"{model}: no conversation involving Bernard starts in the selected window.")
         print(f"{model}: {len(selected)} conversations; Bernard: {bernard_chats}; valence nodes: {len(frames[-1])}")
-
-    # compare saved control settings without exporting another settings file
-    baseline = args.models[0]
-    for model in args.models[1:]:
-        if settings[model] != settings[baseline]:
-            warnings.append(f"Saved persona settings differ between {baseline} and {model}; check their scratch.json files.")
 
     # export only the selected window's evidence and summaries
     personas = sorted(all_personas)
@@ -610,9 +534,7 @@ def main():
         draw_valence(combined, combined_plot, output, args.models, personas, start, end,
                      ["combined"], args.smooth, turns=turns)
 
-    clean_old_outputs(output, args.models, args.memory_types, args.smooth)
-    for warning in warnings:
-        print(f"Warning: {warning}")
+    clean_old_outputs(output, args.memory_types, args.smooth)
     print(f"Results saved to {output}")
 
 
