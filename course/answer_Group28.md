@@ -1,4 +1,4 @@
-# Case Study 4: Answer Template
+# Case Study 4: Simulating Societies with LLM Agents
 
 **Student name(s):** Naixin Wang, Siwen Zhang
 
