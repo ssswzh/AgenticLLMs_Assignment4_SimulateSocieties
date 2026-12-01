@@ -150,7 +150,7 @@ Conversations repeated both topics and complete utterances. In the [08:34:10 con
 
 The program generates one utterance at a time and asks whether the conversation should end. If the model does not end it, generation continues up to 16 utterances. This can prolong a loop when both agents keep acknowledging an existing plan. Retrieved memories and the transcript may reinforce the same topic, although we did not test these mechanisms separately.
 
-Time references also drifted. At 10:59:10, Bernard still demanded that the espresso machine be ready by 08:05. The dialogue prompt includes the date, activities, memories, and conversation history, but not the current clock time. The dialogue prompt includes the current date, activities, memories, and conversation history, but not the current clock time. The model may therefore repeat outdated time references from earlier plans or memories. However, we did not test these possible causes separately, so this explanation remains exploratory.
+Time references also drifted. At 10:59:10, Bernard still demanded that the espresso machine be ready by 08:05. The dialogue prompt includes the current date, activities, memories, and conversation history, but not the current clock time. The model may therefore repeat outdated time references from earlier plans or memories. However, we did not test these possible causes separately, so this explanation remains exploratory.
 
 **Failed LLM calls with schedule failures and a subsequent prompt change**
 
@@ -173,7 +173,7 @@ We also replaced “One activity per hour” with “One entry per hour”, allo
 
 We used **Version 2**, keeping the empty `innate` field and the exact `learned` text in Section 1.2. It produced a more confrontational manager than Version 1 while relying less on copied example dialogue than Version 3. Both models used separate fresh simulation copies with identical personalities, embeddings, prompts, and architecture, and ran toward 10:35.
 
-All quantitative comparisons use **07:00-10:00**  observation window, including the pre-opening routine. We extended beyond the requested 08:00–08:30 window because Qwen's employees had not yet interacted with Bernard during that period, as explained in [Exercise 1](#15-additional-analysis-experiment-setup-and-deviations
+All quantitative comparisons use **07:00-10:00**  observation window, including the pre-opening routine. We extended beyond the requested 08:00–08:30 window because Qwen's employees had not yet interacted with Bernard during that period, as explained in [Exercise 1](#15-additional-analysis-of-experiment-setup-and-deviations
 ). Equal clock windows did not provide equal exposure to Bernard. In the [Qwen run](../analysis/ex2/plans_ex2_qwen3:4b-instruct-16k.txt), Dolores and Maeve first physically arrived at 09:21:20 and 09:25:30. In the [GPT run](../analysis/ex2/plans_ex2_gpt-5.4-mini.txt), they arrived at 08:08:10 and 08:13:30. These different arrival times matter when comparing conversation counts and memory valence.
 
 ### 2.2 Qualitative comparison
@@ -290,7 +290,7 @@ For reproducibility, a simulation should record model identifiers or snapshots w
 
 The negativity bias consists of two mechanisms:
 
-   - **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. The negativity bias multiplier controls how much more strongly negative memories are favoured over positive ones during retrieval — a value of 1.5 means negative memories are retrieved 1.5× more readily.
+   - **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. A negativity bias of 1.5 multiplies the normalized valence-score component of negative memories by 1.5 before it is added to the other retrieval components.
 
    - **Asymmetric sensory encoding:** When enabled, negatively valenced events (≤ −3 on a −10 to +10 scale) are stored with expanded perceptual detail (richer descriptions of what the agent expereinced). When disabled, all events are stored with the same level of detail regardless of valence.
 
@@ -346,7 +346,7 @@ d = \frac{\bar{x}_D - \bar{x}_M}{s_p} \\
 $$
 where $D$ and $M$ represent Dolores and Maeve respectively, $\bar{x}$ is average valence, $s$ is standard deviation, and $n$ is the number of memory scores. Positive values indicate higher mean valence for Dolores, while negative values indicate lower mean valence. Calculations were performed separately for overall, event, chat, and thought valence within each run.
 
-**Table 6** Cohen’s d values for overall and thought valence within each run.
+**Table 6** Cohen’s d values for overall, event, chat, and thought valence within each run.
 
 | Run | Overall | Event | Chat | Thought |
 |:---:|:---:|:---:|:---:|:---:|
@@ -355,7 +355,7 @@ where $D$ and $M$ represent Dolores and Maeve respectively, $\bar{x}$ is average
 
 **Interpretation (small / medium / large effect):** Negligible.
 
-All absolute Cohen's d values were below 0.2, indicating negligible differences in mean valence. In Run 1, Dolores has slightly higher overall, event and thought valence than Maeve, but a slightly lower chat mean. In Run 2, their overall means were almost the same (-0.079), while Dolores had lower event and chat means but a higher thought mean. These results do not show the expected lower average valence for Dolores under the negativity bias. However, Dolores had higher standard deviations for both overall and thought valence in both runs, indicating more widely dispersed memory scores. Across both runs, chat memories had the lowest mean valence for both agents, while thought memories had the largest standard deviations. Dolores had higher overall and thought standard deviations than Maeve in both runs, indicating more widely dispersed scores rather than consistently more negative scores. These are descriptive differences between two agents with different experiences, and they do not establish the causal effect of the negativity bias.
+All absolute Cohen's d values were below 0.2, indicating negligible differences in mean valence. In Run 1, Dolores has slightly higher overall, event and thought valence than Maeve, but a slightly lower chat mean. In Run 2, their overall means were almost the same (-0.079), while Dolores had lower event and chat means but a higher thought mean. These results do not show the expected lower average valence for Dolores under the negativity bias. However, Dolores had higher standard deviations for both overall and thought valence in both runs, indicating more widely dispersed memory scores. Across both runs, chat memories had the lowest mean valence for both agents, while thought memories had the largest standard deviations. These are descriptive differences between two agents with different experiences, and they do not establish the causal effect of the negativity bias.
 
 
 ### 3.3 Thought description comparison
@@ -397,11 +397,11 @@ These examples show that asymmetric encoding added detail to Dolores’s negativ
 
 ### 3.4 Memory intrusion check
 
-Both of our simulations ran till 18:05 and the observation window ended at 18:00. The latest recorded thoughts of both employees were shown in **Table 7**. Although some thoughts were generated after the scheduled shift end at 16:00, the activity records show that the employees were still working at the cafe at those times. For example, Maeve was finishing closing tasks in Run 1, while Dolores was still completing cafe duties in Run 2. These thoughts therefore are not plausible to be considered as off-duty reflections. 
+Both of our simulations ran till 18:05 and the observation window ended at 18:00. The latest recorded thoughts of both employees were shown in **Table 8**. Although some thoughts were generated after the scheduled shift end at 16:00, the activity records show that the employees were still working at the cafe at those times. For example, Maeve was finishing closing tasks in Run 1, while Dolores was still completing cafe duties in Run 2. These thoughts therefore are not plausible to be considered as off-duty reflections. 
 
-The simulations included subsequent activities outside work, such as returning to the dorm and walking in Johnson Park. However, neither employee generated further thoughts after leaving work within the analysis window. Consequently, there were no off-duty reflections available for comparing memory intrusion between Dolores and Maeve. It is worth noting that the absence of off-duty thought records can not be interpreted as evidence that work memories did not intrude.
+The simulations included subsequent activities outside work, such as returning to the dorm and walking in Johnson Park. However, no further thought records were found for either employee after leaving work within the analysis window. Consequently, there were no off-duty reflections available for comparing memory intrusion between Dolores and Maeve. It is worth noting that the absence of off-duty thought records can not be interpreted as evidence that work memories did not intrude.
 
-**Table 7** The last thoughts of Dolores and Maeve in each run.
+**Table 8** Time of the last thoughts for Dolores and Maeve in each run.
 
 | Run | Dolores | Maeve |
 |:---:|:---:|:---:|
@@ -410,9 +410,9 @@ The simulations included subsequent activities outside work, such as returning t
 
 ### 3.5 Consistency across runs (if applicable)
 
-Across both runs, the differences in mean valence between Dolores and Maeve were negligible, since all absolute Cohen’s d values were below 0.2 for overall, event, chat, and thought memories (**Table 8**). Dolores also had higher overall and thought standard deviations in both runs, consistently showing more widely dispersed scores. However, the average valence levels varied between runs. Both persona had higher overall means in Run 2, and their thought means changed from negative in Run 1 to positive in Run 2 (**Table 5**). Thus, the runs were consistent in showing small differences between personas, but differed in their absolute valence levels. Neither run showed clearly lower overall mean valence for Dolores. With only two runs, these findings do not establish that the negativity bias is generally ineffective.
+Across both runs, the differences in mean valence between Dolores and Maeve were negligible, since all absolute Cohen’s d values were below 0.2 for overall, event, chat, and thought memories (**Table 6**). Dolores also had higher overall and thought standard deviations in both runs, consistently showing more widely dispersed scores. However, the average valence levels varied between runs. Both persona had higher overall means in Run 2, and their thought means changed from negative in Run 1 to positive in Run 2 (**Table 5**). Thus, the runs were consistent in showing small differences between personas, but differed in their absolute valence levels. Neither run showed clearly lower overall mean valence for Dolores. With only two runs, these findings do not establish that the negativity bias is generally ineffective.
 
-**Table 8** The average valence and standard deviation of overall and thought memories for both runs.
+**Table 9** The average valence and standard deviation of overall and thought memories for both runs.
 
 | Run | Dolores valence | Maeve valence | Cohen's d |
 |---|---|---|---|
@@ -430,9 +430,9 @@ In the implemented retrieval mechanism, memories with valence below 0 receive a 
 
 At 08:43:00, Dolores generated `node_65` from four event memories and two thoughts ([source](../analysis/ex3/valence.tsv#L199)). These sources included repeated urgent instructions from Bernard and Dolores’s previous conclusions that he expected immediate completion without explanations or extra conversation. The resulting thought generalised these experiences into a judgement that Bernard’s management was sharp and demanding, with little room for mistakes or conversation. Its valence was −5, and asymmetric encoding expanded its description from 25 to 64 words by adding sensory and bodily details. This shows how specific events and earlier thoughts became a more general negative belief about Bernard’s management.
 
-The subsequent records show repeated reuse of these negative interpretations, as shown in **Table 9**. `node_158` cited `node_65`, and each following thought cited the preceding node in the selected chain. Several also directly reused earlier nodes, showing that the pattern involved both successive reflection and repeated reference to older negative thoughts. By 15:39:10, the chain had reached `node_614`, with a depth of 8 including `node_56`$\rightarrow$`node_65`$\rightarrow$`node_158`$\rightarrow$`node_249`$\rightarrow$`node_338`$\rightarrow$`node_432`$\rightarrow$`node_519`$\rightarrow$`node_614`. Its content described Bernard and authority in general as harsh scrutiny rather than support. The recurring theme therefore extended beyond particular opening tasks to expectations about supervision more generally. Notably, each node may cite one or more earlier nodes and may be cited by multiple later nodes, the table shows only one possible chain within this network.
+The subsequent records show repeated reuse of these negative interpretations, as shown in **Table 10**. `node_158` cited `node_65`, and each following thought cited the preceding node in the selected chain. Several also directly reused earlier nodes, showing that the pattern involved both successive reflection and repeated reference to older negative thoughts. By 15:39:10, the chain had reached `node_614`, with a depth of 8 including `node_56`$\rightarrow$`node_65`$\rightarrow$`node_158`$\rightarrow$`node_249`$\rightarrow$`node_338`$\rightarrow$`node_432`$\rightarrow$`node_519`$\rightarrow$`node_614`. Its content described Bernard and authority in general as harsh scrutiny rather than support. The recurring theme therefore extended beyond particular opening tasks to expectations about supervision more generally. Notably, each node may cite one or more earlier nodes and may be cited by multiple later nodes, the table shows only one possible chain within this network.
 
-**Table 9** The valence, depth and number of words of each node in the example.
+**Table 10** The valence, depth and number of words of each node in the example.
 
 | Node | Time | Valence | Depth | Words: original $\rightarrow$ stored |
 |:---:|:---:|:---:|:---:|:---:|
@@ -509,6 +509,16 @@ We used the same initial configurations as in [Exercise 2](#exercise-2-comparing
 
 The following excerpts from Maeve’s [new schedule](../analysis/ex4/plan_schedule_full_day.tsv) show both partial improvements and remaining problems. The excerpts are selected from different periods and activities after 10:35:10 are future plans rather than observed behaviour.
 
+**Table 11. Before-and-after comparison of saved schedule content.**
+
+| Aspect | Before modification | After modification |
+|---|---|---|
+| Explicit rest breaks | No explicit breaks in either employee’s saved schedule | Dolores: 3 breaks, 25 minutes; Maeve: 6 breaks, 30 minutes |
+| Lunch | No explicit lunch in either employee’s work schedule | Still missing; “serving lunchtime orders” is work, not eating |
+| Location wording | Sub-tasks such as “brushing teeth” omit a location | Sub-tasks such as “brushing teeth at home” specify a location |
+| Repeated preparation | Repeated preparation was already present | Still present within the commuting activity |
+| Evening specificity | “Spending time in her room” is a broad activity | Still undecomposed at the saved stopping time; improvement cannot yet be assessed |
+
 **Explicit breaks and locations**
 
 The following excerpt includes a distinct rest break and explicit locations, consistent with rules 1 and 4. Across the saved schedules, Dolores had three planned breaks (total 25 minutes) and Maeve had six (total 30 minutes), compared with none before modification. However, neither employee’s work schedule included eating lunch. 
@@ -541,7 +551,7 @@ Overall, the clearest improvements were explicit planned breaks and clearer loca
 
 Your answer: The modified run showed slightly more interactions and lower valence variance, but no clear behavioural benefit. During 07:00–10:30, distinct conversations increased from 10 to 11. However, exact utterance repetition increased for all three personas, including Maeve’s rise from 23.8% to 36.8%. More interaction therefore did not indicate better dialogue quality, see the [interaction summary](../analysis/ex4/comparison_summary.tsv).
 
-**Table 10** The sumary of number of conversation and valence statistics before and after prompt modification (showing before $\rightarrow$ after values).
+**Table 12** The sumary of number of conversation and valence statistics before and after prompt modification (showing before $\rightarrow$ after values).
 
 | Persona | Conversations | Mean valence | Valence variance  |
 |:---:|:---:|:---:|:---:|
@@ -557,8 +567,14 @@ All newly planned breaks occurred after the saved time of 10:35, so observed dif
 
 **What was the most surprising finding across all exercises?**
 
-Your answer:
+Your answer: The most surprising finding was that making negative memories more detailed and favouring them during retrieval did not produce clearly lower average valence for Dolores. In Exercise 3, although both settings were enabled, overall Cohen’s d was 0.067 in Run 1 and approximately zero in Run 2. One negative thought expanded from 31 to 84 words, and a chain of eight linked thoughts repeatedly reused negative interpretations of Bernard’s management. The mechanism therefore left observable traces without producing the expected difference in overall mean valence.
+
+This distinction also appeared in Exercise 4. The revised planning prompt introduced explicit future breaks, but all of them were scheduled after the simulation stopped. The observed changes in conversation counts and valence therefore could not be attributed to actually taking those breaks. Together, these findings showed us that a change in stored descriptions or planned activities is not sufficient evidence of a change in experienced outcomes. Evaluation needs to distinguish what the system generates, what agents actually execute, and what the resulting measurements support.
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
-Your answer:
+Your answer: First, we would evaluate personality fidelity separately from literal imitation. Exercise 1’s concrete examples produced the most openly insulting Bernard, but he also reused an insult when an employee had merely asked a question. We would therefore test personas across different situations, including situations where hostility would be inappropriate, and assess both the intended traits and whether the response fits the context. We would also record model versions, prompt revisions, sampling settings, embeddings, and initial states, since Exercise 2 showed that the same persona and architecture could produce substantially different dialogue and interaction histories under different models.
+
+Second, we would validate constraints before relying on retries, checking that scheduling rules are mutually consistent, validate JSON structure and schedule feasibility separately, and stop repeated identical failures for diagnosis. For planning, we would measure consecutive work across adjacent sub-tasks, distinguish eating lunch from serving lunch, and run the simulation long enough to observe whether planned breaks and transitions actually occur.
+
+Finally, we would use repeated, matched comparisons to evaluate memory interventions. In addition to comparing Dolores and Maeve, we would compare the same persona with the bias disabled, retrieval weighting alone, sensory encoding alone, and both mechanisms enabled. We would record which memories were retrieved and how each score component contributed, then examine both aggregate valence and specific reflection chains.
