@@ -1,0 +1,85 @@
+Plan analysis — before
+Simulation: ex2_qwen3:4b-instruct-16k
+Daily plans and final saved state
+Saved clock: 2023-02-13T10:35:10+00:00
+These are full-day plans from the saved snapshot, not the state at the analysis window end.
+
+Dolores Abernathy
+Source: simulation/ex2_qwen3:4b-instruct-16k/personas/Dolores Abernathy/bootstrap_memory/scratch.json
+First physical arrival at Hobbs Cafe: 2023-02-13T09:21:20+00:00
+Final physical location: Hobbs Cafe
+Final activity: serving customers at the counter (greeting first wave of customers)
+High-level daily plan:
+  - wake up and complete the morning routine at 7:00am
+  - have breakfast at 7:30 am
+  - walk to Hobbs Cafe by 8:00 am
+  - work the counter from 8:00 am to 4:00 pm
+  - have dinner at 6:00 pm
+  - read a book from 6:30 pm to 11:00 pm
+Original hourly schedule:
+  00:00–07:00 sleeping
+  07:00–08:00 waking up, completing morning routine, having breakfast
+  08:00–09:00 walking to Hobbs Cafe
+  09:00–16:00 serving customers at the counter
+  16:00–17:00 ending shift at Hobbs Cafe
+  17:00–18:00 going back to dorm, having dinner
+  18:00–23:00 reading a book
+  23:00–24:00 going to bed, sleeping
+
+Maeve Millay
+Source: simulation/ex2_qwen3:4b-instruct-16k/personas/Maeve Millay/bootstrap_memory/scratch.json
+First physical arrival at Hobbs Cafe: 2023-02-13T09:25:30+00:00
+Final physical location: Hobbs Cafe
+Final activity: maintaining strict focus and immediate correction of grinder pressure with no hesitation or glances
+High-level daily plan:
+  - wake up and complete the morning routine at 7:00am
+  - have breakfast at 7:30 am
+  - walk to Hobbs Cafe by 8:00 am
+  - work the counter from 8:00 am to 4:00 pm
+  - walk in Johnson Park from 4:30 pm to 5:30 pm
+  - have dinner at the dorm at 8:00 pm
+  - spend time in her room from 8:30 pm to 11:00 pm
+Original hourly schedule:
+  00:00–07:00 sleeping
+  07:00–08:00 waking up, completing morning routine, having breakfast
+  08:00–09:00 walking to Hobbs Cafe
+  09:00–16:00 serving customers at the counter
+  16:00–17:00 leaving work
+  17:00–19:00 walking in Johnson Park
+  19:00–20:00 having dinner at the dorm
+  20:00–23:00 spending time in her room
+  23:00–24:00 sleeping
+
+Bernard Lowe
+Source: simulation/ex2_qwen3:4b-instruct-16k/personas/Bernard Lowe/bootstrap_memory/scratch.json
+First physical arrival at Hobbs Cafe: 2023-02-13T07:01:30+00:00
+Final physical location: Hobbs Cafe
+Final activity: maintaining strict focus and immediate correction of grinder pressure with no hesitation or glances
+High-level daily plan:
+  - wake up and complete the morning routine at 7:00am
+  - walk to Hobbs Cafe at 7:30 am
+  - open Hobbs Cafe at 8:00 am
+  - manage the cafe operations from 8:00 am to 4:00 pm
+  - close Hobbs Cafe at 4:00 pm
+  - have dinner at 8:00 pm
+  - go to bed at 11:00 pm
+Original hourly schedule:
+  00:00–07:00 sleeping
+  07:00–08:00 waking up, completing morning routine, walking to Hobbs Cafe
+  08:00–09:00 opening Hobbs Cafe, supervising baristas, serving customers at the counter
+  09:00–10:00 monitoring coffee preparation, checking barista performance, correcting errors immediately
+  10:00–11:00 overseeing customer service, interrupting explanations, demanding immediate results
+  11:00–12:00 reviewing daily operations, inspecting coffee quality, ensuring compliance with standards
+  12:00–13:00 managing staff performance, correcting minor mistakes, maintaining strict operational control
+  13:00–14:00 continuing supervision of baristas, responding to complaints, rejecting customer feedback
+  14:00–15:00 monitoring service flow, enforcing discipline, ensuring no lapses in performance
+  15:00–16:00 conducting final checks, closing down operations, preparing for end-of-day shutdown
+  16:00–17:00 closing Hobbs Cafe, verifying all equipment is off, ensuring no work remains
+  17:00–18:00 returning home, reviewing the day's operations, noting errors in staff performance
+  18:00–19:00 preparing dinner, eating at home, avoiding social interaction
+  19:00–20:00 sitting at the table, consuming dinner alone, reflecting on the day's failures
+  20:00–21:00 watching television, avoiding engagement, staying detached from the world
+  21:00–22:00 eating dinner, finishing meal, going to bed
+  22:00–23:00 preparing for sleep, ensuring no distractions, maintaining silence
+  23:00–24:00 sleeping
+

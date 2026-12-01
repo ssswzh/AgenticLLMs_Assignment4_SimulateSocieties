@@ -145,5 +145,5 @@ screen -L -Logfile ${RUNDIR}/logs/ex4_${TEXT_MODEL_LLM}-screen.log \
 
 Compare the baseline and improved runs:
 ```bash
-python3 scripts/analyze_ex4.py --output analysis/ex4/ --prefix "" --models ex2_gpt-5.4-mini ex4_gpt-5.4-mini --start 2023-02-13T07:00:00 --end 2023-02-13T10:30:01 --smooth 5 --memory-types event thought chat
+python3 scripts/analyze_ex4.py --output analysis/ex4/ --prefix "" --models ex2_qwen3:4b-instruct-16k ex4_qwen3:4b-instruct-16k --start 2023-02-13T07:00:00 --end 2023-02-13T10:30:01 --smooth 5 --memory-types event thought chat
 ```
