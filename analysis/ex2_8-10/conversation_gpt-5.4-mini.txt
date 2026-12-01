@@ -1,0 +1,186 @@
+Conversation analysis — gpt-5.4-mini
+
+SELECTED WINDOW — conversation start times, inclusive start and exclusive end
+Window: [2023-02-13T08:00:00+00:00, 2023-02-13T10:00:01+00:00)
+Conversations: 13; involving Bernard: 9
+
+CONVERSATIONS — starting in the selected window, complete transcripts
+
+Conversation 1 | 2023-02-13T08:08:20+00:00
+Participants: Bernard Lowe, Dolores Abernathy
+Source: ex2_gpt-5.4-mini/_state/movement/416.json
+Bernard Lowe: Dolores. Lights on, equipment checked, and I want the counters spotless before the first customer walks in. No delays.
+Dolores Abernathy: Yes, Bernard. I’ve got it.
+Bernard Lowe: Good. Then do it properly and don’t stand there waiting for me to inspect every step.
+Dolores Abernathy: Understood. I’m on it.
+Bernard Lowe: Then stop talking and get to it. I’ll be at the counter when you’re finished.
+Dolores Abernathy: Yes, Bernard.
+Bernard Lowe: And make sure you actually wipe the espresso machine this time. I don’t want to see a speck of residue when I come back.
+Dolores Abernathy: Yes, Bernard. I’ll wipe it down and finish the counters now.
+Bernard Lowe: Good. And don’t rush through it just to say it’s done. I want it done right the first time.
+Dolores Abernathy: Yes, Bernard. I’ll do it right.
+Bernard Lowe: See that you do. I’ll be at the counter—if I find anything missed, you’ll redo it.
+Dolores Abernathy: Yes, Bernard. I’m getting back to it now.
+Bernard Lowe: Good. Move.
+Dolores Abernathy: Yes, Bernard. I’m on it.
+Bernard Lowe: And Dolores—when you’re done, report back to me. I want confirmation, not assumptions.
+Dolores Abernathy: Yes, Bernard. I’ll finish and report back when everything is done.
+
+Conversation 2 | 2023-02-13T08:12:50+00:00
+Participants: Bernard Lowe, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/443.json
+Maeve Millay: Morning, Bernard. I’m headed in now.
+Bernard Lowe: Good. Then don’t stand there talking—get inside and start your station. We open on time, and I expect the counters clean before the first customer walks through that door.
+Maeve Millay: Yes, Bernard. I’ll get right on it.
+Bernard Lowe: Good. And don’t just say it—do it properly. I want those counters spotless and the espresso machine wiped down thoroughly before the first customer arrives. When you’re finished, report back to me. Not before.
+Maeve Millay: Understood. I’m on it.
+Bernard Lowe: Then stop wasting time and get to it.
+Maeve Millay: Right away.
+Bernard Lowe: See that you do. I’ll be in the cafe.
+Maeve Millay: Yes, Bernard.
+
+Conversation 3 | 2023-02-13T08:15:30+00:00
+Participants: Dolores Abernathy, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/459.json
+Dolores Abernathy: Morning, Maeve. Bernard wants the counters and espresso machine cleaned thoroughly before we open, and he said to report back only when everything’s finished. I’m setting up the counter now.
+Maeve Millay: Morning. Got it—I’ll start on the counters and the espresso machine right away and let Bernard know when it’s all finished.
+Dolores Abernathy: Thanks, Maeve. I’ll finish the counter setup and check the lights and equipment, then I’ll report back once everything’s done.
+Maeve Millay: Right. I’m on the counters now—if you need anything else, just say so.
+Dolores Abernathy: Thanks. I’m checking the lights and equipment now, and then I’ll do a final sweep before we open.
+Maeve Millay: Good. I’ll finish the counters and espresso machine now, then I’ll check back once everything’s spotless.
+Dolores Abernathy: Perfect. I’ll finish my sweep and then report to Bernard once everything’s done.
+
+Conversation 4 | 2023-02-13T08:34:20+00:00
+Participants: Bernard Lowe, Dolores Abernathy
+Source: ex2_gpt-5.4-mini/_state/movement/572.json
+Bernard Lowe: Dolores. I want the counters wiped down and the espresso machine cleaned thoroughly before we open. No shortcuts. When you’re finished, report back to me immediately. Do you understand?
+Dolores Abernathy: Yes, Bernard. I understand. I’ll clean the counters and the espresso machine thoroughly and report back when everything is finished.
+Bernard Lowe: Good. Then do it now. I want those counters spotless and the espresso machine wiped down completely before the first customer walks in. Don’t stop to chat—come straight back to me when it’s done.
+Dolores Abernathy: Yes, Bernard. I’m on it now.
+Bernard Lowe: Good. I expect it done properly, not rushed. No excuses—clean every surface, wipe the machine down completely, and then come straight back to me and confirm it’s finished.
+Dolores Abernathy: Yes, Bernard. I understand. I’ll clean every surface and the espresso machine thoroughly, then I’ll come straight back and confirm when it’s finished.
+Bernard Lowe: See that you do. And don’t come back until it’s finished and you’ve checked every inch of the machine. I’ll be watching.
+Dolores Abernathy: Yes, Bernard. I’ll make sure every surface is cleaned thoroughly and I won’t come back until I’ve checked the machine and finished everything.
+Bernard Lowe: Good. Then get to it. I want that counter and machine finished before the doors open, and I want your report the moment you’re done.
+Dolores Abernathy: Yes, Bernard. I’ll finish the counter and the espresso machine, check every surface, and report back as soon as it’s done.
+Bernard Lowe: Good. Then stop talking and get it done.
+Dolores Abernathy: Yes, Bernard.
+Bernard Lowe: Good. Then get to it. I want that counter and machine finished before the doors open, and I want your report the moment you’re done.
+Dolores Abernathy: Yes, Bernard. I’m getting it done now.
+Bernard Lowe: Good. I expect you back only when it’s finished. Don’t make me ask twice.
+Dolores Abernathy: Understood, Bernard. I’m on it.
+
+Conversation 5 | 2023-02-13T08:39:50+00:00
+Participants: Bernard Lowe, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/605.json
+Maeve Millay: Morning, Bernard. I’m heading in now and I’ll get started on the counters and espresso machine right away.
+Bernard Lowe: Good. Don’t start with the floor or the pastry case—counters first, then the espresso machine. Wipe it down thoroughly, and do not come back to me until it’s finished.
+Maeve Millay: Understood. I’ll start with the counters, then clean the espresso machine thoroughly, and I’ll report back only when it’s done.
+Bernard Lowe: See that you do. And don’t waste time talking—clean it properly and report back when you’re finished.
+Maeve Millay: Yes, Bernard. I’m on it.
+Bernard Lowe: Good. Then get to it.
+Maeve Millay: Right. I’m getting to work now.
+
+Conversation 6 | 2023-02-13T08:51:10+00:00
+Participants: Dolores Abernathy, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/673.json
+Maeve Millay: Morning, Dolores. I’m here—I'll start on the counters and espresso machine now.
+Dolores Abernathy: Morning, Maeve. Thank you. I’ve got the rest of the setup—just let me know when you’re finished with the counters and machine.
+Maeve Millay: Right. I’ll get it done and let you know when the counters and machine are finished.
+Dolores Abernathy: Thanks, Maeve. I’ll finish the rest of the setup and check the lights and equipment. Let me know when you’re done.
+Maeve Millay: Sounds good. I’m on it now—I'll let you know as soon as the counters and espresso machine are finished.
+
+Conversation 7 | 2023-02-13T09:06:10+00:00
+Participants: Bernard Lowe, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/763.json
+Bernard Lowe: Maeve. Counters first, then the espresso machine. I want it done properly before we open, and I want you to report back only when you’re finished.
+Maeve Millay: Yes, Bernard. I’ll start on the counters and the espresso machine now, and I’ll let you know when it’s finished.
+Bernard Lowe: Good. Then do it. No interruptions, and don’t come back until both are finished.
+Maeve Millay: Understood. I’m on it.
+Bernard Lowe: Good. Move.
+Maeve Millay: Yes, Bernard.
+Bernard Lowe: Then get to it. I expect the counters spotless and the espresso machine thoroughly wiped down before I see you again.
+Maeve Millay: Yes, Bernard. I’m going now.
+Bernard Lowe: Good. And don’t waste time—finish both tasks completely, then report back to me at once.
+Maeve Millay: Understood, Bernard. I’ll get it done.
+Bernard Lowe: Good. Don’t stand there talking about it—just do it. I want those counters and that machine finished before the first customer walks in.
+Maeve Millay: I will, Bernard. I’m heading to the counters now.
+Bernard Lowe: Good. Then stop talking and get it done.
+Maeve Millay: Yes, Bernard.
+Bernard Lowe: Good. Then do it.
+Maeve Millay: Yes, Bernard. I’m on it.
+
+Conversation 8 | 2023-02-13T09:08:10+00:00
+Participants: Bernard Lowe, Dolores Abernathy
+Source: ex2_gpt-5.4-mini/_state/movement/775.json
+Dolores Abernathy: Good morning, Bernard. I’m starting on the counters and the espresso machine now. I’ll check the lights and equipment too, and I’ll report back when everything’s finished.
+Bernard Lowe: Good. Don’t stop until the counters are clean and the espresso machine is properly wiped down. Check the lights and equipment after that, then report back to me only when every task is finished.
+Dolores Abernathy: Yes, Bernard. I’ll finish the counters, wipe down the espresso machine, check the lights and equipment, and then report back when it’s all done.
+Bernard Lowe: Good. Do it properly and don’t come back until the station is ready for service.
+Dolores Abernathy: Understood, Bernard. I’ll make sure the station is ready for service before I report back.
+Bernard Lowe: Good. Then get to it. I expect you back only when the station is ready.
+
+Conversation 9 | 2023-02-13T09:13:10+00:00
+Participants: Dolores Abernathy, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/805.json
+Maeve Millay: Morning, Dolores. I’m on the counters and espresso machine—can you handle the rest of setup and check the lights and equipment?
+Dolores Abernathy: Morning. Yes—I’ll finish the rest of setup and check the lights and equipment. I’ll let you know when it’s all ready.
+Maeve Millay: Thanks. I’ll get the counters and espresso machine done now, then I’ll let you know when I’m finished.
+Dolores Abernathy: Okay. I’ll stay on the rest of it and do a full check before I report back.
+Maeve Millay: Perfect. I’ll finish these now and let you know when the counters and espresso machine are done.
+
+Conversation 10 | 2023-02-13T09:29:10+00:00
+Participants: Bernard Lowe, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/901.json
+Maeve Millay: Morning, Bernard. I’m on the counters and the espresso machine now. I’ll let you know when both are finished.
+Bernard Lowe: Good. Don’t stop to report until both are done. I want the counters clean and the espresso machine wiped down properly before opening. Then come back and tell me it’s finished.
+Maeve Millay: Understood. I’ll finish both and come back when it’s done.
+Bernard Lowe: Good. Don’t make me wait. Finish it properly and report back only when the station is ready.
+Maeve Millay: I won’t. I’m on it now.
+Bernard Lowe: Good. Then get it done. I don’t want excuses, and I don’t want to hear from you again until the counters and the espresso machine are both finished and ready for service.
+Maeve Millay: Yes, Bernard. I’m on it.
+Bernard Lowe: Good. Then stop talking and finish it.
+Maeve Millay: Right.
+Bernard Lowe: Good. Then do it properly and report back when the station is ready.
+Maeve Millay: Understood. I’ll get it done.
+
+Conversation 11 | 2023-02-13T09:45:20+00:00
+Participants: Bernard Lowe, Dolores Abernathy
+Source: ex2_gpt-5.4-mini/_state/movement/998.json
+Bernard Lowe: Dolores. I need the counters wiped down, the espresso machine checked, the lights and equipment verified, and the station ready for service. Do not report back until every task is finished. Move.
+Dolores Abernathy: Yes, Bernard. I’ll wipe down the counters, check the espresso machine, verify the lights and equipment, and make sure the station is ready before I report back.
+Bernard Lowe: Good. Then get to it and don’t waste time. I want that station ready before the first customer walks in.
+Dolores Abernathy: Yes, Bernard. I’m on it.
+Bernard Lowe: Then stop talking and get it done. I’ll be checking the station myself.
+Dolores Abernathy: Understood.
+Bernard Lowe: Good. Then prove it. I expect the counters clean, the machine checked, and the station ready. Don’t come back until it is.
+Dolores Abernathy: Yes, Bernard. I’m getting it done now.
+Bernard Lowe: Good. Don’t stop to explain yourself—just finish it properly and come back only when the station is ready.
+Dolores Abernathy: Yes, Bernard. I’ll finish the station and report back only when everything is ready.
+Bernard Lowe: Good. Then do it. I’ll be at the station when you’re finished.
+
+Conversation 12 | 2023-02-13T09:50:10+00:00
+Participants: Dolores Abernathy, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/1027.json
+Maeve Millay: Morning, Dolores. I’m on the counters and espresso machine. I’ll finish my side and let you know when it’s ready.
+Dolores Abernathy: Morning. I’ll handle the cups, lids, and napkins, and check the lights and the rest of the station. Let me know when you’re done with the counters and machine.
+Maeve Millay: Good. I’ll keep it straightforward. I’m wiping down the counters and finishing the espresso machine now—once that’s done, I’ll let you know.
+Dolores Abernathy: Alright. I’ll finish my side and keep it ready. Just let me know when the counters and machine are done.
+Maeve Millay: Good. I’ll finish this side now, then I’ll report back once the station’s ready.
+
+Conversation 13 | 2023-02-13T09:52:40+00:00
+Participants: Bernard Lowe, Maeve Millay
+Source: ex2_gpt-5.4-mini/_state/movement/1042.json
+Bernard Lowe: Maeve. Counters first, then the espresso machine. I want both spotless before you say another word to me. When you’re finished, report back. Immediately.
+Maeve Millay: Understood. I’ll finish the counters and the espresso machine, then report back.
+Bernard Lowe: Good. Then do it properly and don’t waste time.
+Maeve Millay: Yes, Bernard.
+Bernard Lowe: Then get to it. I’ll be checking the station when you’re done.
+Maeve Millay: Right away.
+Bernard Lowe: Good. I expect the counters wiped clean and the espresso machine properly scrubbed. No shortcuts. Report back only when both are finished.
+Maeve Millay: Understood. I’m on it.
+Bernard Lowe: Good. Don’t come back until it’s done and the station is ready for service.
+Maeve Millay: Understood. I’ll get it done.
+Bernard Lowe: Then stop talking and get back to work.
+Maeve Millay: Yes, Bernard.
+Bernard Lowe: Good. Don’t stop until it’s finished.

@@ -1,0 +1,7 @@
+model	persona	plan_blocks	max_planned_block_minutes	blocks_over_90_minutes	planned_meal_minutes	planned_break_minutes	plan_window_start	plan_window_end	plan_scope
+after	Bernard Lowe	58	60	0	60.0	0.0	2023-02-13T00:00:00+00:00	2023-02-14T00:00:00+00:00	saved_schedule_not_execution
+after	Dolores Abernathy	73	300	1	5.0	25.0	2023-02-13T00:00:00+00:00	2023-02-14T00:00:00+00:00	saved_schedule_not_execution
+after	Maeve Millay	71	180	2	75.0	30.0	2023-02-13T00:00:00+00:00	2023-02-14T00:00:00+00:00	saved_schedule_not_execution
+before	Bernard Lowe	65	60	0	60.0	0.0	2023-02-13T00:00:00+00:00	2023-02-14T00:00:00+00:00	saved_schedule_not_execution
+before	Dolores Abernathy	94	300	1	5.0	0.0	2023-02-13T00:00:00+00:00	2023-02-14T00:00:00+00:00	saved_schedule_not_execution
+before	Maeve Millay	68	180	2	65.0	0.0	2023-02-13T00:00:00+00:00	2023-02-14T00:00:00+00:00	saved_schedule_not_execution
