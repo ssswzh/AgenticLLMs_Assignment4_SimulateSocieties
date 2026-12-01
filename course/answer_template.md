@@ -173,7 +173,7 @@ We also replaced “One activity per hour” with “One entry per hour”, allo
 
 We used **Version 2**, keeping the empty `innate` field and the exact `learned` text in Section 1.2. It produced a more confrontational manager than Version 1 while relying less on copied example dialogue than Version 3. Both models used separate fresh simulation copies with identical personalities, embeddings, prompts, and architecture, and ran toward 10:35.
 
-All quantitative comparisons use **07:00-10:00**  observation window, including the pre-opening routine. We extended beyond the requested 08:00–08:30 window because Qwen's employees had not yet interacted with Bernard during that period, as explained in [Exercise 1](#15-additional-analysis-of-experiment-setup-and-deviations
+All quantitative comparisons use 07:00-10:00 observation window, including the pre-opening routine. We extended beyond the requested 08:00–08:30 window because Qwen's employees had not yet interacted with Bernard during that period, as explained in [Exercise 1](#15-additional-analysis-of-experiment-setup-and-deviations
 ). Equal clock windows did not provide equal exposure to Bernard. In the [Qwen run](../analysis/ex2/plans_ex2_qwen3:4b-instruct-16k.txt), Dolores and Maeve first physically arrived at 09:21:20 and 09:25:30. In the [GPT run](../analysis/ex2/plans_ex2_gpt-5.4-mini.txt), they arrived at 08:08:10 and 08:13:30. These different arrival times matter when comparing conversation counts and memory valence.
 
 ### 2.2 Qualitative comparison
@@ -199,7 +199,7 @@ Bernard Lowe: Then get to it. I’ll be checking the station when you’re done.
 Maeve Millay: Right away.
 Bernard Lowe: Good. I expect the counters wiped clean and the espresso machine properly scrubbed. No shortcuts. Report back only when both are finished.
 
-**Tone:** GPT used shorter, more direct speech focused on work tasks, while Qwen gave longer replies with more praise and repeated confirmation. Bernard was harsh and impatient in both runs. Qwen's Bernard put pressure on employees through immediately correcting operations, retraining and continuous supervision. GPT's Bernard mainly gave short commands such as “Good. Move.”, mainly requiring employees to complete the cleaning, work in sequence and report the results. Between employees, Qwen often expresses appreciation and a sense of closeness, such as "simple and perfect", "comforting", "shared rhythm". When facing Bernard, they mainly repeat the procedure requirements and explain how to operate. Employees from GPT mainly politely assigns tasks and confirms progress, with less emotional expression. When facing Bernard, they usually give brief answers like "Understood.", "Right away.".
+**Tone:** GPT used shorter, more direct speech focused on work tasks, while Qwen gave longer replies with more praise and repeated confirmation. Bernard was harsh and impatient in both runs. Qwen's Bernard put pressure on employees through immediately correcting operations, threats of retraining and continuous supervision. GPT's Bernard mainly gave short commands such as “Good. Move.”, mainly requiring employees to complete the cleaning, work in sequence and report the results. Between employees, Qwen often expresses appreciation and a sense of closeness, such as "simple and perfect", "comforting", "shared rhythm". When facing Bernard, they mainly repeat the procedure requirements and explain how to operate. Employees from GPT mainly politely assigns tasks and confirms progress, with less emotional expression. When facing Bernard, they usually give brief answers like "Understood.", "Right away.".
 
 **Vocabulary:** Qwen frequently used vocabulary related to daily routines and equipment settings, such as “toast”, “fruit”, and “grinder”. GPT focused more on cleaning, task order, and reporting completion, using expressions such as “spotless” and “report back”. Qwen's employees called Bernard “Mr. Lowe”, while GPT's mainly called him “Bernard”. These differences reflect the topics and wording in these runs, rather than showing that one model has a wider vocabulary.
 
@@ -282,7 +282,9 @@ The same architecture and character descriptions do not guarantee the same behav
 
 Initial planning differences can also change the experiences available later. GPT's employees arrived around 08:10 and interacted with Bernard earlier, whereas Qwen's arrived after 09:00. Those encounters generated different conversations and memories, which could influence later decisions and amplify divergence.
 
-For reproducibility, a simulation should record model identifiers or snapshots where available, provider, embeddings, prompt revisions, context and sampling settings, and initial states. Each comparison should also be repeated from fresh copies to separate consistent model differences from run-to-run variation, as what we did in this exercise.
+For reproducibility, a simulation should record model identifiers or snapshots where available, provider, embeddings, prompt revisions, context and sampling settings, and initial states. We used a fresh initial state for each model, but repeated runs per model are still needed to assess run-to-run variation. 
+
+Models may learn different patterns of social behaviour during training. We should compare results across models before assuming that simulated behaviour reflects how real people act.
 
 ---
 
@@ -290,7 +292,7 @@ For reproducibility, a simulation should record model identifiers or snapshots w
 
 The negativity bias consists of two mechanisms:
 
-   - **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. A negativity bias of 1.5 multiplies the normalized valence-score component of negative memories by 1.5 before it is added to the other retrieval components.
+   - **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. The negativity bias multiplier controls how much more strongly negative memories are favoured over positive ones during retrieval — a value of 1.5 means negative memories are retrieved 1.5× more readily.
 
    - **Asymmetric sensory encoding:** When enabled, negatively valenced events (≤ −3 on a −10 to +10 scale) are stored with expanded perceptual detail (richer descriptions of what the agent expereinced). When disabled, all events are stored with the same level of detail regardless of valence.
 
@@ -412,7 +414,7 @@ The simulations included subsequent activities outside work, such as returning t
 
 Across both runs, the differences in mean valence between Dolores and Maeve were negligible, since all absolute Cohen’s d values were below 0.2 for overall, event, chat, and thought memories (**Table 6**). Dolores also had higher overall and thought standard deviations in both runs, consistently showing more widely dispersed scores. However, the average valence levels varied between runs. Both persona had higher overall means in Run 2, and their thought means changed from negative in Run 1 to positive in Run 2 (**Table 5**). Thus, the runs were consistent in showing small differences between personas, but differed in their absolute valence levels. Neither run showed clearly lower overall mean valence for Dolores. With only two runs, these findings do not establish that the negativity bias is generally ineffective.
 
-**Table 9** The average valence and standard deviation of overall and thought memories for both runs.
+**Table 9** The average valence and standard deviation of overall memories for both runs.
 
 | Run | Dolores valence | Maeve valence | Cohen's d |
 |---|---|---|---|
@@ -503,13 +505,13 @@ List the rules you wrote:
    - Ensure all durations, including breaks, meals, and travel, sum exactly to the supplied total without extending the window.
    - After each sub-task, calculate minutes_left as the supplied total minus the cumulative duration so far, it must remain non-negative and end at exactly 0.
 
-We used the same initial configurations as in [Exercise 2](#exercise-2-comparing-models), copied the Version 2 Bernard's persona. We used qwen3:4b-instruct-16k and ran it till 10:30, same as in Exercise 2. The only difference is that we added the above rules to [task decomposition prompt](../simulation_server/llm/openai/v5/task_decomp_v3/prompt.txt).
+We used the same initial configurations as in [Exercise 2](#exercise-2-comparing-models), copied the Version 2 Bernard's persona. We used qwen3:4b-instruct-16k and ran it till 10:35:10, same as in Exercise 2. The only difference is that we added the above rules to [task decomposition prompt](../simulation_server/llm/openai/v5/task_decomp_v3/prompt.txt).
 
 ### 4.3 Improved plan
 
 The following excerpts from Maeve’s [new schedule](../analysis/ex4/plan_schedule_full_day.tsv) show both partial improvements and remaining problems. The excerpts are selected from different periods and activities after 10:35:10 are future plans rather than observed behaviour.
 
-**Table 11. Before-and-after comparison of saved schedule content.**
+**Table 11** Before-and-after comparison of saved schedule content.
 
 | Aspect | Before modification | After modification |
 |---|---|---|
@@ -521,7 +523,7 @@ The following excerpts from Maeve’s [new schedule](../analysis/ex4/plan_schedu
 
 **Explicit breaks and locations**
 
-The following excerpt includes a distinct rest break and explicit locations, consistent with rules 1 and 4. Across the saved schedules, Dolores had three planned breaks (total 25 minutes) and Maeve had six (total 30 minutes), compared with none before modification. However, neither employee’s work schedule included eating lunch. 
+The following excerpt includes a distinct rest break and explicit locations, consistent with rules 1 and 4. Across the saved schedules, Dolores had three planned breaks (total 25 minutes) and Maeve had six (total 30 minutes), compared with none before modification. However, neither employee’s work schedule included eating lunch. Although explicit breaks were added, the 90-minute limit was not fully met. Dolores’s saved plan contained work tasks from 09:37 to 13:01 without an explicit break, lasting 204 minutes. These were planned activities, and the full period was not observed before the simulation stopped.
 
 >13:04–13:24: addressing customer complaints at Hobbs Cafe
 13:24–13:39: updating order logs at Hobbs Cafe
@@ -553,7 +555,7 @@ Your answer: The modified run showed slightly more interactions and lower valenc
 
 **Table 12** The sumary of number of conversation and valence statistics before and after prompt modification (showing before $\rightarrow$ after values).
 
-| Persona | Conversations | Mean valence | Valence variance  |
+| Agents | Conversations | Mean valence | Valence variance  |
 |:---:|:---:|:---:|:---:|
 | Bernard | 4 $\rightarrow$ 5 | −1.71 $\rightarrow$ −1.78 | 13.87 $\rightarrow$ 10.56 |
 | Dolores | 8 $\rightarrow$ 8 | 0.06 $\rightarrow$ 0.08 | 11.10 $\rightarrow$ 8.27 |
