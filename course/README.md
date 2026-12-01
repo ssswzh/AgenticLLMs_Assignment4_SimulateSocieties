@@ -10,7 +10,7 @@ export RUNDIR=/local/s4683226/AgenticLLMS/AgenticLLMs_Assignment4_SimulateSociet
 
 We found an error on maximum token exceed:
 
-> request (18181 tokens) exceeds the available context size (4096 tokens)
+> request (4586 tokens) exceeds the available context size (4096 tokens)
 
 So we use Ollama to change the max token, run Ollama serve and build new model:
 ```bash
@@ -121,19 +121,19 @@ screen -L -Logfile ${RUNDIR}/logs/${ex}_run${run}-screen.log \
 done
 ```
 
-Analyze the two saved GPT runs with the same plotting script:
+Analyze the two saved runs:
 ```bash
-python3 scripts/analyze_ex2.py --output analysis/ex3/ --prefix ex3_gpt-5.4-mini_ --models run1 run2 --start 2023-02-13T07:00:00 --end 2023-02-13T18:00:01 --smooth 5 --memory-types event thought chat --simulation-dir simulation --movement-dir ./ --log-dir logs
+python3 scripts/analyze_ex3.py --output analysis/ex3/ --prefix ex3_gpt-5.4-mini_ --models run1 run2 --start 2023-02-13T07:00:00 --end 2023-02-13T18:00:01 --smooth 5 --memory-types event thought chat --simulation-dir simulation --movement-dir ./ --log-dir logs
 ```
 
 
 ## Exercise 4
 
-Run GPT model:
+Run Qwen model:
 ```bash
-export TEXT_MODEL_URL="https://api.openai.com/v1"
-export TEXT_MODEL_KEY="${OPENAI_API_KEY:?OPENAI_API_KEY is not set}"
-export TEXT_MODEL_LLM="gpt-5.4-mini"
+export TEXT_MODEL_URL="http://localhost:11434/v1"
+export TEXT_MODEL_KEY="ollama"
+export TEXT_MODEL_LLM="qwen3:4b-instruct-16k"
 screen -L -Logfile ${RUNDIR}/logs/ex4_${TEXT_MODEL_LLM}-screen.log \
     -dmS ex4_${TEXT_MODEL_LLM} \
     python3 -u scripts/run_until.py \
@@ -143,3 +143,7 @@ screen -L -Logfile ${RUNDIR}/logs/ex4_${TEXT_MODEL_LLM}-screen.log \
     --log-dir ${RUNDIR}/logs/
 ```
 
+Compare the baseline and improved runs:
+```bash
+python3 scripts/analyze_ex4.py --output analysis/ex4/ --prefix "" --models ex2_gpt-5.4-mini ex4_gpt-5.4-mini --start 2023-02-13T07:00:00 --end 2023-02-13T10:30:01 --smooth 5 --memory-types event thought chat
+```
