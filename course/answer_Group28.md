@@ -363,7 +363,7 @@ All absolute Cohen's d values were below 0.2, indicating negligible differences 
 ### 3.3 Thought description comparison
 
 **Example thought 1:**
- 
+
 >Dolores (negative memory): Time=2023-02-13 09:34:50 ([node 142](../simulation/ex3_gpt-5.4-mini_run1/personas/Dolores%20Abernathy/bootstrap_memory/associative_memory/nodes.json#L1171))
 Dolores Abernathy learned, in Bernard’s clipped, low voice, that he wanted the pastry case full, the counter spotless, and the espresso machine hot before eight, with no more talking until the work was finished, while the overhead lights washed the stainless-steel counter pale and the glass pastry case, the steam wand, and the dark espresso machine sat in sharp view; her hands stayed still at her sides, her shoulders held tight, and a faint heat rose in her face as she stood there listening.
 
@@ -371,7 +371,7 @@ Dolores Abernathy learned, in Bernard’s clipped, low voice, that he wanted the
 Maeve Millay Maeve Millay learned that Bernard wanted the pastry case kept full, the counter spotless, and the espresso machine hot while she stayed on the front and kept the line moving.
 
 **Example thought 2:**
- 
+
 >Dolores (negative memory): Time=2023-02-13 10:54:10 ([node 249](../simulation/ex3_gpt-5.4-mini_run1/personas/Dolores%20Abernathy/bootstrap_memory/associative_memory/nodes.json#L4043))
 Under Bernard’s supervision, I experience authority as harsh scrutiny rather than support, with his sharp gaze, clipped tone, and brief, precise gestures making the air feel tight around me, which makes my shoulders draw in, my hands stay still at my sides, and my chest and stomach tense, but I cope by staying quiet, keeping my head down, and pushing through instead of challenging him.
 
@@ -418,8 +418,8 @@ Across both runs, the differences in mean valence between Dolores and Maeve were
 
 | Run | Dolores valence | Maeve valence | Cohen's d |
 |---|---|---|---|
-| Run 1 | -0.472$\pm$2.465| -0.626$\pm$2.141| 0.067|
-| Run 2 | -0.079$\pm$2.367| -0.079$\pm$2.105| −0.000035|
+| Run 1 | -0.472 $\pm$ 2.465 | -0.626 $\pm$ 2.141 | 0.067|
+| Run 2 | -0.079 $\pm$ 2.367 | -0.079 $\pm$ 2.105 | −0.000035|
 
 
 ### 3.6 Tracing the mechanism
