@@ -11,7 +11,7 @@ from analyze_ex2 import (
     collect_plot_data, collect_turns, collect_valence, collect_validation,
     combine_valence, conversation_summary, draw_valence, game_time, get_args,
     get_map, read_json, summarize_valence, time_check, write_conversations,
-    write_plans, write_tsv,
+    write_plans, write_tsv
 )
 
 

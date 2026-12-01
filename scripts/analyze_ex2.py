@@ -198,11 +198,11 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
             for model in models:
                 raw = subset[subset["model"] == model]
                 ax.scatter(raw["time"], raw["valence"], s=18, alpha=0.4, color=colors[model])
-                # connect observed means across empty intervals without filling missing scores
+                # retain missing means so lines break across empty intervals
                 line = plot_data[(plot_data["model"] == model)
                                  & (plot_data["persona"] == persona)
-                                 & (plot_data["type"] == kind)].dropna(subset=["mean"]).sort_values("time")
-                ax.plot(line["time"], line["mean"], marker="o", markersize=3,
+                                 & (plot_data["type"] == kind)].sort_values("time")
+                ax.plot(line["time"], line["mean"], marker="*", markersize=6,
                         linewidth=1.1, color=colors[model])
             if turns:
                 draw_conversation_markers(ax, turns, persona, models, start, end, colors)
@@ -216,7 +216,7 @@ def draw_valence(valence, plot_data, output, models, personas, start, end, memor
             ax.xaxis.set_major_formatter(mdates.DateFormatter("%H:%M", tz=timezone.utc))
         handles = []
         for number, model in enumerate(models, 1):
-            handles.append(Line2D([], [], color=colors[model], marker="o",
+            handles.append(Line2D([], [], color=colors[model], marker="*", markersize=6,
                                   label=f"M{number}: {model}" if turns else model))
             if turns:
                 handles.append(Line2D([], [], color=colors[model], linestyle="--",

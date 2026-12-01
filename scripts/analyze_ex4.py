@@ -9,7 +9,7 @@ from analyze_ex2 import (
     collect_persona_settings, collect_plot_data, collect_turns, collect_valence,
     combine_valence, conversation_summary, draw_valence, game_time, get_args,
     get_map, read_json, source_path, summarize_valence, time_check,
-    write_conversations, write_plans, write_tsv,
+    write_conversations, write_plans, write_tsv
 )
 from analyze_ex3 import add_memory_details
 
@@ -48,13 +48,8 @@ def collect_schedule(personas, condition, simulation, start, end):
     return frame
 
 
-def summarize_comparison(turns, activities, schedule, personas):
-    # put interaction, activity and plan measures in one comparison table
-    summary = pd.DataFrame(conversation_summary(turns, CONDITIONS, personas))
-    activity_stats = activities.groupby(["model", "persona"])["description"].agg(
-        activity_changes="size", unique_activities="nunique"
-    ).reset_index()
-    quality = schedule.assign(
+def summarize_schedule(schedule):
+    return schedule.assign(
         meal_minutes=schedule["window_minutes"] * schedule["meal_block"],
         break_minutes=schedule["window_minutes"] * schedule["break_block"],
     ).groupby(["model", "persona"]).agg(
@@ -62,6 +57,15 @@ def summarize_comparison(turns, activities, schedule, personas):
         blocks_over_90_minutes=("long_block", "sum"),
         planned_meal_minutes=("meal_minutes", "sum"), planned_break_minutes=("break_minutes", "sum"),
     ).reset_index()
+
+
+def summarize_comparison(turns, activities, schedule, personas):
+    # put interaction, activity and plan measures in one comparison table
+    summary = pd.DataFrame(conversation_summary(turns, CONDITIONS, personas))
+    activity_stats = activities.groupby(["model", "persona"])["description"].agg(
+        activity_changes="size", unique_activities="nunique"
+    ).reset_index()
+    quality = summarize_schedule(schedule)
     return summary.merge(activity_stats, on=["model", "persona"]).merge(quality, on=["model", "persona"])
 
 
@@ -69,10 +73,13 @@ def main():
     args = get_args()
     before, after = args.models
     start, end = time_check(args.start, args.end)
+    plan_start = start.replace(hour=0, minute=0, second=0, microsecond=0)
+    plan_end = plan_start + timedelta(days=1)
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     maze = get_map(ROOT / "maze" / "the_spiral" / "matrix")
     frames, schedules, activities, turns, all_personas = [], [], [], [], set()
+    full_schedules = []
 
     for condition, model in zip(CONDITIONS, [before, after]):
         name = f"{args.prefix}{model}"
@@ -83,6 +90,8 @@ def main():
         scores = collect_valence(memories, condition, start, end, simulation, args.memory_types)
         frames.append(add_memory_details(scores, memories))
         schedules.append(collect_schedule(personas, condition, simulation, start, end))
+        # include future saved tasks, without extending the observed behavior window
+        full_schedules.append(collect_schedule(personas, condition, simulation, plan_start, plan_end))
         movements = collect_movements(args.movement_dir.resolve() / name / "_state" / "movement",
                                       condition, maze, start, end)
         activities.extend(movements["activities"])
@@ -96,9 +105,17 @@ def main():
     personas = sorted(all_personas)
     valence = pd.concat(frames, ignore_index=True)
     schedule = pd.concat(schedules, ignore_index=True)
+    full_schedule = pd.concat(full_schedules, ignore_index=True)
+    # exclude sleeping blocks from full-day quality metrics, not waking up from sleep
+    awake_schedule = full_schedule[~full_schedule["task"].str.contains(r"\bsleeping\b", case=False)]
     activity = pd.DataFrame(activities, columns=ACTIVITY_COLUMNS)
     comparison = summarize_comparison(turns, activity, schedule, personas)
     write_tsv(output / "plan_schedule.tsv", schedule)
+    write_tsv(output / "plan_schedule_full_day.tsv", full_schedule)
+    write_tsv(output / "plan_summary_full_day.tsv", summarize_schedule(awake_schedule).assign(
+        plan_window_start=plan_start.isoformat(), plan_window_end=plan_end.isoformat(),
+        plan_scope="saved_schedule_not_execution",
+    ))
     write_tsv(output / "comparison_summary.tsv", comparison.assign(**window))
     write_tsv(output / "activity_changes.tsv", activity)
     write_tsv(output / "valence.tsv", valence)
