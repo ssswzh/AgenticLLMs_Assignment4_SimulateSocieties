@@ -284,7 +284,7 @@ Initial planning differences can also change the experiences available later. GP
 
 For reproducibility, a simulation should record model identifiers or snapshots where available, provider, embeddings, prompt revisions, context and sampling settings, and initial states. We used a fresh initial state for each model, but repeated runs per model are still needed to assess run-to-run variation. 
 
-Models may learn different patterns of social behaviour during training. We should compare results across models before assuming that simulated behaviour reflects how real people act.
+Different models may learn different patterns of social behaviour during training. In our runs, Qwen’s Bernard used longer criticism and repeated threats, while GPT’s Bernard gave shorter work instructions. Comparing models helps us check whether these findings also appear with other models or depend on the particular model used.
 
 ---
 
